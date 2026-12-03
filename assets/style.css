@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Colours use transparency so every rule works in both light and dark themes. */
+
+.stApp, .stMarkdown, .stMarkdown p, h1, h2, h3, h4, h5, h6, label {
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+footer { visibility: hidden; }
+
+.block-container {
+    padding-top: 2.2rem;
+    padding-bottom: 3rem;
+    max-width: 1240px;
+}
+
+section[data-testid="stSidebar"] {
+    border-right: 1px solid rgba(127, 127, 127, 0.18);
+}
+
+h1, h2, h3 { letter-spacing: -0.02em; }
+
+/* ---------- Page header ---------- */
+.page-header { margin-bottom: 1.4rem; }
+.page-title {
+    font-size: 1.9rem;
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1.2;
+}
+.page-sub { opacity: 0.7; margin-top: 0.3rem; font-size: 1rem; }
+
+.section-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 2rem 0 0.8rem 0;
+}
+
+/* ---------- Hero (the one bold element) ---------- */
+.hero {
+    background: linear-gradient(120deg, #0B1437 0%, #1F2F86 55%, #0F766E 100%);
+    border-radius: 20px;
+    padding: 2.4rem 2.6rem;
+    margin-bottom: 1.4rem;
+}
+.hero, .hero * { color: #ffffff !important; }
+.hero-title {
+    font-size: 2.3rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+    margin: 0 0 0.6rem 0;
+    max-width: 640px;
+}
+.hero-text { font-size: 1.05rem; opacity: 0.88; max-width: 620px; line-height: 1.55; }
+
+/* ---------- Cards ---------- */
+.kpi-card, .feature-card {
+    background: rgba(127, 127, 127, 0.07);
+    border: 1px solid rgba(127, 127, 127, 0.22);
+    border-radius: 12px;
+    padding: 1.05rem 1.2rem;
+    height: 100%;
+}
+.kpi-label { font-size: 0.85rem; font-weight: 500; opacity: 0.7; }
+.kpi-value {
+    font-size: 1.9rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    margin-top: 0.2rem;
+}
+.kpi-helper { font-size: 0.82rem; opacity: 0.6; margin-top: 0.15rem; }
+
+.feature-icon {
+    font-size: 1.4rem;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: rgba(59, 91, 219, 0.16);
+    margin-bottom: 0.7rem;
+}
+.feature-title { font-weight: 700; font-size: 1.02rem; margin-bottom: 0.25rem; }
+.feature-text { opacity: 0.75; font-size: 0.93rem; line-height: 1.5; }
+
+/* ---------- Pills ---------- */
+.pill {
+    display: inline-block;
+    padding: 0.12rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-top: 0.7rem;
+}
+.pill-success { background: rgba(12, 166, 120, 0.18); color: #0CA678; }
+.pill-soon    { background: rgba(245, 159, 0, 0.18);  color: #E67700; }
+
+/* ---------- Banners and empty states ---------- */
+.soon-banner {
+    background: rgba(245, 159, 0, 0.10);
+    border: 1px solid rgba(245, 159, 0, 0.40);
+    border-radius: 12px;
+    padding: 0.9rem 1.2rem;
+}
+.empty-state {
+    border: 1.5px dashed rgba(127, 127, 127, 0.4);
+    border-radius: 14px;
+    padding: 2.2rem 1.5rem;
+    text-align: center;
+    margin: 1rem 0;
+}
+.empty-title { font-size: 1.2rem; font-weight: 700; }
+.empty-text { opacity: 0.7; margin-top: 0.3rem; }
+
+/* ---------- Sidebar dataset card ---------- */
+.side-card {
+    background: rgba(127, 127, 127, 0.08);
+    border: 1px solid rgba(127, 127, 127, 0.2);
+    border-radius: 10px;
+    padding: 0.75rem 0.9rem;
+}
+.side-label { font-size: 0.78rem; opacity: 0.65; }
+.side-name { font-weight: 700; word-break: break-all; margin-top: 0.1rem; }
+.side-meta { font-size: 0.82rem; opacity: 0.7; margin-top: 0.1rem; }
+
+/* ---------- Insight cards ---------- */
+.insight-card {
+    background: rgba(127, 127, 127, 0.07);
+    border: 1px solid rgba(127, 127, 127, 0.22);
+    border-left-width: 4px;
+    border-radius: 10px;
+    padding: 0.8rem 1.1rem;
+    margin-bottom: 0.7rem;
+}
+.insight-info     { border-left-color: #3B5BDB; }
+.insight-positive { border-left-color: #0CA678; }
+.insight-warning  { border-left-color: #E67700; }
+.insight-title { font-weight: 700; margin-bottom: 0.15rem; }
+.insight-text  { opacity: 0.85; line-height: 1.5; }

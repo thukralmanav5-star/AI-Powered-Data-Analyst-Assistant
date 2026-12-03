@@ -1,0 +1,2016 @@
+order_id,order_date,customer_id,category,product,region,sales_channel,quantity,unit_price,discount,revenue,profit
+ORD-00001,2024-01-01,C0253,Fashion,Backpack,West,Marketplace,2,46.79,0.0,93.58,27.0
+ORD-00002,2024-01-01,C0077,Beauty,Skincare Kit,East,Marketplace,4,55.41,0.05,210.56,67.48
+ORD-00003,2024-01-02,C0320,Home & Kitchen,Air Fryer,East,Marketplace,2,103.23,0.05,196.14,74.97
+ORD-00004,2024-01-02,C0155,Home & Kitchen,Coffee Maker,South,Retail Store,1,65.32,0.0,65.32,17.85
+ORD-00005,2024-01-02,C0008,Sports,Dumbbell Set,East,Marketplace,3,77.87,0.0,233.61,78.7
+ORD-00006,2024-01-03,C0277,Sports,Yoga Mat,South,Online,1,28.72,0.05,27.28,7.62
+ORD-00007,2024-01-05,C0091,Home & Kitchen,Cookware Set,,Retail Store,3,124.22,0.15,316.76,100.09
+ORD-00008,2024-01-05,C0011,Home & Kitchen,Air Fryer,West,Marketplace,1,101.39,0.0,101.39,39.77
+ORD-00009,2024-01-06,C0012,Home & Kitchen,Air Fryer,South,Retail Store,1,102.2,0.2,81.76,20.85
+ORD-00010,2024-01-06,C0172,Fashion,Running Shoes,Central,Online,1,87.62,0.1,78.86,26.48
+ORD-00011,2024-01-06,C0002,Fashion,Denim Jacket,East,Online,1,70.86,0.05,67.32,23.34
+ORD-00012,2024-01-07,C0035,Electronics,Bluetooth Speaker,Central,Online,5,79.4,0.0,397.0,146.61
+ORD-00013,2024-01-07,C0011,Electronics,Wireless Earbuds,West,Online,1,56.21,0.1,50.59,21.39
+ORD-00014,2024-01-09,C0075,Fashion,Running Shoes,Central,Marketplace,2,92.22,0.1,166.0,51.92
+ORD-00015,2024-01-09,C0067,Beauty,Hair Dryer,Central,Retail Store,1,60.9,0.0,60.9,22.16
+ORD-00016,2024-01-09,C0102,Electronics,Smart Watch,South,Online,5,144.02,0.2,576.08,151.55
+ORD-00017,2024-01-11,C0033,Home & Kitchen,Cookware Set,South,Retail Store,1,119.12,0.15,101.25,26.02
+ORD-00018,2024-01-13,C0002,Electronics,Bluetooth Speaker,Central,Online,1,78.83,0.0,78.83,23.37
+ORD-00019,2024-01-13,C0139,Home & Kitchen,Air Fryer,South,Retail Store,1,100.6,0.1,90.54,36.35
+ORD-00020,2024-01-14,C0056,Fashion,Denim Jacket,West,Online,2,73.26,0.05,139.19,42.7
+ORD-00021,2024-01-14,C0155,Home & Kitchen,Air Fryer,North,Retail Store,5,105.64,0.1,475.38,211.98
+ORD-00022,2024-01-15,C0007,Home & Kitchen,Air Fryer,Central,Retail Store,5,104.38,0.1,469.71,133.74
+ORD-00023,2024-01-16,C0001,Sports,Dumbbell Set,West,Retail Store,1,89.1,0.0,89.1,31.3
+ORD-00024,2024-01-17,C0027,Electronics,Bluetooth Speaker,East,Retail Store,1,80.64,0.0,80.64,21.18
+ORD-00025,2024-01-18,C0080,Electronics,Bluetooth Speaker,East,Online,1,80.71,0.0,80.71,30.22
+ORD-00026,2024-01-19,C0061,Sports,Dumbbell Set,West,Retail Store,1,85.47,0.15,72.65,28.87
+ORD-00027,2024-01-20,C0234,Fashion,Denim Jacket,South,Online,2,73.23,0.0,146.46,36.76
+ORD-00028,2024-01-21,C0057,Electronics,Wireless Earbuds,South,Online,1,57.32,0.15,48.72,16.75
+ORD-00029,2024-01-21,C0106,Home & Kitchen,Cookware Set,South,Retail Store,2,120.75,0.0,241.5,66.98
+ORD-00030,2024-01-21,C0130,Fashion,Denim Jacket,North,Retail Store,3,68.38,0.0,205.14,54.93
+ORD-00031,2024-01-21,C0001,Home & Kitchen,Air Fryer,Central,Marketplace,1,91.2,0.15,77.52,26.85
+ORD-00032,2024-01-22,C0100,Fashion,Denim Jacket,West,Online,1,78.16,0.05,74.25,26.65
+ORD-00033,2024-01-23,C0048,Fashion,Backpack,East,Marketplace,1,45.44,0.0,45.44,15.42
+ORD-00034,2024-01-24,C0069,Home & Kitchen,Air Fryer,Central,Online,1,99.39,0.0,99.39,27.87
+ORD-00035,2024-01-24,C0006,Beauty,Hair Dryer,West,Retail Store,1,65.18,0.0,65.18,16.76
+ORD-00036,2024-01-25,C0219,Home & Kitchen,Cookware Set,East,Marketplace,2,113.25,0.0,226.5,87.05
+ORD-00037,2024-01-25,C0313,Sports,Dumbbell Set,North,Retail Store,1,89.32,0.0,89.32,27.0
+ORD-00038,2024-01-26,C0001,Electronics,Smart Watch,East,Marketplace,2,141.61,0.05,269.06,105.72
+ORD-00039,2024-01-26,C0133,Home & Kitchen,Coffee Maker,North,Marketplace,3,73.25,0.0,219.75,72.04
+ORD-00040,2024-01-26,C0209,Beauty,Skincare Kit,West,Online,4,56.27,0.0,225.08,65.06
+ORD-00041,2024-01-27,C0034,Sports,Yoga Mat,North,Marketplace,2,27.8,0.0,55.6,15.16
+ORD-00042,2024-01-27,C0222,Electronics,Bluetooth Speaker,East,Marketplace,1,74.59,0.0,74.59,26.87
+ORD-00043,2024-01-28,C0147,Sports,Dumbbell Set,South,Online,1,81.53,0.2,65.22,24.53
+ORD-00044,2024-01-28,C0304,Electronics,Bluetooth Speaker,North,Online,1,77.71,0.0,77.71,31.03
+ORD-00045,2024-01-28,C0338,Home & Kitchen,Cookware Set,East,Online,5,114.16,0.0,570.8,241.63
+ORD-00046,2024-01-30,C0002,Home & Kitchen,Coffee Maker,South,Marketplace,5,74.51,0.05,353.92,133.43
+ORD-00047,2024-01-30,C0076,Home & Kitchen,Cookware Set,South,Marketplace,1,113.85,0.15,96.77,26.67
+ORD-00048,2024-01-31,C0112,Sports,Yoga Mat,Central,Marketplace,1,30.53,0.1,27.48,10.06
+ORD-00049,2024-02-02,C0011,Beauty,Skincare Kit,South,Online,1,51.05,0.1,45.94,17.76
+ORD-00050,2024-02-03,C0046,Beauty,Hair Dryer,East,Online,1,68.92,0.15,58.58,17.7
+ORD-00051,2024-02-03,C0342,Home & Kitchen,Air Fryer,North,Retail Store,5,94.65,0.05,449.59,182.93
+ORD-00052,2024-02-03,C0001,Sports,Dumbbell Set,South,Online,1,82.95,0.2,66.36,26.46
+ORD-00053,2024-02-04,C0079,Home & Kitchen,Cookware Set,South,Online,1,120.12,0.0,120.12,31.57
+ORD-00054,2024-02-04,C0253,Fashion,Backpack,West,Online,1,46.02,0.1,41.42,17.96
+ORD-00055,2024-02-04,C0043,Beauty,Skincare Kit,North,Online,1,56.74,0.15,48.23,17.7
+ORD-00056,2024-02-05,C0088,Fashion,Backpack,Central,Online,1,47.23,0.15,40.15,13.44
+ORD-00057,2024-02-08,C0336,Fashion,Denim Jacket,North,Retail Store,3,74.58,,223.74,90.38
+ORD-00058,2024-02-09,C0086,Fashion,Running Shoes,West,Online,1,89.71,0.1,80.74,31.8
+ORD-00059,2024-02-09,C0010,Fashion,Backpack,North,Online,2,49.8,0.0,99.6,40.4
+ORD-00060,2024-02-09,C0003,Sports,Yoga Mat,Central,Retail Store,1,26.94,0.05,25.59,9.75
+ORD-00061,2024-02-10,C0315,Home & Kitchen,Cookware Set,West,Marketplace,1,112.69,0.0,112.69,30.46
+ORD-00062,2024-02-10,C0030,Fashion,Running Shoes,Central,Retail Store,1,84.18,0.05,79.97,29.08
+ORD-00063,2024-02-10,C0096,Electronics,Bluetooth Speaker,Central,Retail Store,1,76.5,0.05,72.68,26.63
+ORD-00064,2024-02-11,C0006,Home & Kitchen,Coffee Maker,Central,Retail Store,1,65.08,0.0,65.08,24.25
+ORD-00065,2024-02-11,C0070,Beauty,Hair Dryer,West,Retail Store,1,68.32,,68.32,17.57
+ORD-00066,2024-02-12,C0305,Fashion,Backpack,Central,Retail Store,3,49.1,0.0,147.3,62.83
+ORD-00067,2024-02-12,C0095,Electronics,Bluetooth Speaker,North,Online,2,80.56,0.05,153.06,42.19
+ORD-00068,2024-02-14,C0331,Fashion,Denim Jacket,West,Retail Store,4,72.31,0.05,274.78,105.67
+ORD-00069,2024-02-14,C0029,Beauty,Hair Dryer,Central,Online,1,61.71,0.1,55.54,14.37
+ORD-00070,2024-02-14,C0096,Electronics,Smart Watch,South,Online,2,149.08,0.0,298.16,115.37
+ORD-00071,2024-02-14,C0262,Electronics,Wireless Earbuds,Central,Online,2,57.06,0.1,102.71,44.52
+ORD-00072,2024-02-15,C0077,Home & Kitchen,Cookware Set,East,Online,1,116.02,0.05,110.22,38.14
+ORD-00073,2024-02-15,C0033,Fashion,Backpack,East,Online,1,48.63,0.0,48.63,19.67
+ORD-00074,2024-02-16,C0260,Home & Kitchen,Coffee Maker,South,Retail Store,1,69.06,0.0,69.06,20.68
+ORD-00075,2024-02-17,C0060,Beauty,Hair Dryer,North,Online,2,68.96,0.0,137.92,43.93
+ORD-00076,2024-02-17,C0106,Sports,Yoga Mat,Central,Online,1,27.72,0.0,27.72,8.67
+ORD-00077,2024-02-18,C0335,Fashion,Running Shoes,West,Online,1,88.83,0.0,88.83,36.54
+ORD-00078,2024-02-18,C0017,Home & Kitchen,Coffee Maker,East,Online,5,65.13,0.0,325.65,100.39
+ORD-00079,2024-02-18,C0038,Electronics,Wireless Earbuds,Central,Retail Store,1,57.58,0.0,57.58,22.33
+ORD-00080,2024-02-19,C0002,Beauty,Hair Dryer,North,Online,4,66.23,,264.92,66.3
+ORD-00081,2024-02-19,C0061,Sports,Yoga Mat,West,Online,3,27.49,0.0,82.47,25.04
+ORD-00082,2024-02-20,C0019,Home & Kitchen,Cookware Set,East,Online,3,120.55,0.1,325.48,108.03
+ORD-00083,2024-02-20,C0168,Fashion,Running Shoes,West,Online,2,87.81,0.05,166.84,46.14
+ORD-00084,2024-02-20,C0016,Beauty,Skincare Kit,North,Online,1,50.13,0.0,50.13,16.65
+ORD-00085,2024-02-22,C0166,Beauty,Skincare Kit,West,Online,2,57.74,0.05,109.71,37.24
+ORD-00086,2024-02-23,C0030,Electronics,Smart Watch,West,Retail Store,2,146.94,0.05,279.19,112.38
+ORD-00087,2024-02-23,C0051,Fashion,Backpack,Central,Marketplace,2,51.23,0.0,102.46,32.21
+ORD-00088,2024-02-24,C0049,Sports,Dumbbell Set,South,Retail Store,1,82.88,0.0,82.88,31.09
+ORD-00089,2024-02-24,C0186,Beauty,Skincare Kit,North,Online,1,57.78,0.0,57.78,25.5
+ORD-00090,2024-02-24,C0083,Fashion,Running Shoes,North,Online,1,86.02,0.05,81.72,23.44
+ORD-00091,2024-02-24,C0052,Fashion,Running Shoes,North,Retail Store,1,87.75,0.0,87.75,38.58
+ORD-00092,2024-02-25,C0258,Home & Kitchen,Air Fryer,South,Online,2,103.1,0.0,206.2,65.06
+ORD-00093,2024-02-25,C0121,Fashion,Backpack,Central,Marketplace,3,47.77,0.05,136.14,57.0
+ORD-00094,2024-02-25,C0021,Home & Kitchen,Air Fryer,North,Retail Store,2,96.85,0.2,154.96,56.33
+ORD-00095,2024-02-26,C0286,Home & Kitchen,Coffee Maker,,Online,2,74.46,0.0,148.92,41.43
+ORD-00096,2024-02-26,C0048,Home & Kitchen,Air Fryer,North,Online,1,99.88,0.05,94.89,40.91
+ORD-00097,2024-02-26,C0002,Home & Kitchen,Coffee Maker,South,Marketplace,1,71.09,0.0,71.09,22.5
+ORD-00098,2024-02-26,C0093,Home & Kitchen,Coffee Maker,West,Marketplace,1,70.58,0.1,63.52,20.8
+ORD-00099,2024-02-27,C0009,Electronics,Smart Watch,South,Marketplace,1,156.82,0.1,141.14,39.02
+ORD-00100,2024-02-27,C0025,Beauty,Skincare Kit,East,Online,1,57.13,0.1,51.42,21.36
+ORD-00101,2024-02-28,C0201,Home & Kitchen,Cookware Set,South,Retail Store,1,120.2,0.0,120.2,34.86
+ORD-00102,2024-02-28,C0010,Sports,Dumbbell Set,Central,Online,1,81.24,0.0,81.24,29.24
+ORD-00103,2024-02-28,C0233,Electronics,Bluetooth Speaker,North,Online,2,72.97,0.1,131.35,47.85
+ORD-00104,2024-03-01,C0309,Fashion,Backpack,South,Retail Store,1,49.9,0.0,49.9,18.84
+ORD-00105,2024-03-01,C0136,Electronics,Bluetooth Speaker,East,Marketplace,1,83.11,0.2,66.49,24.79
+ORD-00106,2024-03-01,C0183,Fashion,Denim Jacket,Central,Online,1,73.41,0.0,73.41,25.4
+ORD-00107,2024-03-01,C0184,Fashion,Running Shoes,East,Online,2,84.23,0.0,168.46,72.21
+ORD-00108,2024-03-02,C0346,Home & Kitchen,Cookware Set,North,Online,2,114.97,0.0,229.94,83.93
+ORD-00109,2024-03-02,C0047,Fashion,Backpack,East,Online,1,49.08,0.0,49.08,15.69
+ORD-00110,2024-03-03,C0013,Beauty,Hair Dryer,South,Online,1,67.45,0.1,60.71,21.27
+ORD-00111,2024-03-04,C0101,Home & Kitchen,Coffee Maker,South,Marketplace,4,65.38,0.0,261.52,109.01
+ORD-00112,2024-03-04,C0107,Sports,Yoga Mat,Central,Online,2,29.52,0.05,56.09,21.17
+ORD-00113,2024-03-05,C0015,Electronics,Bluetooth Speaker,Central,Retail Store,2,82.2,0.05,156.18,56.44
+ORD-00114,2024-03-06,C0138,Home & Kitchen,Air Fryer,South,Online,1,105.91,0.15,90.02,28.47
+ORD-00115,2024-03-06,C0001,Home & Kitchen,Coffee Maker,East,Online,3,64.77,0.05,184.59,49.81
+ORD-00116,2024-03-07,C0303,Sports,Dumbbell Set,East,Online,3,89.73,0.2,215.35,73.2
+ORD-00117,2024-03-07,C0030,Electronics,Smart Watch,Central,Online,1,151.42,0.15,128.71,40.51
+ORD-00118,2024-03-09,C0002,Home & Kitchen,Cookware Set,Central,Retail Store,2,124.08,0.0,248.16,107.84
+ORD-00119,2024-03-10,C0007,Home & Kitchen,Cookware Set,South,Retail Store,1,110.5,0.15,93.92,24.34
+ORD-00120,2024-03-10,C0026,Beauty,Hair Dryer,North,Marketplace,2,64.06,0.2,102.5,39.66
+ORD-00121,2024-03-10,C0032,Fashion,Running Shoes,North,Online,1,90.75,0.0,90.75,34.41
+ORD-00122,2024-03-12,C0002,Sports,Dumbbell Set,North,Retail Store,1,81.4,0.05,77.33,31.35
+ORD-00123,2024-03-12,C0033,Beauty,Skincare Kit,West,Marketplace,4,53.41,0.0,213.64,92.52
+ORD-00124,2024-03-13,C0018,Beauty,Skincare Kit,West,Online,3,54.47,0.05,155.24,45.33
+ORD-00125,2024-03-13,C0057,Beauty,Skincare Kit,Central,Marketplace,1,54.45,0.0,54.45,21.88
+ORD-00126,2024-03-14,C0059,Electronics,Bluetooth Speaker,North,Marketplace,5,73.21,,329.44,129.62
+ORD-00127,2024-03-14,C0047,Home & Kitchen,Cookware Set,North,Marketplace,1,117.85,0.0,117.85,48.75
+ORD-00128,2024-03-14,C0044,Fashion,Denim Jacket,North,Retail Store,1,70.61,0.05,67.08,17.11
+ORD-00129,2024-03-17,C0005,Electronics,Bluetooth Speaker,West,Retail Store,3,84.27,0.0,252.81,74.27
+ORD-00130,2024-03-17,C0001,Electronics,Smart Watch,North,Online,1,160.36,0.05,152.34,40.22
+ORD-00131,2024-03-18,C0019,Electronics,Smart Watch,West,Retail Store,1,144.22,0.0,144.22,40.04
+ORD-00132,2024-03-18,C0206,Beauty,Hair Dryer,,Marketplace,2,60.67,0.05,115.27,30.98
+ORD-00133,2024-03-19,C0344,Fashion,Backpack,North,Online,1,46.8,0.0,46.8,16.58
+ORD-00134,2024-03-19,C0304,Home & Kitchen,Air Fryer,West,Retail Store,1,98.65,0.0,98.65,41.03
+ORD-00135,2024-03-19,C0096,Beauty,Skincare Kit,East,Retail Store,1,57.24,0.0,57.24,22.02
+ORD-00136,2024-03-19,C0106,Beauty,Skincare Kit,Central,Online,2,54.0,0.15,91.8,35.94
+ORD-00137,2024-03-21,C0041,Beauty,Hair Dryer,South,Retail Store,1,59.45,0.0,59.45,18.23
+ORD-00138,2024-03-21,C0215,Sports,Yoga Mat,South,Retail Store,1,26.87,,25.53,11.36
+ORD-00139,2024-03-22,C0210,Sports,Yoga Mat,North,Retail Store,2,27.74,0.0,55.48,23.39
+ORD-00140,2024-03-25,C0253,Electronics,Bluetooth Speaker,West,Marketplace,1,83.33,0.1,75.0,23.51
+ORD-00141,2024-03-25,C0284,Beauty,Hair Dryer,Central,Online,1,65.24,0.0,65.24,27.75
+ORD-00142,2024-03-25,C0073,Home & Kitchen,Cookware Set,North,Marketplace,2,120.2,0.0,240.4,105.86
+ORD-00143,2024-03-26,C0211,Home & Kitchen,Cookware Set,East,Retail Store,2,115.55,0.0,231.1,98.95
+ORD-00144,2024-03-28,C0232,Fashion,Backpack,West,Marketplace,1,52.37,0.0,52.37,16.33
+ORD-00145,2024-03-28,C0039,Fashion,Denim Jacket,West,Online,3,72.0,0.0,216.0,91.18
+ORD-00146,2024-03-29,C0304,Home & Kitchen,Cookware Set,Central,Online,2,125.38,0.0,250.76,105.5
+ORD-00147,2024-03-30,C0006,Sports,Dumbbell Set,West,Marketplace,1,89.32,0.05,84.85,34.27
+ORD-00148,2024-04-01,C0347,Electronics,Bluetooth Speaker,Central,Online,2,78.79,,126.06,37.8
+ORD-00149,2024-04-01,C0213,Electronics,Smart Watch,Central,Online,2,158.4,0.0,316.8,129.87
+ORD-00150,2024-04-01,C0006,Electronics,Wireless Earbuds,Central,Retail Store,2,56.89,0.15,96.71,42.84
+ORD-00151,2024-04-01,C0157,Beauty,Hair Dryer,East,Retail Store,2,65.62,0.0,131.24,35.28
+ORD-00152,2024-04-01,C0002,Home & Kitchen,Cookware Set,East,Marketplace,2,111.15,0.0,222.3,61.07
+ORD-00153,2024-04-03,C0213,Home & Kitchen,Cookware Set,East,Retail Store,5,118.5,0.0,592.5,244.72
+ORD-00154,2024-04-03,C0228,Fashion,Backpack,Central,Marketplace,2,46.78,0.0,93.56,37.14
+ORD-00155,2024-04-04,C0134,Home & Kitchen,Cookware Set,South,Online,3,110.68,0.0,332.04,136.9
+ORD-00156,2024-04-04,C0261,Fashion,Denim Jacket,West,Retail Store,2,68.12,0.15,115.8,35.45
+ORD-00157,2024-04-05,C0006,Electronics,Wireless Earbuds,West,Marketplace,3,57.35,0.05,163.45,65.38
+ORD-00158,2024-04-06,C0032,Electronics,Bluetooth Speaker,North,Retail Store,4,80.13,0.05,304.49,80.3
+ORD-00159,2024-04-07,C0067,Sports,Dumbbell Set,East,Online,1,83.4,0.0,83.4,23.72
+ORD-00160,2024-04-07,C0002,Home & Kitchen,Cookware Set,North,Online,1,115.23,0.0,115.23,38.29
+ORD-00161,2024-04-07,C0077,Electronics,Bluetooth Speaker,West,Retail Store,2,85.21,0.05,161.9,72.57
+ORD-00162,2024-04-07,C0030,Home & Kitchen,Coffee Maker,East,Retail Store,1,73.85,0.0,73.85,20.18
+ORD-00163,2024-04-07,C0061,Home & Kitchen,Coffee Maker,South,Retail Store,2,64.87,0.0,129.74,39.5
+ORD-00164,2024-04-09,C0070,Home & Kitchen,Air Fryer,North,Retail Store,2,97.66,0.0,195.32,57.12
+ORD-00165,2024-04-09,C0274,Home & Kitchen,Air Fryer,North,Marketplace,4,101.36,0.0,405.44,176.62
+ORD-00166,2024-04-10,C0031,Beauty,Skincare Kit,West,Online,1,56.02,0.05,53.22,16.41
+ORD-00167,2024-04-11,C0283,Electronics,Smart Watch,Central,Retail Store,2,145.81,0.0,291.62,84.3
+ORD-00168,2024-04-11,C0070,Home & Kitchen,Coffee Maker,South,Retail Store,1,71.72,0.0,71.72,18.55
+ORD-00169,2024-04-11,C0044,Fashion,Running Shoes,Central,Online,1,83.65,0.15,71.1,23.74
+ORD-00170,2024-04-11,C0095,Fashion,Denim Jacket,East,Online,1,72.01,0.2,57.61,20.07
+ORD-00171,2024-04-11,C0068,Sports,Yoga Mat,South,Retail Store,1,30.0,0.0,30.0,10.95
+ORD-00172,2024-04-12,C0029,Sports,Dumbbell Set,East,Marketplace,1,85.69,0.0,85.69,26.54
+ORD-00173,2024-04-12,C0096,Home & Kitchen,Air Fryer,West,Online,2,104.34,0.1,187.81,49.93
+ORD-00174,2024-04-12,C0012,Fashion,Denim Jacket,Central,Online,2,68.63,0.0,137.26,45.3
+ORD-00175,2024-04-12,C0050,Electronics,Wireless Earbuds,East,Online,1,55.93,0.0,55.93,22.63
+ORD-00176,2024-04-12,C0119,Fashion,Backpack,South,Marketplace,1,45.46,0.0,45.46,20.3
+ORD-00177,2024-04-13,C0067,Electronics,Smart Watch,West,Retail Store,1,141.66,0.0,141.66,46.21
+ORD-00178,2024-04-13,C0242,Electronics,Wireless Earbuds,East,Online,5,54.32,0.2,217.28,60.2
+ORD-00179,2024-04-14,C0029,Fashion,Backpack,South,Marketplace,4,49.03,0.1,176.51,77.1
+ORD-00180,2024-04-14,C0330,Electronics,Bluetooth Speaker,East,Online,1,79.36,0.2,63.49,23.52
+ORD-00181,2024-04-15,C0220,Fashion,Running Shoes,East,Online,1,91.25,0.1,82.12,21.51
+ORD-00182,2024-04-16,C0329,Electronics,Smart Watch,North,Online,1,146.26,0.05,138.95,48.59
+ORD-00183,2024-04-16,C0250,Beauty,Skincare Kit,North,Retail Store,2,49.71,0.1,89.48,36.32
+ORD-00184,2024-04-16,C0011,Beauty,Skincare Kit,West,Marketplace,1,55.5,0.05,52.72,20.0
+ORD-00185,2024-04-17,C0104,Fashion,Denim Jacket,North,Online,1,68.72,0.0,68.72,25.31
+ORD-00186,2024-04-17,C0014,Beauty,Hair Dryer,East,Retail Store,1,67.75,0.0,67.75,28.9
+ORD-00187,2024-04-17,C0239,Home & Kitchen,Cookware Set,West,Retail Store,1,109.91,0.05,104.41,33.19
+ORD-00188,2024-04-18,C0126,Electronics,Bluetooth Speaker,South,Marketplace,1,79.39,0.0,79.39,26.32
+ORD-00189,2024-04-19,C0030,Electronics,Smart Watch,South,Marketplace,1,158.41,0.0,158.41,50.76
+ORD-00190,2024-04-19,C0305,Electronics,Bluetooth Speaker,Central,Retail Store,2,79.92,0.0,159.84,52.4
+ORD-00191,2024-04-20,C0008,Electronics,Bluetooth Speaker,North,Online,1,80.37,0.05,76.35,34.1
+ORD-00192,2024-04-20,C0118,Home & Kitchen,Coffee Maker,West,Online,1,71.0,0.0,71.0,29.47
+ORD-00193,2024-04-20,C0188,Electronics,Bluetooth Speaker,North,Marketplace,2,74.23,0.0,148.46,61.89
+ORD-00194,2024-04-20,C0003,Fashion,Denim Jacket,Central,Retail Store,1,76.07,0.0,76.07,32.74
+ORD-00195,2024-04-22,C0132,Electronics,Smart Watch,East,Retail Store,2,158.07,0.0,316.14,95.76
+ORD-00196,2024-04-22,C0237,Fashion,Backpack,North,Marketplace,4,52.72,,168.7,71.86
+ORD-00197,2024-04-22,C0004,Home & Kitchen,Coffee Maker,West,Marketplace,1,68.37,0.0,68.37,21.63
+ORD-00198,2024-04-23,C0099,Fashion,Backpack,North,Retail Store,3,47.78,0.0,143.34,59.39
+ORD-00199,2024-04-24,C0029,Fashion,Running Shoes,South,Marketplace,2,92.61,0.0,185.22,78.97
+ORD-00200,2024-04-24,C0160,Sports,Yoga Mat,East,Online,2,29.2,0.1,52.56,21.94
+ORD-00201,2024-04-25,C0008,Home & Kitchen,Cookware Set,West,Retail Store,1,114.38,0.05,108.66,37.85
+ORD-00202,2024-04-25,C0309,Home & Kitchen,Air Fryer,East,Marketplace,1,93.81,0.0,93.81,30.1
+ORD-00203,2024-04-26,C0283,Fashion,Denim Jacket,Central,Online,1,70.1,,70.1,20.16
+ORD-00204,2024-04-26,C0017,Fashion,Backpack,East,Online,5,48.68,0.1,219.06,92.94
+ORD-00205,2024-04-26,C0043,Home & Kitchen,Cookware Set,South,Retail Store,2,112.72,0.15,191.62,62.61
+ORD-00206,2024-04-26,C0128,Fashion,Denim Jacket,South,Retail Store,1,68.31,0.0,68.31,20.17
+ORD-00207,2024-04-28,C0186,Fashion,Running Shoes,Central,Online,1,82.62,0.0,82.62,32.02
+ORD-00208,2024-04-28,C0076,Home & Kitchen,Air Fryer,West,Online,1,105.81,0.0,105.81,45.93
+ORD-00209,2024-04-28,C0013,Home & Kitchen,Coffee Maker,North,Online,1,64.29,0.0,64.29,26.93
+ORD-00210,2024-04-28,C0007,Sports,Yoga Mat,West,Online,2,27.02,0.1,48.64,21.0
+ORD-00211,2024-04-29,C0350,Fashion,Backpack,East,Marketplace,1,48.62,0.2,38.9,10.6
+ORD-00212,2024-04-29,C0080,Electronics,Smart Watch,South,Retail Store,2,142.92,0.2,228.67,85.67
+ORD-00213,2024-04-29,C0270,Sports,Dumbbell Set,North,Retail Store,2,90.22,0.1,162.4,56.08
+ORD-00214,2024-05-01,C0089,Beauty,Skincare Kit,Central,Online,2,57.55,0.0,115.1,34.1
+ORD-00215,2024-05-02,C0300,Electronics,Wireless Earbuds,North,Online,3,58.1,0.2,139.44,52.39
+ORD-00216,2024-05-03,C0005,Beauty,Skincare Kit,Central,Online,1,53.56,0.0,53.56,17.15
+ORD-00217,2024-05-03,C0008,Fashion,Denim Jacket,North,Marketplace,2,72.52,0.0,145.04,63.04
+ORD-00218,2024-05-03,C0305,Sports,Yoga Mat,,Marketplace,2,26.86,0.05,51.03,18.06
+ORD-00219,2024-05-03,C0316,Fashion,Running Shoes,North,Online,1,86.05,0.0,86.05,37.06
+ORD-00220,2024-05-04,C0041,Fashion,Running Shoes,,Marketplace,1,83.63,0.1,75.27,30.13
+ORD-00221,2024-05-05,C0051,Home & Kitchen,Coffee Maker,Central,Online,1,64.61,0.2,51.69,20.23
+ORD-00222,2024-05-05,C0079,Home & Kitchen,Coffee Maker,East,Online,1,69.67,0.1,62.7,19.22
+ORD-00223,2024-05-05,C0068,Fashion,Backpack,East,Retail Store,1,45.85,0.1,41.26,13.0
+ORD-00224,2024-05-06,C0017,Beauty,Hair Dryer,North,Online,1,59.93,0.0,59.93,18.01
+ORD-00225,2024-05-06,C0285,Sports,Yoga Mat,Central,Marketplace,2,28.91,0.0,57.82,25.3
+ORD-00226,2024-05-06,C0028,Beauty,Hair Dryer,South,Online,1,63.41,0.1,57.07,14.34
+ORD-00227,2024-05-06,C0180,Fashion,Denim Jacket,East,Retail Store,1,69.71,0.05,66.22,29.08
+ORD-00228,2024-05-06,C0004,Fashion,Running Shoes,Central,Online,1,81.94,0.15,69.65,19.84
+ORD-00229,2024-05-07,C0002,Home & Kitchen,Coffee Maker,West,Online,1,65.61,0.0,65.61,19.81
+ORD-00230,2024-05-07,C0156,Beauty,Skincare Kit,West,Online,5,51.72,0.0,258.6,85.76
+ORD-00231,2024-05-07,C0047,Home & Kitchen,Coffee Maker,North,Marketplace,1,72.31,0.0,72.31,26.19
+ORD-00232,2024-05-08,C0157,Home & Kitchen,Air Fryer,East,Retail Store,1,105.58,0.05,100.3,29.95
+ORD-00233,2024-05-09,C0006,Sports,Yoga Mat,East,Retail Store,1,28.56,0.1,25.7,7.76
+ORD-00234,2024-05-09,C0318,Fashion,Denim Jacket,North,Online,1,72.88,0.2,58.3,24.64
+ORD-00235,2024-05-09,C0202,Home & Kitchen,Coffee Maker,South,Online,2,71.35,0.0,142.7,41.59
+ORD-00236,2024-05-10,C0272,Sports,Yoga Mat,Central,Online,2,29.59,0.0,59.18,25.7
+ORD-00237,2024-05-11,C0010,Sports,Dumbbell Set,Central,Marketplace,1,79.75,0.0,79.75,27.9
+ORD-00238,2024-05-11,C0042,Home & Kitchen,Coffee Maker,Central,Online,2,64.67,0.0,129.34,41.52
+ORD-00239,2024-05-12,C0054,Fashion,Running Shoes,Central,Online,1,88.11,0.0,88.11,25.17
+ORD-00240,2024-05-13,C0108,Fashion,Running Shoes,Central,Retail Store,3,89.92,0.05,256.27,91.59
+ORD-00241,2024-05-13,C0037,Beauty,Skincare Kit,North,Retail Store,2,50.88,0.0,101.76,40.97
+ORD-00242,2024-05-13,C0003,Sports,Dumbbell Set,Central,Online,1,81.22,0.0,81.22,28.58
+ORD-00243,2024-05-14,C0054,Fashion,Denim Jacket,West,Online,2,71.7,0.05,136.23,54.49
+ORD-00244,2024-05-14,C0028,Beauty,Hair Dryer,Central,Online,3,61.56,0.1,166.21,57.22
+ORD-00245,2024-05-14,C0059,Fashion,Denim Jacket,West,Retail Store,1,73.54,0.0,73.54,26.29
+ORD-00246,2024-05-14,C0018,Sports,Yoga Mat,North,Online,5,29.71,0.0,148.55,43.66
+ORD-00247,2024-05-15,C0030,Home & Kitchen,Cookware Set,East,Retail Store,3,119.18,0.1,321.79,129.35
+ORD-00248,2024-05-15,C0144,Home & Kitchen,Cookware Set,West,Online,1,113.32,0.1,101.99,41.82
+ORD-00249,2024-05-15,C0059,Home & Kitchen,Cookware Set,North,Marketplace,2,111.44,0.1,200.59,71.24
+ORD-00250,2024-05-16,C0048,Sports,Dumbbell Set,East,Marketplace,2,88.33,0.0,176.66,77.71
+ORD-00251,2024-05-17,C0107,Fashion,Denim Jacket,West,Online,1,73.75,0.05,70.06,28.31
+ORD-00252,2024-05-17,C0214,Electronics,Smart Watch,East,Online,1,138.56,0.15,117.78,44.67
+ORD-00253,2024-05-18,C0057,Electronics,Wireless Earbuds,West,Online,3,56.72,0.0,170.16,59.98
+ORD-00254,2024-05-18,C0128,Fashion,Running Shoes,North,Marketplace,2,93.33,0.0,186.66,73.94
+ORD-00255,2024-05-18,C0328,Beauty,Hair Dryer,South,Retail Store,1,66.58,0.2,53.26,18.0
+ORD-00256,2024-05-18,C0102,Fashion,Running Shoes,Central,Retail Store,1,94.35,0.0,94.35,25.88
+ORD-00257,2024-05-19,C0292,Fashion,Denim Jacket,East,Online,1,75.21,0.1,67.69,23.1
+ORD-00258,2024-05-19,C0225,Beauty,Hair Dryer,North,Online,4,63.21,0.15,214.91,84.38
+ORD-00259,2024-05-19,C0003,Fashion,Running Shoes,North,Retail Store,2,87.96,,175.92,76.98
+ORD-00260,2024-05-20,C0071,Sports,Yoga Mat,East,Retail Store,1,27.58,0.1,24.82,10.49
+ORD-00261,2024-05-21,C0177,Fashion,Backpack,Central,Marketplace,3,50.18,0.0,150.54,50.85
+ORD-00262,2024-05-21,C0342,Beauty,Skincare Kit,North,Marketplace,3,54.73,0.15,139.56,43.72
+ORD-00263,2024-05-22,C0081,Beauty,Hair Dryer,North,Retail Store,1,60.47,0.15,51.4,22.62
+ORD-00264,2024-05-22,C0006,Fashion,Backpack,South,Retail Store,1,52.02,0.15,44.22,18.26
+ORD-00265,2024-05-22,C0118,Electronics,Wireless Earbuds,South,Marketplace,2,57.76,0.0,115.52,44.61
+ORD-00266,2024-05-22,C0009,Home & Kitchen,Cookware Set,North,Marketplace,1,110.43,0.1,99.39,38.37
+ORD-00267,2024-05-24,C0203,Electronics,Smart Watch,South,Marketplace,1,144.9,0.15,123.16,31.81
+ORD-00268,2024-05-24,C0097,Fashion,Running Shoes,West,Marketplace,2,94.27,0.05,179.11,73.3
+ORD-00269,2024-05-24,C0189,Electronics,Smart Watch,Central,Online,4,158.94,0.05,603.97,264.23
+ORD-00270,2024-05-25,C0268,Fashion,Running Shoes,South,Retail Store,1,88.86,0.0,88.86,33.71
+ORD-00271,2024-05-25,C0145,Home & Kitchen,Coffee Maker,West,Retail Store,3,74.04,0.15,188.8,79.88
+ORD-00272,2024-05-25,C0138,Electronics,Wireless Earbuds,Central,Online,4,62.54,0.0,250.16,106.24
+ORD-00273,2024-05-25,C0205,Electronics,Smart Watch,North,Retail Store,1,156.75,0.0,156.75,57.76
+ORD-00274,2024-05-26,C0252,Fashion,Running Shoes,Central,Online,1,94.12,0.15,80.0,31.1
+ORD-00275,2024-05-27,C0268,Electronics,Smart Watch,North,Online,2,146.18,0.15,248.51,107.27
+ORD-00276,2024-05-27,C0002,Sports,Yoga Mat,West,Online,2,30.19,0.2,48.3,15.9
+ORD-00277,2024-05-27,C0115,Beauty,Skincare Kit,West,Retail Store,1,54.67,0.0,54.67,19.12
+ORD-00278,2024-05-27,C0021,Beauty,Skincare Kit,Central,Retail Store,2,55.9,0.0,111.8,48.59
+ORD-00279,2024-05-27,C0263,Electronics,Bluetooth Speaker,East,Retail Store,2,74.93,0.0,149.86,41.58
+ORD-00280,2024-05-27,C0154,Beauty,Hair Dryer,West,Online,2,66.37,0.0,132.74,52.17
+ORD-00281,2024-05-27,C0069,Fashion,Backpack,North,Retail Store,2,52.59,0.15,89.4,23.04
+ORD-00282,2024-05-28,C0017,Home & Kitchen,Cookware Set,East,Online,1,115.24,0.05,109.48,28.87
+ORD-00283,2024-05-29,C0047,Electronics,Wireless Earbuds,Central,Online,1,63.59,0.0,63.59,23.09
+ORD-00284,2024-05-30,C0179,Fashion,Running Shoes,North,Online,1,87.27,0.0,87.27,35.28
+ORD-00285,2024-05-31,C0019,Beauty,Hair Dryer,North,Marketplace,4,60.93,0.0,243.72,68.98
+ORD-00286,2024-05-31,C0006,Electronics,Wireless Earbuds,West,Online,4,55.34,0.15,188.16,71.08
+ORD-00287,2024-05-31,C0279,Electronics,Wireless Earbuds,,Retail Store,40,61.69,0.1,2220.84,926.73
+ORD-00288,2024-05-31,C0210,Home & Kitchen,Coffee Maker,East,Marketplace,1,69.61,0.0,69.61,23.65
+ORD-00289,2024-05-31,C0019,Fashion,Running Shoes,South,Online,2,86.25,0.0,172.5,60.74
+ORD-00290,2024-06-01,C0036,Fashion,Running Shoes,North,Marketplace,1,90.54,0.0,90.54,25.35
+ORD-00291,2024-06-02,C0332,Home & Kitchen,Cookware Set,West,Online,1,115.8,0.0,115.8,35.22
+ORD-00292,2024-06-03,C0181,Home & Kitchen,Air Fryer,South,Online,1,98.18,0.15,83.45,22.93
+ORD-00293,2024-06-03,C0137,Electronics,Wireless Earbuds,West,Online,3,62.42,0.05,177.9,53.91
+ORD-00294,2024-06-04,C0039,Electronics,Wireless Earbuds,East,Retail Store,1,60.59,0.0,60.59,19.48
+ORD-00295,2024-06-04,C0037,Electronics,Smart Watch,South,Marketplace,2,155.26,0.1,279.47,97.8
+ORD-00296,2024-06-05,C0002,Fashion,Backpack,South,Retail Store,5,49.65,0.0,248.25,62.68
+ORD-00297,2024-06-06,C0191,Beauty,Hair Dryer,West,Retail Store,2,69.03,0.0,138.06,35.64
+ORD-00298,2024-06-06,C0002,Home & Kitchen,Cookware Set,South,Online,1,114.08,0.05,108.38,30.37
+ORD-00299,2024-06-06,C0001,Electronics,Smart Watch,Central,Marketplace,4,143.33,0.0,573.32,169.09
+ORD-00300,2024-06-06,C0192,Home & Kitchen,Cookware Set,East,Online,2,111.24,0.0,222.48,74.42
+ORD-00301,2024-06-08,C0317,Sports,Dumbbell Set,Central,Online,1,84.73,0.1,76.26,30.36
+ORD-00302,2024-06-08,C0206,Home & Kitchen,Air Fryer,East,Marketplace,2,100.8,0.15,171.36,47.11
+ORD-00303,2024-06-09,C0085,Fashion,Running Shoes,East,Online,3,92.22,0.0,276.66,123.9
+ORD-00304,2024-06-09,C0090,Fashion,Running Shoes,East,Online,1,86.66,0.05,82.33,33.3
+ORD-00305,2024-06-09,C0074,Home & Kitchen,Coffee Maker,East,Online,1,63.62,0.0,63.62,23.49
+ORD-00306,2024-06-09,C0043,Home & Kitchen,Cookware Set,East,Online,1,121.52,0.05,115.44,38.41
+ORD-00307,2024-06-09,C0102,Fashion,Running Shoes,Central,Marketplace,1,96.1,0.0,96.1,32.46
+ORD-00308,2024-06-09,C0072,Fashion,Running Shoes,West,Online,2,86.07,0.05,163.53,67.84
+ORD-00309,2024-06-09,C0132,Beauty,Skincare Kit,North,Marketplace,1,51.27,0.0,51.27,22.0
+ORD-00310,2024-06-09,C0285,Fashion,Denim Jacket,North,Online,1,71.42,0.15,60.71,24.62
+ORD-00311,2024-06-10,C0347,Electronics,Wireless Earbuds,North,Retail Store,1,58.3,0.15,49.56,18.85
+ORD-00312,2024-06-10,C0005,Electronics,Wireless Earbuds,West,Retail Store,1,56.65,0.0,56.65,25.33
+ORD-00313,2024-06-10,C0059,Home & Kitchen,Cookware Set,South,Retail Store,1,116.09,0.1,104.48,32.55
+ORD-00314,2024-06-10,C0016,Sports,Yoga Mat,South,Retail Store,2,29.64,0.0,59.28,23.74
+ORD-00315,2024-06-11,C0050,Electronics,Wireless Earbuds,Central,Retail Store,1,57.54,0.1,51.79,19.67
+ORD-00316,2024-06-11,C0035,Electronics,Wireless Earbuds,North,Retail Store,1,58.02,0.0,58.02,22.22
+ORD-00317,2024-06-11,C0015,Fashion,Backpack,North,Marketplace,3,45.39,0.0,136.17,47.34
+ORD-00318,2024-06-11,C0210,Home & Kitchen,Cookware Set,North,Online,5,126.96,0.05,603.06,167.67
+ORD-00319,2024-06-13,C0093,Electronics,Bluetooth Speaker,South,Online,1,77.82,0.0,77.82,32.69
+ORD-00320,2024-06-13,C0298,Electronics,Bluetooth Speaker,North,Retail Store,1,76.83,0.05,72.99,27.87
+ORD-00321,2024-06-16,C0002,Fashion,Backpack,West,Online,1,45.76,0.05,43.47,13.55
+ORD-00322,2024-06-16,C0004,Fashion,Running Shoes,West,Online,1,90.91,0.0,90.91,40.11
+ORD-00323,2024-06-17,C0064,Fashion,Backpack,North,Marketplace,1,51.85,0.0,51.85,14.73
+ORD-00324,2024-06-17,C0005,Home & Kitchen,Air Fryer,East,Online,4,91.73,,348.57,89.8
+ORD-00325,2024-06-17,C0030,Fashion,Running Shoes,South,Online,2,83.95,0.05,159.5,52.39
+ORD-00326,2024-06-18,C0341,Sports,Yoga Mat,North,Retail Store,1,27.36,0.0,27.36,7.08
+ORD-00327,2024-06-18,C0020,Home & Kitchen,Coffee Maker,East,Online,5,70.13,0.0,350.65,128.82
+ORD-00328,2024-06-19,C0018,Home & Kitchen,Cookware Set,West,Online,1,127.02,0.05,120.67,44.29
+ORD-00329,2024-06-19,C0122,Electronics,Bluetooth Speaker,South,Online,1,78.21,0.05,74.3,31.86
+ORD-00330,2024-06-19,C0094,Fashion,Backpack,West,Online,1,47.78,0.1,43.0,19.05
+ORD-00331,2024-06-20,C0125,Electronics,Wireless Earbuds,Central,Online,1,61.51,0.0,61.51,24.67
+ORD-00332,2024-06-21,C0056,Home & Kitchen,Air Fryer,North,Marketplace,3,102.84,0.05,293.09,103.86
+ORD-00333,2024-06-21,C0244,Beauty,Skincare Kit,North,Online,1,51.81,0.05,49.22,17.15
+ORD-00334,2024-06-21,C0010,Electronics,Wireless Earbuds,South,Online,2,55.8,0.0,111.6,45.36
+ORD-00335,2024-06-21,C0071,Sports,Dumbbell Set,Central,Retail Store,1,82.09,0.0,82.09,26.88
+ORD-00336,2024-06-21,C0173,Home & Kitchen,Cookware Set,North,Online,4,124.25,0.0,497.0,205.64
+ORD-00337,2024-06-22,C0267,Home & Kitchen,Cookware Set,East,Online,2,122.71,0.1,220.88,84.99
+ORD-00338,2024-06-22,C0054,Fashion,Running Shoes,East,Online,1,91.36,0.0,91.36,37.54
+ORD-00339,2024-06-23,C0120,Fashion,Backpack,North,Online,1,51.58,0.05,49.0,15.22
+ORD-00340,2024-06-23,C0004,Home & Kitchen,Cookware Set,North,Online,4,114.76,0.05,436.09,151.19
+ORD-00341,2024-06-24,C0014,Sports,Yoga Mat,North,Online,1,28.26,0.0,28.26,8.56
+ORD-00342,2024-06-24,C0004,Sports,Dumbbell Set,North,Marketplace,1,77.85,0.1,70.06,30.72
+ORD-00343,2024-06-25,C0191,Electronics,Bluetooth Speaker,East,Marketplace,3,83.66,0.05,238.43,87.01
+ORD-00344,2024-06-25,C0035,Beauty,Skincare Kit,Central,Marketplace,1,54.71,0.0,54.71,14.04
+ORD-00345,2024-06-25,C0189,Home & Kitchen,Air Fryer,South,Online,1,95.8,0.1,86.22,37.87
+ORD-00346,2024-06-26,C0004,Sports,Dumbbell Set,South,Retail Store,1,78.21,0.05,74.3,27.22
+ORD-00347,2024-06-26,C0264,Home & Kitchen,Air Fryer,South,Retail Store,1,102.54,0.0,102.54,45.31
+ORD-00348,2024-06-27,C0248,Home & Kitchen,Air Fryer,Central,Online,1,102.94,,92.65,38.98
+ORD-00349,2024-06-28,C0005,Beauty,Skincare Kit,Central,Marketplace,1,55.44,0.05,52.67,18.83
+ORD-00350,2024-06-28,C0001,Beauty,Hair Dryer,West,Retail Store,1,60.97,0.0,60.97,25.52
+ORD-00351,2024-06-28,C0003,Electronics,Smart Watch,East,Online,1,158.85,0.2,127.08,44.0
+ORD-00352,2024-06-29,C0259,Fashion,Denim Jacket,North,Marketplace,1,77.0,0.05,73.15,19.42
+ORD-00353,2024-06-30,C0025,Home & Kitchen,Coffee Maker,Central,Online,4,70.74,0.05,268.81,110.19
+ORD-00354,2024-06-30,C0112,Fashion,Denim Jacket,North,Online,2,75.79,0.0,151.58,64.96
+ORD-00355,2024-06-30,C0071,Fashion,Denim Jacket,North,Online,1,78.79,0.0,78.79,22.45
+ORD-00356,2024-06-30,C0226,Sports,Dumbbell Set,West,Online,1,89.76,0.0,89.76,32.13
+ORD-00357,2024-07-01,C0091,Sports,Dumbbell Set,,Marketplace,2,85.29,0.05,162.05,44.32
+ORD-00358,2024-07-01,C0095,Fashion,Backpack,North,Retail Store,1,48.35,0.05,45.93,17.86
+ORD-00359,2024-07-01,C0343,Fashion,Backpack,East,Online,1,47.93,0.1,43.14,14.0
+ORD-00360,2024-07-01,C0012,Sports,Yoga Mat,North,Retail Store,2,30.48,0.0,60.96,16.17
+ORD-00361,2024-07-01,C0246,Electronics,Bluetooth Speaker,South,Marketplace,1,80.83,0.1,72.75,30.24
+ORD-00362,2024-07-01,C0003,Beauty,Skincare Kit,West,Marketplace,2,50.35,0.1,90.63,26.27
+ORD-00363,2024-07-02,C0087,Beauty,Hair Dryer,North,Marketplace,3,60.34,0.1,162.92,52.74
+ORD-00364,2024-07-02,C0278,Electronics,Smart Watch,West,Marketplace,3,158.54,0.1,428.06,123.03
+ORD-00365,2024-07-02,C0161,Sports,Yoga Mat,North,Retail Store,1,30.78,0.15,26.16,10.88
+ORD-00366,2024-07-03,C0171,Beauty,Skincare Kit,West,Online,1,57.9,0.0,57.9,21.03
+ORD-00367,2024-07-03,C0030,Home & Kitchen,Coffee Maker,North,Marketplace,1,68.2,0.05,64.79,27.49
+ORD-00368,2024-07-04,C0068,Fashion,Running Shoes,West,Online,2,93.05,0.2,148.88,38.41
+ORD-00369,2024-07-04,C0054,Fashion,Running Shoes,West,Online,4,93.67,0.05,355.95,155.71
+ORD-00370,2024-07-05,C0102,Sports,Yoga Mat,West,Online,4,28.14,0.0,112.56,49.18
+ORD-00371,2024-07-05,C0082,Sports,Dumbbell Set,South,Online,1,79.23,0.2,63.38,17.14
+ORD-00372,2024-07-06,C0044,Beauty,Hair Dryer,South,Retail Store,3,69.09,0.0,207.27,80.8
+ORD-00373,2024-07-07,C0039,Fashion,Backpack,Central,Marketplace,1,45.32,0.0,45.32,14.98
+ORD-00374,2024-07-08,C0027,Electronics,Smart Watch,West,Online,3,151.32,0.0,453.96,178.18
+ORD-00375,2024-07-09,C0053,Sports,Yoga Mat,North,Retail Store,1,29.7,0.0,29.7,9.51
+ORD-00376,2024-07-10,C0012,Electronics,Smart Watch,North,Online,1,153.33,0.0,153.33,63.1
+ORD-00377,2024-07-10,C0270,Electronics,Bluetooth Speaker,South,Retail Store,1,75.91,0.0,75.91,27.19
+ORD-00378,2024-07-11,C0134,Electronics,Wireless Earbuds,West,Online,4,61.09,0.15,207.71,71.31
+ORD-00379,2024-07-12,C0010,Sports,Dumbbell Set,South,Online,1,80.19,0.0,80.19,30.73
+ORD-00380,2024-07-12,C0175,Fashion,Running Shoes,Central,Retail Store,1,93.69,0.05,89.01,35.57
+ORD-00381,2024-07-12,C0255,Home & Kitchen,Air Fryer,East,Retail Store,1,94.55,0.15,80.37,33.91
+ORD-00382,2024-07-12,C0025,Electronics,Smart Watch,Central,Online,1,153.69,0.1,138.32,42.71
+ORD-00383,2024-07-12,C0012,Home & Kitchen,Cookware Set,Central,Online,4,124.4,0.0,497.6,207.17
+ORD-00384,2024-07-13,C0001,Beauty,Skincare Kit,East,Online,1,51.31,0.0,51.31,20.09
+ORD-00385,2024-07-13,C0002,Sports,Dumbbell Set,Central,Retail Store,1,80.48,0.05,76.46,29.25
+ORD-00386,2024-07-13,C0209,Fashion,Denim Jacket,East,Online,2,77.3,0.1,139.14,49.97
+ORD-00387,2024-07-13,C0342,Fashion,Denim Jacket,North,Online,1,69.1,0.05,65.64,20.31
+ORD-00388,2024-07-13,C0002,Beauty,Hair Dryer,South,Marketplace,1,60.83,0.0,60.83,22.17
+ORD-00389,2024-07-15,C0201,Sports,Yoga Mat,,Retail Store,1,28.79,0.1,25.91,7.15
+ORD-00390,2024-07-16,C0004,Home & Kitchen,Air Fryer,Central,Online,1,105.81,0.05,100.52,31.57
+ORD-00391,2024-07-16,C0130,Sports,Dumbbell Set,Central,Retail Store,1,84.83,0.05,80.59,22.75
+ORD-00392,2024-07-16,C0205,Fashion,Running Shoes,North,Online,1,87.4,0.15,74.29,22.79
+ORD-00393,2024-07-17,C0052,Sports,Dumbbell Set,North,Online,1,90.43,0.1,81.39,34.21
+ORD-00394,2024-07-17,C0001,Electronics,Smart Watch,East,Retail Store,2,148.13,0.05,281.45,71.6
+ORD-00395,2024-07-18,C0131,Electronics,Smart Watch,East,Online,3,147.42,0.05,420.15,122.97
+ORD-00396,2024-07-19,C0345,Sports,Yoga Mat,West,Online,3,28.59,0.05,81.48,27.33
+ORD-00397,2024-07-19,C0029,Fashion,Backpack,South,Marketplace,1,47.53,0.05,45.15,18.83
+ORD-00398,2024-07-19,C0017,Electronics,Bluetooth Speaker,Central,Retail Store,1,76.8,0.0,76.8,31.91
+ORD-00399,2024-07-19,C0009,Sports,Yoga Mat,East,Marketplace,5,29.87,0.1,134.42,43.97
+ORD-00400,2024-07-20,C0115,Electronics,Smart Watch,South,Marketplace,2,138.05,0.05,262.3,96.2
+ORD-00401,2024-07-20,C0131,Fashion,Backpack,East,Online,1,50.43,0.0,50.43,15.88
+ORD-00402,2024-07-21,C0225,Electronics,Bluetooth Speaker,Central,Retail Store,1,75.22,0.0,75.22,28.25
+ORD-00403,2024-07-21,C0204,Electronics,Wireless Earbuds,South,Online,1,57.91,0.1,52.12,18.11
+ORD-00404,2024-07-22,C0282,Beauty,Hair Dryer,East,Retail Store,1,60.38,0.05,57.36,23.66
+ORD-00405,2024-07-22,C0232,Sports,Yoga Mat,Central,Online,1,29.24,0.0,29.24,12.25
+ORD-00406,2024-07-23,C0027,Electronics,Smart Watch,North,Online,1,154.47,0.0,154.47,67.17
+ORD-00407,2024-07-23,C0115,Electronics,Smart Watch,East,Online,4,145.53,0.0,582.12,166.53
+ORD-00408,2024-07-23,C0037,Fashion,Denim Jacket,West,Retail Store,2,70.01,0.2,112.02,37.97
+ORD-00409,2024-07-24,C0044,Electronics,Wireless Earbuds,Central,Online,2,56.42,0.15,95.91,24.99
+ORD-00410,2024-07-25,C0306,Beauty,Skincare Kit,North,Retail Store,1,56.75,0.05,53.91,16.18
+ORD-00411,2024-07-25,C0169,Sports,Yoga Mat,West,Marketplace,2,27.92,0.0,55.84,16.54
+ORD-00412,2024-07-25,C0334,Beauty,Skincare Kit,,Retail Store,2,56.37,0.1,101.47,35.33
+ORD-00413,2024-07-25,C0068,Electronics,Bluetooth Speaker,South,Online,1,76.87,0.05,73.03,20.95
+ORD-00414,2024-07-25,C0108,Electronics,Bluetooth Speaker,West,Online,2,75.07,0.2,120.11,31.42
+ORD-00415,2024-07-25,C0090,Fashion,Backpack,East,Marketplace,2,50.78,,101.56,31.04
+ORD-00416,2024-07-25,C0007,Electronics,Wireless Earbuds,West,Retail Store,3,58.7,0.0,176.1,75.53
+ORD-00417,2024-07-25,C0025,Fashion,Running Shoes,South,Online,1,82.33,0.05,78.21,25.01
+ORD-00418,2024-07-26,C0105,Home & Kitchen,Cookware Set,North,Marketplace,3,127.76,0.0,383.28,163.24
+ORD-00419,2024-07-26,C0004,Beauty,Skincare Kit,Central,Online,1,50.96,0.05,48.41,21.04
+ORD-00420,2024-07-27,C0306,Electronics,Bluetooth Speaker,South,Online,1,77.15,0.1,69.44,21.62
+ORD-00421,2024-07-27,C0009,Beauty,Skincare Kit,North,Online,1,53.0,0.0,53.0,15.0
+ORD-00422,2024-07-28,C0018,Beauty,Skincare Kit,Central,Online,1,53.91,0.0,53.91,22.55
+ORD-00423,2024-07-29,C0210,Home & Kitchen,Air Fryer,Central,Online,1,103.52,0.05,98.34,42.79
+ORD-00424,2024-07-30,C0006,Home & Kitchen,Coffee Maker,West,Retail Store,1,63.55,0.1,57.2,15.6
+ORD-00425,2024-07-30,C0287,Electronics,Wireless Earbuds,East,Online,2,63.08,0.0,126.16,53.44
+ORD-00426,2024-07-30,C0190,Home & Kitchen,Cookware Set,South,Retail Store,1,121.78,0.0,121.78,53.95
+ORD-00427,2024-07-30,C0004,Home & Kitchen,Air Fryer,West,Marketplace,5,106.14,0.05,504.16,154.17
+ORD-00428,2024-07-31,C0174,Electronics,Smart Watch,West,Marketplace,1,156.57,0.0,156.57,43.91
+ORD-00429,2024-07-31,C0146,Fashion,Denim Jacket,East,Online,2,79.07,0.1,142.33,49.4
+ORD-00430,2024-08-01,C0206,Fashion,Denim Jacket,West,Retail Store,4,75.2,0.05,285.76,97.73
+ORD-00431,2024-08-02,C0244,Electronics,Smart Watch,East,Online,3,145.6,,436.8,167.13
+ORD-00432,2024-08-03,C0186,Electronics,Bluetooth Speaker,Central,Retail Store,2,78.28,0.1,140.9,56.69
+ORD-00433,2024-08-03,C0127,Electronics,Smart Watch,West,Online,2,152.77,0.05,290.26,86.77
+ORD-00434,2024-08-04,C0043,Fashion,Backpack,South,Retail Store,1,48.43,0.0,48.43,13.57
+ORD-00435,2024-08-04,C0176,Home & Kitchen,Coffee Maker,West,Online,1,71.56,0.05,67.98,26.22
+ORD-00436,2024-08-04,C0322,Electronics,Wireless Earbuds,South,Retail Store,1,55.15,0.15,46.88,18.53
+ORD-00437,2024-08-05,C0128,Electronics,Bluetooth Speaker,South,Online,1,83.17,0.1,74.85,29.67
+ORD-00438,2024-08-06,C0161,Sports,Dumbbell Set,Central,Online,1,80.02,0.0,80.02,35.2
+ORD-00439,2024-08-06,C0074,Home & Kitchen,Air Fryer,East,Retail Store,1,106.03,0.1,95.43,37.58
+ORD-00440,2024-08-06,C0205,Fashion,Backpack,North,Online,4,46.3,0.0,185.2,82.39
+ORD-00441,2024-08-06,C0349,Fashion,Running Shoes,South,Retail Store,3,83.72,0.05,238.6,69.75
+ORD-00442,2024-08-06,C0013,Electronics,Bluetooth Speaker,Central,Retail Store,3,82.94,0.05,236.38,94.27
+ORD-00443,2024-08-07,C0019,Home & Kitchen,Air Fryer,West,Retail Store,2,104.05,0.0,208.1,64.92
+ORD-00444,2024-08-07,C0109,Electronics,Wireless Earbuds,Central,Retail Store,1,61.25,,61.25,20.91
+ORD-00445,2024-08-07,C0088,Beauty,Skincare Kit,East,Retail Store,1,57.98,0.15,49.28,13.92
+ORD-00446,2024-08-08,C0121,Home & Kitchen,Coffee Maker,,Marketplace,2,66.47,0.0,132.94,34.29
+ORD-00447,2024-08-08,C0003,Fashion,Running Shoes,North,Online,2,93.65,0.1,168.57,63.47
+ORD-00448,2024-08-09,C0064,Electronics,Smart Watch,North,Retail Store,1,145.47,0.05,138.2,59.75
+ORD-00449,2024-08-10,C0126,Beauty,Hair Dryer,West,Retail Store,1,64.38,0.05,61.16,18.35
+ORD-00450,2024-08-10,C0127,Electronics,Bluetooth Speaker,West,Online,1,78.31,0.0,78.31,34.91
+ORD-00451,2024-08-10,C0158,Fashion,Denim Jacket,East,Online,1,68.15,0.0,68.15,27.63
+ORD-00452,2024-08-10,C0187,Sports,Yoga Mat,West,Online,1,29.35,0.0,29.35,12.89
+ORD-00453,2024-08-11,C0151,Beauty,Skincare Kit,East,Retail Store,1,56.14,0.05,53.33,14.42
+ORD-00454,2024-08-11,C0223,Fashion,Denim Jacket,West,Online,2,70.15,0.2,112.24,50.39
+ORD-00455,2024-08-13,C0143,Sports,Yoga Mat,West,Retail Store,4,31.0,0.15,105.4,37.04
+ORD-00456,2024-08-14,C0108,Electronics,Bluetooth Speaker,East,Retail Store,1,79.38,0.0,79.38,28.99
+ORD-00457,2024-08-14,C0135,Sports,Dumbbell Set,West,Retail Store,2,79.68,0.0,159.36,50.91
+ORD-00458,2024-08-15,C0007,Fashion,Denim Jacket,South,Online,3,75.73,0.0,227.19,89.07
+ORD-00459,2024-08-15,C0032,Home & Kitchen,Cookware Set,West,Retail Store,1,113.13,0.2,90.5,24.91
+ORD-00460,2024-08-15,C0104,Home & Kitchen,Air Fryer,Central,Retail Store,2,92.09,0.0,184.18,55.83
+ORD-00461,2024-08-16,C0270,Beauty,Skincare Kit,South,Online,1,55.6,0.0,55.6,20.21
+ORD-00462,2024-08-16,C0168,Sports,Dumbbell Set,West,Online,2,78.77,0.05,149.66,56.63
+ORD-00463,2024-08-17,C0006,Fashion,Backpack,North,Online,1,45.91,0.05,43.61,12.51
+ORD-00464,2024-08-17,C0130,Electronics,Wireless Earbuds,South,Marketplace,4,61.27,0.0,245.08,73.18
+ORD-00465,2024-08-18,C0022,Fashion,Running Shoes,West,Online,4,82.67,0.05,314.15,116.3
+ORD-00466,2024-08-18,C0194,Beauty,Skincare Kit,South,Online,1,56.68,0.0,56.68,21.64
+ORD-00467,2024-08-18,C0244,Home & Kitchen,Cookware Set,South,Online,1,124.64,0.0,124.64,55.12
+ORD-00468,2024-08-18,C0130,Beauty,Hair Dryer,South,Online,1,60.33,0.0,60.33,26.16
+ORD-00469,2024-08-19,C0129,Beauty,Skincare Kit,North,Online,2,54.16,0.0,108.32,47.58
+ORD-00470,2024-08-20,C0047,Electronics,Wireless Earbuds,West,Retail Store,2,55.19,0.2,88.3,39.3
+ORD-00471,2024-08-20,C0077,Fashion,Denim Jacket,North,Online,1,75.57,0.05,71.79,30.11
+ORD-00472,2024-08-20,C0265,Electronics,Bluetooth Speaker,South,Marketplace,3,73.48,0.1,198.4,55.27
+ORD-00473,2024-08-20,C0189,Fashion,Running Shoes,South,Online,1,95.33,0.0,95.33,27.68
+ORD-00474,2024-08-21,C0102,Home & Kitchen,Coffee Maker,Central,Online,1,65.77,0.1,59.19,16.63
+ORD-00475,2024-08-22,C0054,Beauty,Hair Dryer,Central,Retail Store,1,65.87,0.2,52.7,17.14
+ORD-00476,2024-08-22,C0003,Sports,Yoga Mat,North,Retail Store,1,27.28,0.0,27.28,8.87
+ORD-00477,2024-08-22,C0011,Home & Kitchen,Cookware Set,,Marketplace,1,113.47,0.2,90.78,38.6
+ORD-00478,2024-08-23,C0018,Fashion,Running Shoes,West,Online,1,88.3,0.05,83.88,26.02
+ORD-00479,2024-08-24,C0055,Fashion,Backpack,South,Retail Store,1,49.57,0.1,44.61,17.58
+ORD-00480,2024-08-24,C0314,Fashion,Backpack,West,Retail Store,4,52.91,0.0,211.64,73.26
+ORD-00481,2024-08-25,C0096,Fashion,Backpack,Central,Online,1,45.28,0.05,43.02,11.14
+ORD-00482,2024-08-25,C0025,Beauty,Hair Dryer,North,Marketplace,4,58.88,0.05,223.74,61.72
+ORD-00483,2024-08-26,C0007,Sports,Dumbbell Set,Central,Online,2,81.99,0.2,131.18,52.91
+ORD-00484,2024-08-26,C0046,Beauty,Hair Dryer,North,Online,2,62.63,0.15,106.47,32.23
+ORD-00485,2024-08-26,C0237,Electronics,Smart Watch,South,Retail Store,1,158.15,0.0,158.15,67.88
+ORD-00486,2024-08-26,C0058,Fashion,Running Shoes,East,Retail Store,2,94.88,0.15,161.3,71.72
+ORD-00487,2024-08-27,C0214,Home & Kitchen,Cookware Set,,Marketplace,1,126.25,0.15,107.31,47.68
+ORD-00488,2024-08-27,C0230,Fashion,Running Shoes,East,Marketplace,1,83.92,0.05,79.72,33.16
+ORD-00489,2024-08-28,C0007,Fashion,Running Shoes,North,Online,1,87.75,0.0,87.75,27.29
+ORD-00490,2024-08-29,C0136,Beauty,Skincare Kit,South,Retail Store,1,56.12,0.0,56.12,21.18
+ORD-00491,2024-08-30,C0323,Home & Kitchen,Cookware Set,,Marketplace,4,115.43,0.0,461.72,206.3
+ORD-00492,2024-08-30,C0063,Home & Kitchen,Air Fryer,East,Online,5,101.59,0.0,507.95,128.2
+ORD-00493,2024-08-30,C0003,Home & Kitchen,Cookware Set,North,Online,53,114.0,0.2,4833.6,1659.49
+ORD-00494,2024-08-30,C0301,Sports,Yoga Mat,East,Marketplace,1,28.18,0.0,28.18,10.46
+ORD-00495,2024-08-30,C0277,Home & Kitchen,Coffee Maker,East,Online,3,72.98,0.05,207.99,72.01
+ORD-00496,2024-08-30,C0103,Electronics,Wireless Earbuds,North,Marketplace,2,56.64,0.05,107.62,37.24
+ORD-00497,2024-08-30,C0114,Sports,Dumbbell Set,South,Online,1,90.24,0.05,85.73,30.52
+ORD-00498,2024-08-31,C0021,Electronics,Bluetooth Speaker,Central,Marketplace,1,76.55,0.0,76.55,25.06
+ORD-00499,2024-09-01,C0239,Fashion,Denim Jacket,West,Retail Store,2,68.36,0.05,129.88,35.44
+ORD-00500,2024-09-01,C0094,Beauty,Hair Dryer,North,Retail Store,1,61.49,0.05,58.42,22.76
+ORD-00501,2024-09-02,C0002,Home & Kitchen,Air Fryer,North,Retail Store,1,93.79,0.05,89.1,31.42
+ORD-00502,2024-09-02,C0169,Home & Kitchen,Coffee Maker,South,Online,2,69.08,0.0,138.16,62.07
+ORD-00503,2024-09-03,C0318,Home & Kitchen,Air Fryer,East,Retail Store,1,92.87,0.1,83.58,23.24
+ORD-00504,2024-09-03,C0245,Electronics,Smart Watch,East,Marketplace,1,152.01,0.0,152.01,59.1
+ORD-00505,2024-09-03,C0033,Electronics,Smart Watch,West,Marketplace,1,157.94,0.05,150.04,59.38
+ORD-00506,2024-09-03,C0003,Electronics,Bluetooth Speaker,North,Marketplace,2,77.26,0.0,154.52,38.71
+ORD-00507,2024-09-03,C0311,Home & Kitchen,Cookware Set,North,Retail Store,5,112.69,0.0,563.45,187.7
+ORD-00508,2024-09-04,C0309,Fashion,Running Shoes,West,Retail Store,3,87.58,0.1,236.47,100.59
+ORD-00509,2024-09-04,C0106,Electronics,Wireless Earbuds,Central,Retail Store,2,61.7,0.0,123.4,48.98
+ORD-00510,2024-09-04,C0151,Sports,Yoga Mat,North,Retail Store,2,29.42,0.15,50.01,18.97
+ORD-00511,2024-09-05,C0082,Fashion,Backpack,South,Retail Store,2,45.87,0.15,77.98,19.71
+ORD-00512,2024-09-05,C0069,Electronics,Wireless Earbuds,West,Online,1,59.35,0.0,59.35,21.6
+ORD-00513,2024-09-06,C0008,Beauty,Hair Dryer,North,Online,1,63.67,0.0,63.67,25.72
+ORD-00514,2024-09-07,C0006,Electronics,Wireless Earbuds,Central,Retail Store,2,57.37,0.0,114.74,38.56
+ORD-00515,2024-09-09,C0024,Fashion,Denim Jacket,South,Online,2,69.38,0.15,117.95,43.53
+ORD-00516,2024-09-10,C0249,Fashion,Running Shoes,East,Online,1,95.85,0.05,91.06,39.98
+ORD-00517,2024-09-10,C0011,Fashion,Running Shoes,South,Online,3,84.39,0.0,253.17,70.33
+ORD-00518,2024-09-10,C0023,Sports,Dumbbell Set,West,Marketplace,2,79.87,0.05,151.75,67.81
+ORD-00519,2024-09-10,C0112,Sports,Dumbbell Set,North,Marketplace,1,79.24,0.0,79.24,21.42
+ORD-00520,2024-09-10,C0021,Home & Kitchen,Air Fryer,North,Retail Store,1,100.11,0.05,95.1,27.73
+ORD-00521,2024-09-11,C0013,Fashion,Denim Jacket,East,Marketplace,1,73.33,0.05,69.66,30.29
+ORD-00522,2024-09-11,C0118,Sports,Dumbbell Set,,Marketplace,1,80.63,0.0,80.63,24.61
+ORD-00523,2024-09-11,C0054,Beauty,Skincare Kit,West,Online,1,53.39,0.1,48.05,14.21
+ORD-00524,2024-09-12,C0144,Sports,Yoga Mat,West,Online,1,29.81,0.0,29.81,9.82
+ORD-00525,2024-09-13,C0294,Home & Kitchen,Cookware Set,East,Online,1,114.84,0.05,109.1,36.49
+ORD-00526,2024-09-13,C0012,Home & Kitchen,Air Fryer,North,Online,1,105.58,0.05,100.3,44.14
+ORD-00527,2024-09-14,C0295,Fashion,Running Shoes,East,Retail Store,2,86.24,0.2,137.98,60.45
+ORD-00528,2024-09-14,C0288,Beauty,Hair Dryer,Central,Online,2,60.91,0.0,121.82,37.1
+ORD-00529,2024-09-14,C0245,Sports,Dumbbell Set,West,Marketplace,1,90.11,0.15,76.59,32.85
+ORD-00530,2024-09-15,C0146,Fashion,Backpack,West,Retail Store,1,51.43,0.0,51.43,20.66
+ORD-00531,2024-09-16,C0141,Beauty,Skincare Kit,South,Online,1,52.64,0.15,44.74,15.67
+ORD-00532,2024-09-16,C0150,Fashion,Running Shoes,East,Marketplace,1,93.86,0.0,93.86,39.16
+ORD-00533,2024-09-16,C0173,Home & Kitchen,Coffee Maker,West,Marketplace,1,69.21,0.1,62.29,18.19
+ORD-00534,2024-09-18,C0001,Home & Kitchen,Cookware Set,West,Retail Store,1,116.08,0.0,116.08,33.49
+ORD-00535,2024-09-18,C0323,Fashion,Running Shoes,Central,Retail Store,1,93.84,0.2,75.07,21.14
+ORD-00536,2024-09-20,C0127,Beauty,Hair Dryer,West,Marketplace,5,66.58,0.2,266.32,117.2
+ORD-00537,2024-09-20,C0219,Fashion,Denim Jacket,South,Retail Store,1,71.61,0.0,71.61,26.1
+ORD-00538,2024-09-20,C0057,Beauty,Hair Dryer,South,Marketplace,3,65.09,0.05,185.51,52.06
+ORD-00539,2024-09-20,C0001,Electronics,Wireless Earbuds,West,Online,1,57.77,0.05,54.88,20.71
+ORD-00540,2024-09-21,C0098,Beauty,Skincare Kit,Central,Retail Store,1,49.69,0.0,49.69,15.45
+ORD-00541,2024-09-21,C0097,Fashion,Running Shoes,Central,Retail Store,4,95.58,0.05,363.2,120.64
+ORD-00542,2024-09-21,C0074,Sports,Dumbbell Set,West,Online,1,84.67,0.05,80.44,30.61
+ORD-00543,2024-09-22,C0047,Fashion,Running Shoes,East,Online,2,90.4,0.05,171.76,67.8
+ORD-00544,2024-09-23,C0027,Fashion,Running Shoes,Central,Online,5,90.42,0.0,452.1,144.42
+ORD-00545,2024-09-24,C0104,Electronics,Smart Watch,Central,Online,2,150.21,0.15,255.36,108.09
+ORD-00546,2024-09-25,C0056,Beauty,Hair Dryer,North,Online,1,61.85,0.0,61.85,17.19
+ORD-00547,2024-09-25,C0331,Beauty,Skincare Kit,South,Online,1,58.07,0.05,55.17,18.47
+ORD-00548,2024-09-25,C0015,Sports,Yoga Mat,South,Marketplace,1,29.56,0.0,29.56,12.64
+ORD-00549,2024-09-25,C0042,Electronics,Smart Watch,East,Retail Store,1,153.07,0.0,153.07,47.34
+ORD-00550,2024-09-25,C0036,Electronics,Bluetooth Speaker,South,Retail Store,1,78.43,0.0,78.43,28.53
+ORD-00551,2024-09-27,C0110,Sports,Yoga Mat,South,Online,3,28.02,0.0,84.06,34.4
+ORD-00552,2024-09-27,C0094,Electronics,Wireless Earbuds,North,Marketplace,2,54.89,0.05,104.29,26.88
+ORD-00553,2024-09-27,C0152,Fashion,Running Shoes,North,Online,1,86.87,0.05,82.53,25.26
+ORD-00554,2024-09-27,C0318,Home & Kitchen,Cookware Set,East,Online,1,112.83,,107.19,35.52
+ORD-00555,2024-09-28,C0034,Sports,Dumbbell Set,Central,Retail Store,2,86.18,0.05,163.74,45.88
+ORD-00556,2024-09-28,C0174,Sports,Yoga Mat,South,Marketplace,4,30.76,0.0,123.04,41.98
+ORD-00557,2024-09-29,C0001,Sports,Yoga Mat,South,Marketplace,1,28.08,0.0,28.08,10.16
+ORD-00558,2024-09-29,C0030,Home & Kitchen,Air Fryer,South,Retail Store,1,96.35,0.05,91.53,37.72
+ORD-00559,2024-09-29,C0082,Fashion,Denim Jacket,Central,Retail Store,3,76.02,0.05,216.66,90.85
+ORD-00560,2024-09-30,C0002,Beauty,Skincare Kit,West,Retail Store,3,50.97,0.05,145.26,52.82
+ORD-00561,2024-10-02,C0140,Sports,Dumbbell Set,West,Retail Store,4,89.77,0.0,359.08,128.84
+ORD-00562,2024-10-02,C0167,Electronics,Wireless Earbuds,North,Online,1,57.71,0.1,51.94,15.76
+ORD-00563,2024-10-02,C0201,Sports,Dumbbell Set,Central,Online,1,78.64,0.0,78.64,28.43
+ORD-00564,2024-10-04,C0100,Home & Kitchen,Coffee Maker,,Marketplace,1,65.41,0.05,62.14,20.59
+ORD-00565,2024-10-04,C0134,Electronics,Smart Watch,Central,Marketplace,1,159.32,0.0,159.32,45.17
+ORD-00566,2024-10-04,C0062,Fashion,Backpack,Central,Online,3,47.02,0.05,134.01,33.68
+ORD-00567,2024-10-05,C0002,Beauty,Hair Dryer,East,Online,1,65.66,0.0,65.66,25.31
+ORD-00568,2024-10-06,C0006,Electronics,Smart Watch,Central,Online,2,140.8,0.1,253.44,68.33
+ORD-00569,2024-10-06,C0157,Electronics,Wireless Earbuds,Central,Online,4,56.11,0.0,224.44,64.82
+ORD-00570,2024-10-07,C0348,Sports,Yoga Mat,East,Online,5,30.76,0.05,146.11,63.76
+ORD-00571,2024-10-07,C0001,Sports,Dumbbell Set,West,Retail Store,2,79.27,0.0,158.54,60.75
+ORD-00572,2024-10-07,C0116,Electronics,Bluetooth Speaker,East,Online,4,72.92,0.05,277.1,112.56
+ORD-00573,2024-10-07,C0203,Sports,Yoga Mat,East,Online,1,29.01,0.0,29.01,9.2
+ORD-00574,2024-10-07,C0244,Sports,Yoga Mat,South,Online,1,30.68,0.0,30.68,10.4
+ORD-00575,2024-10-08,C0111,Sports,Dumbbell Set,West,Retail Store,1,81.66,0.1,73.49,25.8
+ORD-00576,2024-10-09,C0141,Electronics,Bluetooth Speaker,South,Online,5,74.3,0.0,371.5,110.44
+ORD-00577,2024-10-09,C0176,Fashion,Denim Jacket,North,Online,4,79.71,0.0,318.84,122.22
+ORD-00578,2024-10-09,C0262,Sports,Dumbbell Set,South,Retail Store,1,86.38,0.1,77.74,29.03
+ORD-00579,2024-10-10,C0009,Sports,Yoga Mat,North,Retail Store,1,30.63,0.1,27.57,7.63
+ORD-00580,2024-10-10,C0303,Fashion,Denim Jacket,Central,Online,1,76.99,0.15,65.44,16.72
+ORD-00581,2024-10-10,C0001,Electronics,Bluetooth Speaker,South,Retail Store,1,81.51,0.0,81.51,24.02
+ORD-00582,2024-10-11,C0249,Electronics,Smart Watch,West,Online,3,146.25,0.05,416.81,169.47
+ORD-00583,2024-10-11,C0004,Home & Kitchen,Air Fryer,East,Retail Store,1,96.22,0.1,86.6,37.02
+ORD-00584,2024-10-11,C0018,Electronics,Wireless Earbuds,South,Online,2,61.05,0.0,122.1,49.84
+ORD-00585,2024-10-12,C0001,Electronics,Bluetooth Speaker,South,Marketplace,2,81.74,0.1,147.13,53.77
+ORD-00586,2024-10-12,C0076,Electronics,Wireless Earbuds,Central,Marketplace,1,63.25,0.0,63.25,25.47
+ORD-00587,2024-10-13,C0046,Beauty,Skincare Kit,East,Retail Store,1,54.59,0.15,46.4,12.52
+ORD-00588,2024-10-13,C0014,Fashion,Denim Jacket,East,Marketplace,5,71.57,0.05,339.96,107.38
+ORD-00589,2024-10-14,C0078,Fashion,Running Shoes,West,Online,2,88.85,,177.7,65.15
+ORD-00590,2024-10-15,C0064,Beauty,Hair Dryer,Central,Retail Store,1,65.16,0.0,65.16,25.75
+ORD-00591,2024-10-16,C0211,Home & Kitchen,Cookware Set,West,Online,1,117.6,0.0,117.6,43.97
+ORD-00592,2024-10-16,C0282,Home & Kitchen,Cookware Set,East,Online,4,124.54,0.0,498.16,176.74
+ORD-00593,2024-10-16,C0156,Electronics,Bluetooth Speaker,Central,Retail Store,3,80.07,0.1,216.19,66.42
+ORD-00594,2024-10-17,C0009,Home & Kitchen,Cookware Set,Central,Retail Store,3,109.66,0.05,312.53,135.05
+ORD-00595,2024-10-17,C0037,Electronics,Bluetooth Speaker,Central,Retail Store,2,79.88,0.05,151.77,42.53
+ORD-00596,2024-10-17,C0295,Fashion,Denim Jacket,North,Marketplace,3,75.58,0.0,226.74,96.25
+ORD-00597,2024-10-18,C0005,Sports,Dumbbell Set,Central,Retail Store,1,89.58,0.05,85.1,33.83
+ORD-00598,2024-10-18,C0065,Fashion,Running Shoes,North,Marketplace,2,87.77,0.0,175.54,44.11
+ORD-00599,2024-10-20,C0313,Home & Kitchen,Air Fryer,West,Marketplace,1,100.18,0.0,100.18,41.27
+ORD-00600,2024-10-20,C0318,Fashion,Backpack,West,Marketplace,2,48.8,0.15,82.96,35.65
+ORD-00601,2024-10-21,C0066,Beauty,Hair Dryer,South,Online,5,64.32,0.05,305.52,98.47
+ORD-00602,2024-10-21,C0162,Fashion,Running Shoes,North,Retail Store,5,82.84,0.05,393.49,146.13
+ORD-00603,2024-10-22,C0080,Home & Kitchen,Air Fryer,Central,Retail Store,1,105.29,0.2,84.23,36.36
+ORD-00604,2024-10-22,C0204,Beauty,Skincare Kit,Central,Marketplace,2,57.55,0.0,115.1,51.71
+ORD-00605,2024-10-22,C0002,Electronics,Bluetooth Speaker,,Online,3,79.61,0.15,203.01,88.14
+ORD-00606,2024-10-22,C0011,Sports,Dumbbell Set,West,Online,5,84.76,0.05,402.61,139.08
+ORD-00607,2024-10-22,C0139,Home & Kitchen,Coffee Maker,North,Online,2,64.12,0.05,121.83,49.2
+ORD-00608,2024-10-22,C0024,Home & Kitchen,Coffee Maker,East,Online,1,70.08,0.0,70.08,20.64
+ORD-00609,2024-10-23,C0162,Beauty,Skincare Kit,South,Marketplace,1,53.39,0.0,53.39,14.87
+ORD-00610,2024-10-23,C0050,Electronics,Wireless Earbuds,West,Online,3,60.97,0.0,182.91,77.01
+ORD-00611,2024-10-23,C0278,Electronics,Bluetooth Speaker,East,Online,2,73.28,0.0,146.56,56.07
+ORD-00612,2024-10-24,C0239,Electronics,Smart Watch,East,Retail Store,2,154.03,0.0,308.06,129.6
+ORD-00613,2024-10-24,C0092,Home & Kitchen,Cookware Set,West,Online,2,114.94,0.05,218.39,85.75
+ORD-00614,2024-10-25,C0214,Fashion,Denim Jacket,,Online,1,75.8,0.1,68.22,27.44
+ORD-00615,2024-10-25,C0031,Electronics,Bluetooth Speaker,North,Retail Store,1,80.61,0.0,80.61,23.59
+ORD-00616,2024-10-26,C0093,Home & Kitchen,Coffee Maker,East,Retail Store,3,65.98,0.1,178.15,67.86
+ORD-00617,2024-10-26,C0018,Beauty,Hair Dryer,West,Marketplace,1,63.39,0.15,53.88,18.91
+ORD-00618,2024-10-27,C0263,Sports,Dumbbell Set,East,Retail Store,2,88.51,0.1,159.32,50.22
+ORD-00619,2024-10-27,C0241,Electronics,Wireless Earbuds,North,Marketplace,2,60.0,0.1,108.0,30.84
+ORD-00620,2024-10-28,C0288,Fashion,Backpack,North,Online,3,45.62,,123.17,48.01
+ORD-00621,2024-10-30,C0273,Electronics,Wireless Earbuds,South,Retail Store,1,58.46,0.0,58.46,23.86
+ORD-00622,2024-10-30,C0324,Fashion,Running Shoes,West,Retail Store,2,86.32,0.0,172.64,43.9
+ORD-00623,2024-10-30,C0023,Sports,Yoga Mat,South,Retail Store,1,29.66,0.15,25.21,9.73
+ORD-00624,2024-10-30,C0306,Beauty,Hair Dryer,Central,Online,1,65.17,0.05,61.91,19.55
+ORD-00625,2024-10-31,C0121,Home & Kitchen,Air Fryer,South,Online,1,91.24,0.1,82.12,25.82
+ORD-00626,2024-10-31,C0069,Home & Kitchen,Air Fryer,East,Online,1,100.71,0.2,80.57,27.97
+ORD-00627,2024-10-31,C0117,Beauty,Hair Dryer,West,Marketplace,4,66.4,0.0,265.6,107.38
+ORD-00628,2024-11-01,C0048,Beauty,Hair Dryer,West,Marketplace,4,66.75,0.0,267.0,112.6
+ORD-00629,2024-11-01,C0035,Home & Kitchen,Air Fryer,North,Online,1,92.01,0.05,87.41,30.82
+ORD-00630,2024-11-01,C0026,Electronics,Wireless Earbuds,North,Retail Store,3,57.15,0.0,171.45,59.63
+ORD-00631,2024-11-01,C0005,Home & Kitchen,Cookware Set,North,Retail Store,1,117.5,0.05,111.62,32.96
+ORD-00632,2024-11-01,C0093,Fashion,Backpack,Central,Retail Store,2,46.49,0.1,83.68,25.78
+ORD-00633,2024-11-02,C0279,Home & Kitchen,Cookware Set,North,Online,3,117.49,0.05,334.85,89.6
+ORD-00634,2024-11-02,C0146,Sports,Dumbbell Set,North,Marketplace,2,78.24,,156.48,40.03
+ORD-00635,2024-11-02,C0102,Beauty,Hair Dryer,West,Retail Store,1,60.04,0.1,54.04,16.45
+ORD-00636,2024-11-02,C0071,Beauty,Hair Dryer,West,Retail Store,1,65.73,0.0,65.73,28.57
+ORD-00637,2024-11-03,C0083,Electronics,Wireless Earbuds,Central,Retail Store,1,56.76,0.15,48.25,17.8
+ORD-00638,2024-11-03,C0020,Sports,Yoga Mat,South,Retail Store,4,29.98,0.0,119.92,39.36
+ORD-00639,2024-11-03,C0241,Beauty,Skincare Kit,West,Online,2,50.1,0.15,85.17,28.27
+ORD-00640,2024-11-03,C0018,Home & Kitchen,Cookware Set,North,Marketplace,1,120.19,0.0,120.19,49.72
+ORD-00641,2024-11-03,C0186,Fashion,Denim Jacket,East,Online,1,72.71,0.0,72.71,24.24
+ORD-00642,2024-11-04,C0207,Beauty,Hair Dryer,North,Marketplace,4,67.04,0.05,254.75,96.82
+ORD-00643,2024-11-04,C0123,Sports,Yoga Mat,Central,Marketplace,1,30.32,0.0,30.32,11.59
+ORD-00644,2024-11-04,C0264,Fashion,Denim Jacket,East,Retail Store,2,72.53,0.0,145.06,41.08
+ORD-00645,2024-11-04,C0036,Electronics,Wireless Earbuds,South,Retail Store,2,60.16,0.1,108.29,39.59
+ORD-00646,2024-11-05,C0275,Fashion,Backpack,Central,Online,1,46.86,0.1,42.17,14.53
+ORD-00647,2024-11-05,C0192,Fashion,Backpack,North,Online,1,49.63,0.0,49.63,16.75
+ORD-00648,2024-11-05,C0228,Electronics,Wireless Earbuds,West,Retail Store,1,55.05,0.05,52.3,17.65
+ORD-00649,2024-11-05,C0161,Beauty,Hair Dryer,East,Online,1,63.33,0.15,53.83,21.93
+ORD-00650,2024-11-05,C0255,Electronics,Bluetooth Speaker,West,Online,2,74.99,0.1,134.98,44.56
+ORD-00651,2024-11-05,C0346,Sports,Yoga Mat,South,Marketplace,3,30.78,0.0,92.34,35.37
+ORD-00652,2024-11-05,C0069,Fashion,Denim Jacket,Central,Online,1,73.35,0.0,73.35,23.4
+ORD-00653,2024-11-05,C0236,Home & Kitchen,Coffee Maker,East,Online,1,70.0,,59.5,25.04
+ORD-00654,2024-11-06,C0200,Electronics,Wireless Earbuds,East,Online,1,57.68,0.0,57.68,14.49
+ORD-00655,2024-11-06,C0079,Electronics,Wireless Earbuds,East,Retail Store,1,57.01,0.0,57.01,16.85
+ORD-00656,2024-11-06,C0303,Beauty,Skincare Kit,South,Online,2,51.43,0.1,92.57,33.93
+ORD-00657,2024-11-07,C0061,Home & Kitchen,Coffee Maker,South,Retail Store,2,73.55,0.0,147.1,57.33
+ORD-00658,2024-11-07,C0119,Beauty,Hair Dryer,North,Retail Store,2,67.07,0.1,120.73,44.96
+ORD-00659,2024-11-08,C0007,Electronics,Bluetooth Speaker,East,Online,1,74.36,0.0,74.36,22.74
+ORD-00660,2024-11-08,C0023,Sports,Yoga Mat,East,Online,2,30.14,0.1,54.25,17.3
+ORD-00661,2024-11-08,C0251,Sports,Dumbbell Set,South,Online,1,82.91,0.2,66.33,20.53
+ORD-00662,2024-11-08,C0062,Electronics,Smart Watch,Central,Marketplace,5,137.45,0.2,549.8,149.66
+ORD-00663,2024-11-09,C0061,Fashion,Backpack,North,Online,2,49.22,0.15,83.67,30.02
+ORD-00664,2024-11-09,C0027,Sports,Dumbbell Set,Central,Online,4,79.03,0.15,268.7,84.93
+ORD-00665,2024-11-10,C0092,Home & Kitchen,Coffee Maker,Central,Online,1,65.8,0.0,65.8,23.8
+ORD-00666,2024-11-10,C0232,Electronics,Wireless Earbuds,North,Online,1,60.85,0.2,48.68,15.69
+ORD-00667,2024-11-10,C0283,Sports,Yoga Mat,West,Retail Store,2,27.87,0.15,47.38,16.82
+ORD-00668,2024-11-10,C0004,Fashion,Running Shoes,South,Online,1,94.58,0.05,89.85,26.48
+ORD-00669,2024-11-10,C0123,Electronics,Wireless Earbuds,North,Marketplace,2,60.48,0.0,120.96,54.3
+ORD-00670,2024-11-11,C0083,Beauty,Hair Dryer,Central,Online,1,67.4,0.0,67.4,27.42
+ORD-00671,2024-11-11,C0139,Fashion,Backpack,North,Retail Store,5,49.9,0.05,237.02,92.61
+ORD-00672,2024-11-11,C0077,Electronics,Wireless Earbuds,South,Retail Store,1,62.48,0.1,56.23,14.67
+ORD-00673,2024-11-12,C0062,Home & Kitchen,Air Fryer,North,Online,4,96.81,0.0,387.24,134.99
+ORD-00674,2024-11-12,C0085,Electronics,Wireless Earbuds,North,Retail Store,1,59.46,0.0,59.46,22.42
+ORD-00675,2024-11-12,C0125,Sports,Dumbbell Set,North,Marketplace,1,84.21,0.05,80.0,29.53
+ORD-00676,2024-11-12,C0095,Electronics,Wireless Earbuds,Central,Retail Store,1,62.81,0.0,62.81,22.59
+ORD-00677,2024-11-12,C0085,Beauty,Hair Dryer,North,Marketplace,1,60.57,0.2,48.46,13.4
+ORD-00678,2024-11-13,C0239,Fashion,Running Shoes,West,Retail Store,5,90.11,0.0,450.55,116.03
+ORD-00679,2024-11-13,C0200,Fashion,Denim Jacket,North,Online,4,77.01,0.0,308.04,86.61
+ORD-00680,2024-11-14,C0047,Beauty,Hair Dryer,Central,Marketplace,5,62.67,0.0,313.35,88.26
+ORD-00681,2024-11-14,C0229,Sports,Yoga Mat,Central,Online,5,30.71,0.15,130.52,53.54
+ORD-00682,2024-11-15,C0259,Electronics,Smart Watch,West,Retail Store,2,145.97,0.15,248.15,98.33
+ORD-00683,2024-11-15,C0012,Electronics,Wireless Earbuds,Central,Retail Store,1,55.92,0.0,55.92,18.5
+ORD-00684,2024-11-15,C0126,Electronics,Smart Watch,South,Marketplace,3,151.0,0.0,453.0,144.4
+ORD-00685,2024-11-15,C0034,Fashion,Backpack,West,Marketplace,1,48.38,0.0,48.38,19.81
+ORD-00686,2024-11-16,C0197,Fashion,Denim Jacket,South,Online,3,68.26,0.0,204.78,61.59
+ORD-00687,2024-11-16,C0025,Electronics,Smart Watch,West,Retail Store,1,138.74,0.1,124.87,51.2
+ORD-00688,2024-11-16,C0164,Home & Kitchen,Air Fryer,,Online,2,94.17,0.0,188.34,74.85
+ORD-00689,2024-11-16,C0028,Fashion,Running Shoes,West,Retail Store,1,92.84,0.05,88.2,34.28
+ORD-00690,2024-11-16,C0099,Beauty,Skincare Kit,South,Retail Store,1,57.39,0.0,57.39,16.12
+ORD-00691,2024-11-17,C0317,Home & Kitchen,Coffee Maker,West,Online,1,69.5,0.0,69.5,21.1
+ORD-00692,2024-11-17,C0058,Sports,Dumbbell Set,Central,Marketplace,1,78.7,,78.7,27.06
+ORD-00693,2024-11-17,C0272,Sports,Dumbbell Set,Central,Online,1,84.46,0.0,84.46,24.16
+ORD-00694,2024-11-18,C0342,Beauty,Skincare Kit,West,Retail Store,1,57.07,0.0,57.07,16.4
+ORD-00695,2024-11-18,C0271,Home & Kitchen,Cookware Set,West,Marketplace,1,123.75,0.0,123.75,46.04
+ORD-00696,2024-11-18,C0014,Sports,Yoga Mat,West,Retail Store,2,28.03,0.0,56.06,16.47
+ORD-00697,2024-11-18,C0240,Beauty,Skincare Kit,West,Retail Store,1,50.75,0.2,40.6,16.6
+ORD-00698,2024-11-19,C0002,Fashion,Running Shoes,North,Online,3,94.71,0.0,284.13,99.26
+ORD-00699,2024-11-19,C0061,Home & Kitchen,Cookware Set,Central,Online,1,125.74,0.0,125.74,53.61
+ORD-00700,2024-11-19,C0269,Beauty,Hair Dryer,North,Online,2,59.43,0.0,118.86,43.34
+ORD-00701,2024-11-19,C0172,Fashion,Denim Jacket,East,Online,1,77.83,0.1,70.05,24.23
+ORD-00702,2024-11-19,C0106,Electronics,Bluetooth Speaker,South,Online,1,73.91,0.15,62.82,27.26
+ORD-00703,2024-11-20,C0059,Sports,Dumbbell Set,South,Retail Store,2,78.13,0.1,140.63,50.27
+ORD-00704,2024-11-21,C0235,Electronics,Wireless Earbuds,South,Retail Store,2,61.44,0.05,116.74,37.32
+ORD-00705,2024-11-21,C0182,Beauty,Skincare Kit,North,Online,1,54.31,0.1,48.88,15.99
+ORD-00706,2024-11-22,C0084,Fashion,Backpack,,Retail Store,1,48.33,0.0,48.33,21.22
+ORD-00707,2024-11-23,C0282,Fashion,Denim Jacket,East,Marketplace,1,78.78,,66.96,28.86
+ORD-00708,2024-11-24,C0024,Electronics,Wireless Earbuds,East,Online,1,62.2,0.1,55.98,21.26
+ORD-00709,2024-11-24,C0014,Fashion,Running Shoes,North,Retail Store,1,82.7,0.0,82.7,23.28
+ORD-00710,2024-11-25,C0151,Sports,Yoga Mat,West,Online,2,29.54,0.0,59.08,16.31
+ORD-00711,2024-11-25,C0332,Home & Kitchen,Air Fryer,North,Retail Store,1,103.31,0.0,103.31,40.09
+ORD-00712,2024-11-26,C0027,Fashion,Backpack,Central,Retail Store,2,49.4,0.0,98.8,30.25
+ORD-00713,2024-11-26,C0027,Sports,Yoga Mat,North,Online,1,31.24,0.1,28.12,9.41
+ORD-00714,2024-11-26,C0010,Sports,Dumbbell Set,North,Online,1,86.5,0.0,86.5,21.91
+ORD-00715,2024-11-26,C0263,Fashion,Running Shoes,South,Marketplace,1,83.36,0.1,75.02,32.34
+ORD-00716,2024-11-26,C0023,Home & Kitchen,Coffee Maker,East,Online,1,65.67,0.2,52.54,17.89
+ORD-00717,2024-11-26,C0096,Beauty,Skincare Kit,Central,Retail Store,1,56.82,0.0,56.82,18.84
+ORD-00718,2024-11-28,C0344,Fashion,Running Shoes,East,Retail Store,3,96.07,0.0,288.21,111.96
+ORD-00719,2024-11-28,C0001,Fashion,Backpack,South,Online,2,45.85,0.05,87.12,38.39
+ORD-00720,2024-11-28,C0115,Beauty,Skincare Kit,Central,Retail Store,1,50.55,0.1,45.5,20.0
+ORD-00721,2024-11-29,C0099,Beauty,Skincare Kit,South,Retail Store,1,56.28,0.0,56.28,20.22
+ORD-00722,2024-11-29,C0233,Home & Kitchen,Air Fryer,Central,Online,3,92.1,0.0,276.3,86.07
+ORD-00723,2024-11-29,C0051,Beauty,Skincare Kit,East,Marketplace,1,50.27,0.05,47.76,14.8
+ORD-00724,2024-11-29,C0066,Fashion,Denim Jacket,South,Online,1,78.6,0.15,66.81,27.65
+ORD-00725,2024-11-30,C0014,Sports,Dumbbell Set,South,Retail Store,3,88.04,0.0,264.12,73.53
+ORD-00726,2024-11-30,C0198,Fashion,Backpack,North,Online,1,51.99,0.0,51.99,19.47
+ORD-00727,2024-11-30,C0220,Sports,Yoga Mat,West,Online,1,29.7,0.2,23.76,6.11
+ORD-00728,2024-12-01,C0010,Sports,Dumbbell Set,East,Retail Store,1,81.61,0.0,81.61,34.8
+ORD-00729,2024-12-01,C0061,Sports,Dumbbell Set,West,Retail Store,2,89.46,0.0,178.92,50.58
+ORD-00730,2024-12-01,C0282,Beauty,Skincare Kit,West,Online,1,52.26,0.05,49.65,13.32
+ORD-00731,2024-12-01,C0001,Fashion,Denim Jacket,North,Retail Store,2,71.34,0.0,142.68,40.73
+ORD-00732,2024-12-01,C0037,Electronics,Smart Watch,Central,Retail Store,1,158.21,0.0,158.21,45.6
+ORD-00733,2024-12-01,C0115,Home & Kitchen,Cookware Set,East,Online,1,122.44,0.05,116.32,43.94
+ORD-00734,2024-12-02,C0045,Fashion,Running Shoes,West,Retail Store,1,94.63,0.05,89.9,27.63
+ORD-00735,2024-12-02,C0032,Beauty,Hair Dryer,North,Retail Store,3,60.48,0.05,172.37,57.59
+ORD-00736,2024-12-02,C0081,Fashion,Denim Jacket,West,Retail Store,1,79.36,0.0,79.36,28.97
+ORD-00737,2024-12-02,C0016,Home & Kitchen,Cookware Set,West,Retail Store,2,121.15,0.05,230.18,57.86
+ORD-00738,2024-12-03,C0105,Electronics,Smart Watch,South,Retail Store,1,153.01,0.05,145.36,56.97
+ORD-00739,2024-12-03,C0181,Beauty,Skincare Kit,Central,Marketplace,1,57.58,0.1,51.82,19.04
+ORD-00740,2024-12-03,C0123,Home & Kitchen,Cookware Set,West,Marketplace,1,116.73,0.1,105.06,28.31
+ORD-00741,2024-12-03,C0006,Electronics,Wireless Earbuds,Central,Online,1,61.07,0.05,58.02,22.76
+ORD-00742,2024-12-04,C0254,Home & Kitchen,Air Fryer,Central,Online,1,101.22,0.15,86.04,36.09
+ORD-00743,2024-12-04,C0015,Sports,Yoga Mat,South,Marketplace,3,30.34,0.1,81.92,31.78
+ORD-00744,2024-12-04,C0210,Electronics,Smart Watch,Central,Marketplace,4,158.46,0.0,633.84,188.97
+ORD-00745,2024-12-04,C0052,Home & Kitchen,Cookware Set,West,Online,2,122.43,0.2,195.89,54.46
+ORD-00746,2024-12-05,C0219,Fashion,Running Shoes,North,Online,2,82.84,0.15,140.83,60.15
+ORD-00747,2024-12-05,C0020,Electronics,Smart Watch,West,Online,1,141.45,0.0,141.45,46.06
+ORD-00748,2024-12-05,C0017,Electronics,Bluetooth Speaker,East,Marketplace,2,84.74,0.0,169.48,57.04
+ORD-00749,2024-12-05,C0094,Sports,Dumbbell Set,Central,Marketplace,1,90.3,0.05,85.78,27.13
+ORD-00750,2024-12-05,C0002,Fashion,Denim Jacket,North,Marketplace,3,79.53,0.0,238.59,75.34
+ORD-00751,2024-12-06,C0023,Electronics,Bluetooth Speaker,South,Online,3,73.15,0.1,197.51,50.98
+ORD-00752,2024-12-06,C0189,Electronics,Bluetooth Speaker,South,Marketplace,1,77.51,0.05,73.63,28.03
+ORD-00753,2024-12-06,C0250,Home & Kitchen,Cookware Set,East,Online,4,123.94,0.0,495.76,193.37
+ORD-00754,2024-12-07,C0005,Beauty,Skincare Kit,West,Online,3,56.18,0.0,168.54,56.25
+ORD-00755,2024-12-08,C0276,Beauty,Skincare Kit,South,Online,1,50.42,0.15,42.86,15.61
+ORD-00756,2024-12-08,C0227,Electronics,Bluetooth Speaker,,Retail Store,4,80.38,0.0,321.52,114.22
+ORD-00757,2024-12-09,C0268,Beauty,Skincare Kit,North,Retail Store,1,50.91,0.1,45.82,19.98
+ORD-00758,2024-12-09,C0177,Sports,Yoga Mat,South,Online,1,28.97,0.0,28.97,12.18
+ORD-00759,2024-12-09,C0165,Electronics,Bluetooth Speaker,West,Online,1,75.71,0.0,75.71,19.91
+ORD-00760,2024-12-10,C0104,Electronics,Wireless Earbuds,South,Marketplace,2,54.78,0.05,104.08,45.41
+ORD-00761,2024-12-10,C0156,Sports,Dumbbell Set,East,Online,1,78.36,0.0,78.36,26.01
+ORD-00762,2024-12-11,C0298,Fashion,Running Shoes,West,Online,4,94.85,0.05,360.43,107.8
+ORD-00763,2024-12-11,C0006,Beauty,Hair Dryer,South,Online,1,66.51,0.05,63.18,28.28
+ORD-00764,2024-12-12,C0041,Home & Kitchen,Coffee Maker,Central,Online,1,73.77,0.0,73.77,29.91
+ORD-00765,2024-12-12,C0004,Home & Kitchen,Air Fryer,Central,Online,2,98.52,0.0,197.04,73.81
+ORD-00766,2024-12-12,C0314,Electronics,Bluetooth Speaker,Central,Retail Store,1,77.9,0.1,70.11,24.44
+ORD-00767,2024-12-12,C0076,Electronics,Bluetooth Speaker,East,Online,2,77.21,0.1,138.98,53.05
+ORD-00768,2024-12-12,C0166,Fashion,Running Shoes,South,Online,1,90.66,0.05,86.13,27.58
+ORD-00769,2024-12-12,C0252,Electronics,Smart Watch,Central,Marketplace,5,145.46,0.1,654.57,264.92
+ORD-00770,2024-12-13,C0344,Beauty,Hair Dryer,West,Online,2,66.52,0.0,133.04,59.19
+ORD-00771,2024-12-13,C0013,Fashion,Running Shoes,West,Retail Store,1,93.29,0.0,93.29,41.95
+ORD-00772,2024-12-13,C0228,Sports,Yoga Mat,North,Online,1,30.74,0.05,29.2,11.12
+ORD-00773,2024-12-13,C0279,Fashion,Running Shoes,Central,Marketplace,1,85.34,0.05,81.07,30.62
+ORD-00774,2024-12-13,C0003,Home & Kitchen,Air Fryer,East,Online,4,99.43,0.1,357.95,93.17
+ORD-00775,2024-12-13,C0204,Fashion,Running Shoes,West,Retail Store,2,85.06,0.0,170.12,75.03
+ORD-00776,2024-12-13,C0051,Electronics,Bluetooth Speaker,Central,Retail Store,1,73.15,0.05,69.49,23.9
+ORD-00777,2024-12-14,C0154,Beauty,Hair Dryer,North,Retail Store,1,66.13,0.05,62.82,21.01
+ORD-00778,2024-12-14,C0100,Beauty,Skincare Kit,North,Marketplace,3,54.42,0.0,163.26,50.63
+ORD-00779,2024-12-14,C0029,Electronics,Smart Watch,North,Online,1,154.34,0.05,146.62,47.25
+ORD-00780,2024-12-14,C0010,Fashion,Denim Jacket,West,Online,2,69.12,0.05,131.33,58.88
+ORD-00781,2024-12-14,C0008,Fashion,Running Shoes,Central,Marketplace,2,96.06,0.0,192.12,62.18
+ORD-00782,2024-12-15,C0007,Electronics,Bluetooth Speaker,North,Marketplace,1,85.25,0.0,85.25,32.87
+ORD-00783,2024-12-15,C0149,Electronics,Smart Watch,North,Online,1,148.17,0.0,148.17,43.77
+ORD-00784,2024-12-15,C0050,Beauty,Skincare Kit,East,Retail Store,1,57.16,0.15,48.59,20.03
+ORD-00785,2024-12-15,C0021,Home & Kitchen,Air Fryer,South,Retail Store,1,94.94,0.0,94.94,29.12
+ORD-00786,2024-12-15,C0174,Fashion,Running Shoes,North,Retail Store,5,92.38,0.0,461.9,150.07
+ORD-00787,2024-12-15,C0171,Home & Kitchen,Air Fryer,West,Marketplace,2,105.01,0.0,210.02,67.11
+ORD-00788,2024-12-16,C0109,Fashion,Backpack,Central,Marketplace,3,51.47,0.0,154.41,64.05
+ORD-00789,2024-12-16,C0308,Electronics,Wireless Earbuds,South,Online,1,61.94,0.0,61.94,19.58
+ORD-00790,2024-12-16,C0059,Home & Kitchen,Coffee Maker,North,Retail Store,1,68.59,0.05,65.16,19.72
+ORD-00791,2024-12-16,C0249,Fashion,Denim Jacket,South,Online,2,77.79,0.0,155.58,54.78
+ORD-00792,2024-12-17,C0004,Home & Kitchen,Cookware Set,North,Online,1,122.63,0.0,122.63,46.84
+ORD-00793,2024-12-17,C0197,Fashion,Denim Jacket,East,Marketplace,1,69.65,0.0,69.65,29.02
+ORD-00794,2024-12-17,C0343,Electronics,Bluetooth Speaker,North,Retail Store,1,74.12,0.0,74.12,29.06
+ORD-00795,2024-12-17,C0255,Home & Kitchen,Cookware Set,South,Online,2,124.18,0.0,248.36,73.82
+ORD-00796,2024-12-18,C0125,Beauty,Skincare Kit,North,Retail Store,2,55.08,0.05,104.65,38.52
+ORD-00797,2024-12-18,C0144,Home & Kitchen,Coffee Maker,West,Online,1,69.21,0.05,65.75,20.35
+ORD-00798,2024-12-18,C0050,Electronics,Bluetooth Speaker,East,Online,3,84.15,0.1,227.2,68.61
+ORD-00799,2024-12-18,C0168,Sports,Yoga Mat,North,Retail Store,1,29.74,0.0,29.74,9.37
+ORD-00800,2024-12-19,C0213,Beauty,Hair Dryer,North,Retail Store,1,62.94,0.15,53.5,16.87
+ORD-00801,2024-12-19,C0349,Fashion,Backpack,East,Retail Store,1,48.33,0.05,45.91,15.05
+ORD-00802,2024-12-20,C0092,Beauty,Hair Dryer,East,Online,3,65.08,0.0,195.24,67.61
+ORD-00803,2024-12-20,C0003,Beauty,Hair Dryer,North,Retail Store,1,66.67,0.0,66.67,27.36
+ORD-00804,2024-12-20,C0131,Beauty,Skincare Kit,South,Online,1,54.56,0.1,49.1,13.82
+ORD-00805,2024-12-20,C0008,Fashion,Running Shoes,West,Marketplace,1,89.12,0.0,89.12,22.92
+ORD-00806,2024-12-20,C0026,Electronics,Wireless Earbuds,East,Online,2,61.14,0.0,122.28,43.62
+ORD-00807,2024-12-21,C0044,Fashion,Denim Jacket,North,Marketplace,2,76.43,0.05,145.22,38.24
+ORD-00808,2024-12-21,C0193,Home & Kitchen,Air Fryer,South,Online,1,104.23,0.0,104.23,26.1
+ORD-00809,2024-12-21,C0016,Beauty,Hair Dryer,North,Online,4,59.52,0.2,190.46,67.19
+ORD-00810,2024-12-21,C0014,Fashion,Running Shoes,Central,Online,1,92.63,0.0,92.63,28.26
+ORD-00811,2024-12-21,C0002,Sports,Yoga Mat,Central,Retail Store,1,29.06,0.0,29.06,9.34
+ORD-00812,2024-12-21,C0270,Fashion,Denim Jacket,South,Marketplace,2,68.96,0.0,137.92,55.52
+ORD-00813,2024-12-21,C0174,Fashion,Denim Jacket,South,Retail Store,2,76.12,0.0,152.24,67.07
+ORD-00814,2024-12-21,C0002,Sports,Yoga Mat,North,Online,1,30.0,0.15,25.5,9.16
+ORD-00815,2024-12-22,C0002,Fashion,Running Shoes,West,Online,2,89.34,0.1,160.81,47.05
+ORD-00816,2024-12-22,C0116,Home & Kitchen,Coffee Maker,Central,Retail Store,1,72.24,0.15,61.4,23.64
+ORD-00817,2024-12-22,C0034,Home & Kitchen,Coffee Maker,South,Online,2,66.79,0.05,126.9,37.2
+ORD-00818,2024-12-23,C0131,Sports,Yoga Mat,West,Marketplace,2,27.62,0.0,55.24,17.62
+ORD-00819,2024-12-23,C0073,Beauty,Skincare Kit,South,Online,5,52.71,0.0,263.55,81.94
+ORD-00820,2024-12-23,C0301,Electronics,Bluetooth Speaker,Central,Retail Store,1,77.86,0.0,77.86,30.59
+ORD-00821,2024-12-23,C0035,Fashion,Running Shoes,South,Marketplace,2,91.79,0.15,156.04,55.55
+ORD-00822,2024-12-23,C0168,Home & Kitchen,Coffee Maker,North,Online,2,72.81,0.0,145.62,60.24
+ORD-00823,2024-12-23,C0003,Fashion,Backpack,Central,Online,1,50.73,0.0,50.73,20.33
+ORD-00824,2024-12-24,C0321,Electronics,Wireless Earbuds,Central,Marketplace,1,55.92,0.05,53.12,22.95
+ORD-00825,2024-12-25,C0338,Beauty,Skincare Kit,South,Online,5,52.84,0.1,237.78,100.97
+ORD-00826,2024-12-25,C0197,Beauty,Skincare Kit,Central,Retail Store,1,51.05,0.0,51.05,20.82
+ORD-00827,2024-12-25,C0083,Electronics,Bluetooth Speaker,South,Marketplace,2,81.36,0.1,146.45,48.91
+ORD-00828,2024-12-25,C0022,Electronics,Smart Watch,South,Online,1,143.0,0.1,128.7,46.56
+ORD-00829,2024-12-25,C0236,Fashion,Backpack,East,Marketplace,3,49.2,0.1,132.84,52.69
+ORD-00830,2024-12-25,C0195,Home & Kitchen,Air Fryer,West,Online,1,103.62,0.0,103.62,28.78
+ORD-00831,2024-12-26,C0022,Sports,Dumbbell Set,South,Retail Store,5,86.3,0.0,431.5,148.85
+ORD-00832,2024-12-26,C0078,Beauty,Hair Dryer,West,Online,2,61.94,0.0,123.88,32.88
+ORD-00833,2024-12-26,C0082,Sports,Dumbbell Set,West,Retail Store,1,81.75,0.15,69.49,22.45
+ORD-00834,2024-12-26,C0243,Fashion,Running Shoes,,Online,2,91.18,0.2,145.89,65.19
+ORD-00835,2024-12-26,C0170,Sports,Dumbbell Set,Central,Online,2,84.66,0.05,160.85,43.0
+ORD-00836,2024-12-26,C0151,Electronics,Wireless Earbuds,North,Online,1,55.19,0.0,55.19,15.37
+ORD-00837,2024-12-27,C0154,Home & Kitchen,Air Fryer,East,Online,1,104.92,0.0,104.92,33.88
+ORD-00838,2024-12-27,C0031,Electronics,Wireless Earbuds,East,Retail Store,2,59.12,0.05,112.33,38.53
+ORD-00839,2024-12-28,C0055,Fashion,Backpack,East,Online,2,48.79,0.0,97.58,35.07
+ORD-00840,2024-12-28,C0002,Fashion,Running Shoes,North,Online,1,84.71,0.05,80.47,28.45
+ORD-00841,2024-12-28,C0222,Home & Kitchen,Air Fryer,South,Online,3,97.05,0.1,262.03,77.6
+ORD-00842,2024-12-29,C0073,Home & Kitchen,Air Fryer,North,Online,1,96.35,0.0,96.35,33.47
+ORD-00843,2024-12-29,C0074,Fashion,Backpack,Central,Online,1,47.2,0.0,47.2,19.58
+ORD-00844,2024-12-29,C0026,Electronics,Bluetooth Speaker,North,Online,2,79.85,0.0,159.7,70.01
+ORD-00845,2024-12-29,C0020,Fashion,Running Shoes,East,Retail Store,1,88.46,0.0,88.46,37.57
+ORD-00846,2024-12-31,C0128,Fashion,Denim Jacket,South,Retail Store,1,78.61,0.05,74.68,29.85
+ORD-00847,2024-12-31,C0024,Home & Kitchen,Air Fryer,North,Retail Store,1,105.99,0.0,105.99,39.9
+ORD-00848,2024-12-31,C0004,Electronics,Bluetooth Speaker,South,Online,1,75.45,,75.45,20.49
+ORD-00849,2025-01-01,C0211,Home & Kitchen,Coffee Maker,Central,Marketplace,1,64.59,0.0,64.59,25.98
+ORD-00850,2025-01-01,C0056,Fashion,Denim Jacket,East,Retail Store,2,77.38,0.0,154.76,59.75
+ORD-00851,2025-01-02,C0057,Home & Kitchen,Air Fryer,Central,Retail Store,1,106.84,0.05,101.5,41.15
+ORD-00852,2025-01-02,C0072,Home & Kitchen,Coffee Maker,Central,Online,3,73.01,0.05,208.08,70.92
+ORD-00853,2025-01-02,C0237,Fashion,Denim Jacket,East,Online,2,68.36,0.05,129.88,42.42
+ORD-00854,2025-01-02,C0042,Electronics,Bluetooth Speaker,Central,Online,1,75.86,0.05,72.07,24.76
+ORD-00855,2025-01-02,C0206,Fashion,Denim Jacket,South,Online,1,68.59,0.0,68.59,17.81
+ORD-00856,2025-01-03,C0311,Electronics,Smart Watch,East,Retail Store,2,156.65,0.05,297.64,74.69
+ORD-00857,2025-01-03,C0159,Electronics,Smart Watch,West,Online,1,150.94,0.0,150.94,42.64
+ORD-00858,2025-01-04,C0072,Home & Kitchen,Air Fryer,East,Online,1,99.22,0.15,84.34,24.37
+ORD-00859,2025-01-04,C0201,Home & Kitchen,Air Fryer,Central,Online,3,99.86,0.0,299.58,112.88
+ORD-00860,2025-01-04,C0080,Electronics,Wireless Earbuds,,Online,2,56.66,0.0,113.32,37.85
+ORD-00861,2025-01-05,C0067,Sports,Dumbbell Set,East,Online,2,85.37,0.0,170.74,64.83
+ORD-00862,2025-01-06,C0104,Home & Kitchen,Coffee Maker,West,Online,1,63.82,0.1,57.44,16.84
+ORD-00863,2025-01-06,C0042,Beauty,Hair Dryer,South,Retail Store,1,65.5,0.0,65.5,27.22
+ORD-00864,2025-01-06,C0007,Sports,Yoga Mat,Central,Online,1,30.09,0.15,25.58,10.4
+ORD-00865,2025-01-06,C0067,Beauty,Hair Dryer,South,Retail Store,2,65.77,0.0,131.54,58.18
+ORD-00866,2025-01-07,C0009,Beauty,Hair Dryer,South,Marketplace,1,62.28,0.1,56.05,18.4
+ORD-00867,2025-01-07,C0066,Electronics,Smart Watch,South,Marketplace,1,156.78,0.05,148.94,46.51
+ORD-00868,2025-01-07,C0116,Home & Kitchen,Coffee Maker,West,Retail Store,1,71.38,0.0,71.38,32.07
+ORD-00869,2025-01-07,C0305,Beauty,Skincare Kit,North,Online,2,50.79,0.0,101.58,35.33
+ORD-00870,2025-01-08,C0002,Fashion,Denim Jacket,North,Retail Store,2,70.39,0.0,140.78,52.74
+ORD-00871,2025-01-08,C0142,Electronics,Wireless Earbuds,West,Marketplace,1,60.29,0.1,54.26,15.82
+ORD-00872,2025-01-08,C0080,Fashion,Denim Jacket,South,Online,1,71.51,0.15,60.78,26.88
+ORD-00873,2025-01-08,C0001,Beauty,Hair Dryer,North,Online,1,60.1,0.0,60.1,26.46
+ORD-00874,2025-01-09,C0027,Beauty,Hair Dryer,South,Retail Store,1,60.47,0.0,60.47,19.71
+ORD-00875,2025-01-09,C0008,Home & Kitchen,Coffee Maker,South,Online,1,65.31,0.0,65.31,21.66
+ORD-00876,2025-01-09,C0021,Home & Kitchen,Air Fryer,North,Retail Store,1,98.65,0.0,98.65,28.0
+ORD-00877,2025-01-09,C0032,Home & Kitchen,Coffee Maker,Central,Online,2,70.19,0.05,133.36,44.22
+ORD-00878,2025-01-10,C0063,Home & Kitchen,Air Fryer,North,Online,2,93.87,0.0,187.74,48.84
+ORD-00879,2025-01-11,C0105,Home & Kitchen,Coffee Maker,East,Retail Store,5,71.35,0.0,356.75,138.11
+ORD-00880,2025-01-11,C0001,Home & Kitchen,Air Fryer,South,Retail Store,4,95.53,,324.8,120.31
+ORD-00881,2025-01-11,C0013,Home & Kitchen,Cookware Set,South,Retail Store,1,115.41,0.1,103.87,26.43
+ORD-00882,2025-01-12,C0006,Electronics,Wireless Earbuds,North,Marketplace,1,56.39,0.1,50.75,21.75
+ORD-00883,2025-01-12,C0113,Home & Kitchen,Air Fryer,Central,Marketplace,1,103.52,0.0,103.52,30.11
+ORD-00884,2025-01-13,C0044,Home & Kitchen,Coffee Maker,Central,Online,2,74.08,0.15,125.94,56.38
+ORD-00885,2025-01-14,C0112,Electronics,Smart Watch,North,Marketplace,1,148.82,0.05,141.38,49.86
+ORD-00886,2025-01-14,C0022,Sports,Yoga Mat,North,Online,1,26.88,0.05,25.54,10.71
+ORD-00887,2025-01-14,C0001,Fashion,Backpack,Central,Online,1,47.12,0.0,47.12,15.56
+ORD-00888,2025-01-14,C0312,Sports,Yoga Mat,East,Marketplace,1,27.41,0.15,23.3,6.77
+ORD-00889,2025-01-15,C0007,Fashion,Denim Jacket,North,Online,2,78.06,0.05,148.31,65.76
+ORD-00890,2025-01-15,C0009,Electronics,Smart Watch,North,Marketplace,2,139.1,0.1,250.38,104.47
+ORD-00891,2025-01-15,C0011,Sports,Yoga Mat,East,Online,1,31.16,0.05,29.6,11.29
+ORD-00892,2025-01-15,C0338,Home & Kitchen,Cookware Set,East,Online,4,120.69,0.1,434.48,173.29
+ORD-00893,2025-01-16,C0140,Fashion,Backpack,West,Online,1,49.14,0.05,46.68,17.43
+ORD-00894,2025-01-16,C0137,Home & Kitchen,Coffee Maker,North,Retail Store,1,72.83,0.15,61.91,16.07
+ORD-00895,2025-01-16,C0342,Fashion,Running Shoes,South,Marketplace,1,82.27,0.0,82.27,35.36
+ORD-00896,2025-01-16,C0005,Fashion,Running Shoes,South,Online,2,92.95,0.0,185.9,67.92
+ORD-00897,2025-01-17,C0334,Home & Kitchen,Air Fryer,East,Online,2,92.93,0.1,167.27,59.98
+ORD-00898,2025-01-17,C0019,Fashion,Denim Jacket,South,Online,1,78.03,0.05,74.13,29.2
+ORD-00899,2025-01-17,C0143,Beauty,Skincare Kit,South,Online,4,54.25,,206.15,81.28
+ORD-00900,2025-01-18,C0069,Electronics,Wireless Earbuds,Central,Retail Store,1,54.86,0.1,49.37,15.16
+ORD-00901,2025-01-19,C0058,Electronics,Smart Watch,East,Retail Store,1,156.94,0.05,149.09,48.67
+ORD-00902,2025-01-20,C0306,Beauty,Hair Dryer,East,Online,2,59.16,0.1,106.49,30.61
+ORD-00903,2025-01-20,C0012,Fashion,Denim Jacket,North,Online,4,69.72,0.0,278.88,102.9
+ORD-00904,2025-01-20,C0349,Sports,Dumbbell Set,North,Retail Store,2,88.0,0.15,149.6,49.17
+ORD-00905,2025-01-21,C0057,Fashion,Denim Jacket,West,Online,4,73.58,0.0,294.32,79.84
+ORD-00906,2025-01-21,C0154,Fashion,Backpack,Central,Online,1,51.99,0.05,49.39,13.82
+ORD-00907,2025-01-21,C0329,Sports,Yoga Mat,East,Retail Store,2,29.63,0.15,50.37,13.4
+ORD-00908,2025-01-22,C0003,Fashion,Backpack,North,Online,3,49.97,0.0,149.91,59.4
+ORD-00909,2025-01-22,C0300,Home & Kitchen,Coffee Maker,East,Online,1,66.71,0.0,66.71,16.87
+ORD-00910,2025-01-23,C0120,Fashion,Running Shoes,South,Online,1,83.78,0.0,83.78,24.02
+ORD-00911,2025-01-24,C0180,Home & Kitchen,Air Fryer,North,Retail Store,5,106.3,0.05,504.92,146.95
+ORD-00912,2025-01-24,C0012,Home & Kitchen,Coffee Maker,North,Online,1,64.64,0.0,64.64,20.46
+ORD-00913,2025-01-24,C0107,Fashion,Backpack,East,Marketplace,1,49.23,0.0,49.23,12.47
+ORD-00914,2025-01-25,C0165,Electronics,Smart Watch,East,Online,3,143.58,0.15,366.13,132.42
+ORD-00915,2025-01-25,C0080,Fashion,Backpack,East,Online,4,47.15,0.0,188.6,56.9
+ORD-00916,2025-01-25,C0012,Fashion,Denim Jacket,West,Retail Store,5,75.12,0.05,356.82,110.7
+ORD-00917,2025-01-26,C0026,Home & Kitchen,Coffee Maker,South,Online,3,72.29,0.05,206.03,62.55
+ORD-00918,2025-01-26,C0259,Electronics,Wireless Earbuds,South,Online,1,61.62,0.0,61.62,18.47
+ORD-00919,2025-01-26,C0002,Beauty,Skincare Kit,West,Online,4,57.19,0.0,228.76,94.21
+ORD-00920,2025-01-26,C0182,Beauty,Hair Dryer,North,Retail Store,1,61.88,0.2,49.5,18.82
+ORD-00921,2025-01-26,C0350,Beauty,Skincare Kit,North,Online,2,53.7,0.05,102.03,37.91
+ORD-00922,2025-01-27,C0001,Home & Kitchen,Cookware Set,Central,Marketplace,1,109.66,0.0,109.66,32.94
+ORD-00923,2025-01-28,C0013,Fashion,Backpack,South,Online,3,50.94,0.1,137.54,42.19
+ORD-00924,2025-01-28,C0165,Home & Kitchen,Cookware Set,North,Online,2,115.24,0.05,218.96,62.04
+ORD-00925,2025-01-28,C0003,Home & Kitchen,Coffee Maker,West,Online,3,69.68,0.0,209.04,61.1
+ORD-00926,2025-01-28,C0129,Home & Kitchen,Coffee Maker,East,Online,1,65.35,0.05,62.08,20.54
+ORD-00927,2025-01-29,C0170,Electronics,Bluetooth Speaker,North,Marketplace,1,83.04,0.0,83.04,35.04
+ORD-00928,2025-01-29,C0128,Sports,Dumbbell Set,Central,Online,1,88.26,0.0,88.26,28.5
+ORD-00929,2025-01-29,C0053,Fashion,Backpack,South,Marketplace,1,51.96,0.15,44.17,12.04
+ORD-00930,2025-01-30,C0176,Electronics,Bluetooth Speaker,,Online,2,73.26,0.0,146.52,47.09
+ORD-00931,2025-01-30,C0130,Sports,Yoga Mat,West,Retail Store,1,31.29,0.0,31.29,8.48
+ORD-00932,2025-01-31,C0020,Electronics,Smart Watch,Central,Online,2,142.99,0.0,285.98,71.55
+ORD-00933,2025-01-31,C0118,Fashion,Denim Jacket,West,Retail Store,1,71.74,0.1,64.57,24.42
+ORD-00934,2025-01-31,C0275,Electronics,Bluetooth Speaker,West,Online,1,75.83,0.1,68.25,20.84
+ORD-00935,2025-01-31,C0162,Home & Kitchen,Coffee Maker,North,Retail Store,2,66.43,0.15,112.93,38.62
+ORD-00936,2025-01-31,C0085,Fashion,Backpack,Central,Marketplace,1,49.41,0.0,49.41,17.74
+ORD-00937,2025-01-31,C0042,Sports,Dumbbell Set,North,Retail Store,1,80.5,0.1,72.45,29.13
+ORD-00938,2025-01-31,C0005,Sports,Dumbbell Set,South,Online,1,82.57,0.05,78.44,31.44
+ORD-00939,2025-02-01,C0026,Sports,Yoga Mat,East,Retail Store,1,29.72,0.0,29.72,12.27
+ORD-00940,2025-02-01,C0001,Home & Kitchen,Air Fryer,South,Online,2,104.32,0.0,208.64,67.54
+ORD-00941,2025-02-01,C0342,Electronics,Smart Watch,East,Online,1,153.59,0.1,138.23,58.28
+ORD-00942,2025-02-01,C0022,Sports,Yoga Mat,North,Online,1,29.44,0.0,29.44,10.71
+ORD-00943,2025-02-02,C0237,Sports,Dumbbell Set,East,Marketplace,2,79.27,0.05,150.61,52.01
+ORD-00944,2025-02-02,C0014,Home & Kitchen,Air Fryer,South,Online,1,104.01,0.05,98.81,35.8
+ORD-00945,2025-02-03,C0034,Electronics,Wireless Earbuds,West,Retail Store,2,54.63,0.0,109.26,30.49
+ORD-00946,2025-02-04,C0068,Fashion,Backpack,East,Retail Store,1,47.15,0.2,37.72,13.63
+ORD-00947,2025-02-04,C0043,Electronics,Wireless Earbuds,West,Online,4,54.82,0.1,197.35,85.54
+ORD-00948,2025-02-04,C0228,Electronics,Wireless Earbuds,North,Online,1,60.58,0.0,60.58,15.24
+ORD-00949,2025-02-04,C0323,Sports,Dumbbell Set,Central,Retail Store,1,82.23,0.05,78.12,21.95
+ORD-00950,2025-02-05,C0272,Fashion,Running Shoes,South,Online,4,91.17,0.0,364.68,115.97
+ORD-00951,2025-02-05,C0012,Electronics,Smart Watch,South,Online,2,145.35,0.1,261.63,78.16
+ORD-00952,2025-02-05,C0216,Fashion,Backpack,East,Online,2,48.65,0.0,97.3,41.29
+ORD-00953,2025-02-06,C0012,Home & Kitchen,Coffee Maker,North,Marketplace,3,68.54,0.0,205.62,61.03
+ORD-00954,2025-02-06,C0295,Fashion,Running Shoes,Central,Online,1,82.53,0.0,82.53,33.71
+ORD-00955,2025-02-06,C0101,Sports,Yoga Mat,South,Online,3,28.68,0.0,86.04,30.3
+ORD-00956,2025-02-06,C0046,Home & Kitchen,Air Fryer,Central,Online,2,101.23,0.0,202.46,83.9
+ORD-00957,2025-02-07,C0013,Fashion,Backpack,North,Online,1,49.36,0.0,49.36,14.77
+ORD-00958,2025-02-07,C0001,Beauty,Hair Dryer,Central,Marketplace,1,59.65,0.2,47.72,19.13
+ORD-00959,2025-02-07,C0027,Home & Kitchen,Cookware Set,South,Retail Store,1,122.2,0.0,122.2,48.8
+ORD-00960,2025-02-07,C0295,Sports,Dumbbell Set,West,Retail Store,4,81.43,,325.72,139.46
+ORD-00961,2025-02-07,C0227,Home & Kitchen,Cookware Set,Central,Retail Store,1,109.75,0.0,109.75,33.57
+ORD-00962,2025-02-08,C0330,Home & Kitchen,Cookware Set,North,Online,1,112.44,,106.82,41.75
+ORD-00963,2025-02-08,C0006,Sports,Yoga Mat,South,Retail Store,2,28.99,0.0,57.98,20.08
+ORD-00964,2025-02-08,C0130,Fashion,Backpack,Central,Marketplace,2,47.51,0.05,90.27,34.62
+ORD-00965,2025-02-08,C0029,Sports,Yoga Mat,North,Retail Store,1,29.9,0.1,26.91,7.94
+ORD-00966,2025-02-09,C0110,Beauty,Hair Dryer,North,Retail Store,3,61.34,0.0,184.02,74.47
+ORD-00967,2025-02-09,C0042,Beauty,Skincare Kit,East,Online,1,56.36,0.2,45.09,11.81
+ORD-00968,2025-02-10,C0034,Home & Kitchen,Air Fryer,North,Marketplace,3,95.62,0.0,286.86,110.65
+ORD-00969,2025-02-10,C0122,Home & Kitchen,Cookware Set,Central,Online,1,121.3,0.05,115.23,49.46
+ORD-00970,2025-02-10,C0016,Sports,Yoga Mat,Central,Retail Store,1,30.39,0.0,30.39,12.21
+ORD-00971,2025-02-10,C0084,Fashion,Backpack,North,Online,2,48.1,0.1,86.58,37.68
+ORD-00972,2025-02-11,C0155,Home & Kitchen,Air Fryer,North,Retail Store,1,91.82,0.1,82.64,29.44
+ORD-00973,2025-02-11,C0009,Home & Kitchen,Coffee Maker,West,Marketplace,1,69.39,0.0,69.39,27.75
+ORD-00974,2025-02-11,C0305,Beauty,Hair Dryer,East,Retail Store,1,69.07,0.0,69.07,18.84
+ORD-00975,2025-02-11,C0097,Electronics,Bluetooth Speaker,Central,Online,2,84.93,0.0,169.86,58.87
+ORD-00976,2025-02-11,C0239,Electronics,Smart Watch,Central,Retail Store,3,142.35,0.0,427.05,172.24
+ORD-00977,2025-02-12,C0156,Beauty,Skincare Kit,East,Marketplace,3,56.21,0.2,134.9,48.53
+ORD-00978,2025-02-12,C0182,Home & Kitchen,Air Fryer,South,Retail Store,4,96.54,0.05,366.85,150.7
+ORD-00979,2025-02-14,C0185,Beauty,Skincare Kit,West,Marketplace,4,51.06,0.05,194.03,80.38
+ORD-00980,2025-02-15,C0271,Fashion,Running Shoes,West,Marketplace,1,91.36,0.2,73.09,28.5
+ORD-00981,2025-02-15,C0139,Sports,Dumbbell Set,East,Marketplace,1,84.01,0.1,75.61,32.39
+ORD-00982,2025-02-16,C0033,Fashion,Running Shoes,South,Online,3,89.56,0.1,241.81,99.69
+ORD-00983,2025-02-17,C0006,Sports,Yoga Mat,South,Online,4,30.52,0.0,122.08,32.03
+ORD-00984,2025-02-17,C0135,Sports,Yoga Mat,East,Marketplace,5,28.24,0.0,141.2,44.71
+ORD-00985,2025-02-17,C0004,Electronics,Bluetooth Speaker,East,Marketplace,2,81.11,0.0,162.22,43.11
+ORD-00986,2025-02-18,C0026,Sports,Dumbbell Set,East,Online,1,82.2,0.0,82.2,32.77
+ORD-00987,2025-02-18,C0003,Beauty,Skincare Kit,North,Online,4,50.05,0.0,200.2,55.78
+ORD-00988,2025-02-18,C0112,Electronics,Smart Watch,Central,Online,4,146.09,0.0,584.36,220.62
+ORD-00989,2025-02-18,C0013,Electronics,Wireless Earbuds,,Retail Store,2,63.25,0.0,126.5,53.28
+ORD-00990,2025-02-19,C0137,Home & Kitchen,Air Fryer,Central,Marketplace,3,98.73,0.0,296.19,85.62
+ORD-00991,2025-02-19,C0224,Electronics,Wireless Earbuds,Central,Retail Store,2,55.3,0.0,110.6,48.45
+ORD-00992,2025-02-20,C0241,Home & Kitchen,Coffee Maker,West,Online,4,71.07,0.0,284.28,104.91
+ORD-00993,2025-02-20,C0040,Sports,Dumbbell Set,South,Online,1,90.23,0.0,90.23,25.82
+ORD-00994,2025-02-20,C0113,Fashion,Running Shoes,West,Marketplace,3,94.81,0.0,284.43,92.88
+ORD-00995,2025-02-21,C0118,Electronics,Wireless Earbuds,East,Online,1,59.68,0.1,53.71,18.6
+ORD-00996,2025-02-21,C0085,Fashion,Running Shoes,Central,Online,1,87.24,0.1,78.52,29.78
+ORD-00997,2025-02-21,C0157,Electronics,Bluetooth Speaker,South,Online,1,80.02,0.0,80.02,34.81
+ORD-00998,2025-02-21,C0020,Sports,Yoga Mat,North,Marketplace,1,30.47,0.0,30.47,7.67
+ORD-00999,2025-02-22,C0337,Electronics,Smart Watch,North,Online,1,157.61,0.0,157.61,65.42
+ORD-01000,2025-02-22,C0006,Beauty,Hair Dryer,North,Online,4,67.26,0.0,269.04,107.33
+ORD-01001,2025-02-22,C0245,Home & Kitchen,Cookware Set,West,Online,2,118.15,0.0,236.3,95.19
+ORD-01002,2025-02-23,C0130,Electronics,Wireless Earbuds,North,Marketplace,3,55.4,0.2,132.96,35.69
+ORD-01003,2025-02-23,C0026,Fashion,Backpack,North,Online,1,49.54,0.0,49.54,14.73
+ORD-01004,2025-02-23,C0200,Home & Kitchen,Cookware Set,South,Online,1,112.46,0.0,112.46,40.32
+ORD-01005,2025-02-24,C0005,Beauty,Hair Dryer,West,Online,2,59.5,0.1,107.1,27.73
+ORD-01006,2025-02-24,C0215,Fashion,Backpack,East,Online,2,48.99,0.05,93.08,40.9
+ORD-01007,2025-02-24,C0129,Beauty,Hair Dryer,South,Marketplace,1,65.59,0.0,65.59,17.79
+ORD-01008,2025-02-25,C0007,Home & Kitchen,Cookware Set,South,Retail Store,3,125.74,0.0,377.22,165.19
+ORD-01009,2025-02-25,C0005,Electronics,Wireless Earbuds,Central,Online,3,61.67,0.15,157.26,58.47
+ORD-01010,2025-02-26,C0203,Electronics,Smart Watch,East,Marketplace,2,157.52,0.0,315.04,138.37
+ORD-01011,2025-02-26,C0036,Home & Kitchen,Cookware Set,South,Online,5,123.95,0.05,588.76,147.31
+ORD-01012,2025-02-26,C0280,Home & Kitchen,Cookware Set,West,Marketplace,2,122.87,0.1,221.17,59.08
+ORD-01013,2025-02-28,C0209,Beauty,Hair Dryer,South,Online,2,58.98,0.0,117.96,39.29
+ORD-01014,2025-02-28,C0177,Home & Kitchen,Cookware Set,South,Online,1,121.4,0.1,109.26,44.41
+ORD-01015,2025-03-01,C0033,Sports,Yoga Mat,West,Marketplace,1,27.24,0.0,27.24,10.75
+ORD-01016,2025-03-01,C0182,Electronics,Bluetooth Speaker,South,Marketplace,1,73.42,0.0,73.42,26.44
+ORD-01017,2025-03-01,C0316,Home & Kitchen,Cookware Set,East,Retail Store,2,112.46,0.0,224.92,86.69
+ORD-01018,2025-03-01,C0006,Beauty,Skincare Kit,West,Retail Store,2,56.79,0.2,90.86,40.5
+ORD-01019,2025-03-01,C0044,Electronics,Smart Watch,South,Marketplace,1,154.81,0.0,154.81,49.35
+ORD-01020,2025-03-02,C0025,Home & Kitchen,Coffee Maker,North,Retail Store,2,73.95,0.0,147.9,48.41
+ORD-01021,2025-03-02,C0061,Beauty,Skincare Kit,Central,Online,1,58.14,0.15,49.42,13.3
+ORD-01022,2025-03-02,C0198,Fashion,Denim Jacket,South,Online,1,78.66,0.0,78.66,27.9
+ORD-01023,2025-03-03,C0086,Beauty,Hair Dryer,South,Retail Store,4,60.24,0.15,204.82,78.05
+ORD-01024,2025-03-04,C0121,Fashion,Running Shoes,East,Retail Store,1,94.39,0.05,89.67,31.18
+ORD-01025,2025-03-04,C0041,Sports,Yoga Mat,North,Marketplace,1,30.57,0.05,29.04,11.94
+ORD-01026,2025-03-04,C0011,Sports,Yoga Mat,North,Online,1,30.72,0.1,27.65,8.98
+ORD-01027,2025-03-04,C0031,Sports,Dumbbell Set,East,Online,1,79.32,0.1,71.39,21.13
+ORD-01028,2025-03-05,C0262,Electronics,Smart Watch,Central,Online,2,139.86,0.0,279.72,117.29
+ORD-01029,2025-03-07,C0134,Fashion,Denim Jacket,East,Marketplace,5,79.02,0.2,316.08,122.11
+ORD-01030,2025-03-07,C0057,Electronics,Smart Watch,East,Online,2,141.22,0.15,240.07,66.36
+ORD-01031,2025-03-08,C0223,Electronics,Bluetooth Speaker,,Marketplace,2,77.34,0.15,131.48,45.87
+ORD-01032,2025-03-09,C0004,Home & Kitchen,Air Fryer,,Online,1,98.3,0.05,93.38,32.09
+ORD-01033,2025-03-09,C0028,Fashion,Backpack,Central,Online,2,46.06,0.05,87.51,26.74
+ORD-01034,2025-03-09,C0024,Home & Kitchen,Cookware Set,North,Marketplace,1,109.87,0.05,104.38,34.91
+ORD-01035,2025-03-09,C0341,Sports,Yoga Mat,East,Online,1,31.29,0.0,31.29,13.65
+ORD-01036,2025-03-09,C0180,Home & Kitchen,Air Fryer,East,Marketplace,3,104.97,0.0,314.91,91.07
+ORD-01037,2025-03-10,C0140,Fashion,Backpack,South,Online,1,52.23,0.05,49.62,13.17
+ORD-01038,2025-03-10,C0001,Beauty,Skincare Kit,Central,Retail Store,1,52.14,0.05,49.53,21.76
+ORD-01039,2025-03-10,C0016,Sports,Dumbbell Set,South,Retail Store,1,80.24,0.0,80.24,34.16
+ORD-01040,2025-03-11,C0148,Home & Kitchen,Air Fryer,Central,Marketplace,3,97.83,0.0,293.49,90.87
+ORD-01041,2025-03-12,C0057,Beauty,Skincare Kit,North,Online,1,53.6,0.05,50.92,16.76
+ORD-01042,2025-03-12,C0301,Electronics,Smart Watch,West,Online,1,137.21,0.0,137.21,51.25
+ORD-01043,2025-03-12,C0210,Fashion,Denim Jacket,West,Retail Store,3,77.31,0.2,185.54,63.48
+ORD-01044,2025-03-13,C0077,Home & Kitchen,Cookware Set,East,Marketplace,1,128.46,0.1,115.61,35.76
+ORD-01045,2025-03-13,C0202,Sports,Dumbbell Set,North,Marketplace,4,84.39,0.0,337.56,117.84
+ORD-01046,2025-03-13,C0334,Beauty,Hair Dryer,North,Marketplace,1,62.86,0.0,62.86,26.52
+ORD-01047,2025-03-13,C0081,Sports,Dumbbell Set,West,Retail Store,2,82.56,0.05,156.86,67.78
+ORD-01048,2025-03-13,C0151,Sports,Yoga Mat,Central,Retail Store,5,27.13,0.0,135.65,49.14
+ORD-01049,2025-03-14,C0298,Home & Kitchen,Cookware Set,East,Marketplace,1,114.55,0.1,103.1,27.37
+ORD-01050,2025-03-14,C0027,Beauty,Skincare Kit,North,Marketplace,2,54.02,0.0,108.04,36.57
+ORD-01051,2025-03-14,C0278,Electronics,Wireless Earbuds,West,Marketplace,1,58.36,0.0,58.36,22.08
+ORD-01052,2025-03-14,C0006,Fashion,Denim Jacket,East,Marketplace,2,74.53,0.0,149.06,39.99
+ORD-01053,2025-03-15,C0154,Electronics,Wireless Earbuds,North,Marketplace,4,62.3,0.1,224.28,83.49
+ORD-01054,2025-03-15,C0219,Beauty,Skincare Kit,South,Online,2,51.63,0.2,82.61,28.76
+ORD-01055,2025-03-16,C0139,Sports,Dumbbell Set,South,Online,4,77.65,0.15,264.01,112.65
+ORD-01056,2025-03-17,C0093,Fashion,Backpack,Central,Marketplace,2,45.38,0.0,90.76,27.46
+ORD-01057,2025-03-17,C0140,Beauty,Hair Dryer,Central,Retail Store,2,60.25,0.1,108.45,33.61
+ORD-01058,2025-03-18,C0012,Home & Kitchen,Air Fryer,North,Online,1,100.12,0.0,100.12,29.15
+ORD-01059,2025-03-18,C0021,Sports,Dumbbell Set,East,Retail Store,2,88.14,0.05,167.47,64.47
+ORD-01060,2025-03-19,C0031,Fashion,Denim Jacket,North,Retail Store,3,78.58,0.15,200.38,72.7
+ORD-01061,2025-03-19,C0132,Fashion,Backpack,East,Marketplace,2,50.06,0.0,100.12,41.68
+ORD-01062,2025-03-20,C0075,Beauty,Hair Dryer,North,Marketplace,1,63.01,0.2,50.41,12.96
+ORD-01063,2025-03-20,C0026,Fashion,Backpack,West,Online,1,46.29,0.0,46.29,20.03
+ORD-01064,2025-03-20,C0276,Home & Kitchen,Coffee Maker,North,Online,2,67.91,0.0,135.82,43.49
+ORD-01065,2025-03-21,C0056,Fashion,Denim Jacket,Central,Online,4,72.02,0.05,273.68,84.55
+ORD-01066,2025-03-21,C0077,Fashion,Backpack,South,Marketplace,1,51.9,0.15,44.11,18.46
+ORD-01067,2025-03-21,C0066,Sports,Yoga Mat,South,Online,1,28.94,0.0,28.94,10.91
+ORD-01068,2025-03-22,C0016,Fashion,Running Shoes,Central,Retail Store,1,85.1,0.1,76.59,33.8
+ORD-01069,2025-03-22,C0193,Fashion,Running Shoes,Central,Retail Store,1,85.99,0.0,85.99,29.12
+ORD-01070,2025-03-22,C0077,Fashion,Running Shoes,North,Retail Store,5,83.82,0.1,377.19,94.68
+ORD-01071,2025-03-22,C0001,Electronics,Smart Watch,North,Retail Store,1,158.98,0.05,151.03,54.98
+ORD-01072,2025-03-23,C0327,Electronics,Smart Watch,Central,Retail Store,1,138.28,0.0,138.28,34.85
+ORD-01073,2025-03-23,C0237,Electronics,Wireless Earbuds,Central,Retail Store,1,54.4,0.1,48.96,20.8
+ORD-01074,2025-03-24,C0189,Fashion,Backpack,East,Online,1,46.51,0.1,41.86,15.55
+ORD-01075,2025-03-24,C0268,Home & Kitchen,Cookware Set,North,Online,5,124.92,0.05,593.37,159.98
+ORD-01076,2025-03-25,C0291,Sports,Yoga Mat,North,Retail Store,1,29.11,0.0,29.11,8.0
+ORD-01077,2025-03-25,C0046,Beauty,Skincare Kit,South,Online,1,55.09,0.0,55.09,21.23
+ORD-01078,2025-03-25,C0137,Electronics,Smart Watch,West,Retail Store,1,145.61,0.2,116.49,36.61
+ORD-01079,2025-03-25,C0137,Electronics,Smart Watch,North,Online,5,138.72,0.05,658.92,179.73
+ORD-01080,2025-03-25,C0031,Home & Kitchen,Coffee Maker,West,Marketplace,5,72.93,0.1,328.19,97.35
+ORD-01081,2025-03-26,C0022,Sports,Yoga Mat,Central,Online,1,27.57,0.05,26.19,8.49
+ORD-01082,2025-03-27,C0008,Electronics,Wireless Earbuds,North,Retail Store,2,54.59,0.1,98.26,41.22
+ORD-01083,2025-03-28,C0159,Electronics,Bluetooth Speaker,Central,Online,1,79.92,0.0,79.92,34.8
+ORD-01084,2025-03-28,C0218,Electronics,Wireless Earbuds,Central,Retail Store,2,55.07,0.0,110.14,36.02
+ORD-01085,2025-03-29,C0208,Home & Kitchen,Cookware Set,South,Online,1,111.3,0.05,105.74,37.0
+ORD-01086,2025-03-30,C0041,Sports,Dumbbell Set,North,Retail Store,3,88.04,0.0,264.12,106.28
+ORD-01087,2025-03-30,C0020,Fashion,Backpack,South,Online,4,48.93,0.0,195.72,76.61
+ORD-01088,2025-03-31,C0079,Fashion,Running Shoes,South,Retail Store,1,85.32,0.05,81.05,30.12
+ORD-01089,2025-04-01,C0112,Electronics,Smart Watch,South,Retail Store,1,145.39,0.15,123.58,43.36
+ORD-01090,2025-04-01,C0298,Home & Kitchen,Coffee Maker,Central,Marketplace,1,71.53,0.05,67.95,25.27
+ORD-01091,2025-04-01,C0271,Fashion,Running Shoes,North,Retail Store,1,82.82,0.0,82.82,30.85
+ORD-01092,2025-04-03,C0296,Home & Kitchen,Air Fryer,South,Retail Store,1,92.93,0.2,74.34,31.73
+ORD-01093,2025-04-04,C0257,Beauty,Skincare Kit,West,Marketplace,1,55.0,0.0,55.0,15.23
+ORD-01094,2025-04-04,C0327,Sports,Dumbbell Set,North,Online,5,85.44,0.0,427.2,140.19
+ORD-01095,2025-04-05,C0083,Electronics,Bluetooth Speaker,North,Retail Store,1,84.97,0.2,67.98,28.6
+ORD-01096,2025-04-05,C0003,Home & Kitchen,Air Fryer,South,Online,3,97.01,0.1,261.93,95.66
+ORD-01097,2025-04-05,C0005,Electronics,Smart Watch,Central,Retail Store,1,138.63,0.15,117.84,43.21
+ORD-01098,2025-04-06,C0060,Beauty,Skincare Kit,Central,Online,1,54.32,0.1,48.89,16.13
+ORD-01099,2025-04-06,C0029,Fashion,Running Shoes,Central,Online,1,90.97,0.05,86.42,28.37
+ORD-01100,2025-04-07,C0014,Home & Kitchen,Air Fryer,,Retail Store,4,93.29,0.0,373.16,119.77
+ORD-01101,2025-04-07,C0320,Electronics,Bluetooth Speaker,North,Online,1,79.67,0.0,79.67,24.73
+ORD-01102,2025-04-07,C0018,Electronics,Wireless Earbuds,East,Online,1,56.15,0.15,47.73,20.49
+ORD-01103,2025-04-07,C0324,Fashion,Running Shoes,East,Online,2,93.91,0.15,159.65,62.11
+ORD-01104,2025-04-07,C0208,Fashion,Backpack,North,Marketplace,2,51.63,0.0,103.26,46.11
+ORD-01105,2025-04-08,C0150,Home & Kitchen,Air Fryer,Central,Online,2,97.89,,195.78,70.3
+ORD-01106,2025-04-08,C0166,Electronics,Wireless Earbuds,West,Online,1,63.41,0.0,63.41,23.09
+ORD-01107,2025-04-08,C0045,Fashion,Running Shoes,Central,Marketplace,1,95.83,0.0,95.83,29.05
+ORD-01108,2025-04-08,C0153,Fashion,Backpack,South,Marketplace,3,46.09,0.15,117.53,48.96
+ORD-01109,2025-04-08,C0017,Home & Kitchen,Coffee Maker,West,Online,2,67.54,0.0,135.08,43.73
+ORD-01110,2025-04-08,C0310,Home & Kitchen,Air Fryer,North,Retail Store,2,100.59,0.0,201.18,78.19
+ORD-01111,2025-04-08,C0038,Electronics,Bluetooth Speaker,North,Online,1,73.75,0.15,62.69,23.42
+ORD-01112,2025-04-09,C0028,Beauty,Skincare Kit,West,Marketplace,1,52.99,0.05,50.34,15.41
+ORD-01113,2025-04-09,C0183,Sports,Yoga Mat,North,Online,4,27.89,0.0,111.56,48.61
+ORD-01114,2025-04-09,C0157,Beauty,Hair Dryer,South,Online,2,68.63,0.0,137.26,52.36
+ORD-01115,2025-04-10,C0078,Fashion,Running Shoes,West,Online,1,87.74,0.0,87.74,32.62
+ORD-01116,2025-04-10,C0147,Beauty,Skincare Kit,East,Retail Store,4,56.27,0.0,225.08,69.07
+ORD-01117,2025-04-12,C0013,Home & Kitchen,Cookware Set,South,Online,2,116.84,0.0,233.68,95.85
+ORD-01118,2025-04-13,C0165,Electronics,Wireless Earbuds,South,Retail Store,1,55.52,0.0,55.52,14.46
+ORD-01119,2025-04-13,C0031,Home & Kitchen,Coffee Maker,West,Online,1,73.01,0.0,73.01,18.29
+ORD-01120,2025-04-13,C0032,Beauty,Skincare Kit,Central,Retail Store,2,49.68,0.0,99.36,28.44
+ORD-01121,2025-04-14,C0013,Fashion,Backpack,West,Marketplace,1,45.52,0.0,45.52,17.76
+ORD-01122,2025-04-14,C0045,Sports,Dumbbell Set,South,Online,2,82.18,0.2,131.49,41.71
+ORD-01123,2025-04-14,C0045,Sports,Dumbbell Set,East,Online,2,86.51,0.0,173.02,74.98
+ORD-01124,2025-04-14,C0079,Home & Kitchen,Air Fryer,North,Online,1,96.49,0.0,96.49,26.61
+ORD-01125,2025-04-15,C0017,Electronics,Wireless Earbuds,North,Retail Store,4,54.91,0.15,186.69,64.74
+ORD-01126,2025-04-15,C0018,Home & Kitchen,Air Fryer,South,Online,1,96.11,0.0,96.11,39.86
+ORD-01127,2025-04-16,C0110,Sports,Yoga Mat,South,Retail Store,1,27.82,0.0,27.82,10.7
+ORD-01128,2025-04-16,C0009,Beauty,Hair Dryer,Central,Retail Store,2,58.94,0.1,106.09,30.75
+ORD-01129,2025-04-16,C0172,Electronics,Smart Watch,,Retail Store,2,149.83,0.05,284.68,78.56
+ORD-01130,2025-04-16,C0314,Electronics,Bluetooth Speaker,North,Retail Store,1,74.15,0.0,74.15,25.66
+ORD-01131,2025-04-17,C0071,Fashion,Denim Jacket,South,Online,2,71.48,0.1,128.66,45.54
+ORD-01132,2025-04-17,C0287,Fashion,Backpack,North,Online,4,50.11,0.05,190.42,57.1
+ORD-01133,2025-04-17,C0006,Sports,Dumbbell Set,North,Retail Store,3,87.03,0.0,261.09,74.35
+ORD-01134,2025-04-18,C0002,Beauty,Skincare Kit,South,Online,3,51.96,0.0,155.88,46.3
+ORD-01135,2025-04-18,C0188,Electronics,Bluetooth Speaker,Central,Retail Store,1,76.84,0.0,76.84,28.67
+ORD-01136,2025-04-18,C0208,Electronics,Wireless Earbuds,North,Marketplace,1,56.61,0.1,50.95,16.39
+ORD-01137,2025-04-19,C0253,Fashion,Backpack,West,Online,2,52.58,0.0,105.16,29.29
+ORD-01138,2025-04-19,C0003,Fashion,Denim Jacket,South,Online,1,70.34,0.0,70.34,29.52
+ORD-01139,2025-04-19,C0216,Sports,Yoga Mat,East,Online,2,27.53,0.05,52.31,19.48
+ORD-01140,2025-04-19,C0056,Fashion,Denim Jacket,Central,Online,1,73.35,0.15,62.35,27.35
+ORD-01141,2025-04-20,C0038,Fashion,Running Shoes,Central,Marketplace,1,84.58,0.0,84.58,31.14
+ORD-01142,2025-04-20,C0015,Home & Kitchen,Air Fryer,Central,Marketplace,1,93.56,0.0,93.56,27.65
+ORD-01143,2025-04-21,C0348,Electronics,Smart Watch,East,Online,1,139.37,0.0,139.37,57.22
+ORD-01144,2025-04-21,C0004,Sports,Yoga Mat,North,Marketplace,1,29.65,0.05,28.17,9.62
+ORD-01145,2025-04-21,C0244,Beauty,Hair Dryer,Central,Online,2,65.15,0.0,130.3,57.68
+ORD-01146,2025-04-21,C0150,Electronics,Bluetooth Speaker,Central,Marketplace,2,80.9,0.15,137.53,37.2
+ORD-01147,2025-04-22,C0195,Beauty,Skincare Kit,Central,Marketplace,1,56.36,0.0,56.36,16.12
+ORD-01148,2025-04-22,C0183,Home & Kitchen,Coffee Maker,East,Online,1,67.08,0.0,67.08,23.15
+ORD-01149,2025-04-22,C0262,Home & Kitchen,Cookware Set,South,Retail Store,3,126.97,0.0,380.91,117.64
+ORD-01150,2025-04-23,C0016,Sports,Yoga Mat,North,Retail Store,1,30.08,0.0,30.08,12.91
+ORD-01151,2025-04-25,C0001,Beauty,Hair Dryer,South,Online,1,67.12,0.0,67.12,18.86
+ORD-01152,2025-04-26,C0132,Electronics,Bluetooth Speaker,South,Online,1,81.79,0.1,73.61,22.59
+ORD-01153,2025-04-26,C0050,Home & Kitchen,Air Fryer,South,Retail Store,2,96.76,0.0,193.52,82.44
+ORD-01154,2025-04-26,C0009,Beauty,Hair Dryer,Central,Online,3,61.78,0.1,166.81,42.35
+ORD-01155,2025-04-27,C0017,Sports,Yoga Mat,West,Online,2,28.64,0.0,57.28,25.52
+ORD-01156,2025-04-27,C0045,Electronics,Smart Watch,South,Online,5,139.39,0.05,662.1,214.72
+ORD-01157,2025-04-28,C0004,Beauty,Hair Dryer,West,Retail Store,3,63.5,0.0,190.5,79.18
+ORD-01158,2025-04-28,C0003,Fashion,Running Shoes,West,Online,1,82.49,0.05,78.37,23.99
+ORD-01159,2025-04-28,C0296,Fashion,Denim Jacket,East,Retail Store,1,68.13,0.0,68.13,29.7
+ORD-01160,2025-04-28,C0040,Electronics,Wireless Earbuds,Central,Online,1,63.07,0.2,50.46,21.89
+ORD-01161,2025-04-29,C0339,Fashion,Backpack,Central,Online,1,50.48,0.15,42.91,15.31
+ORD-01162,2025-04-29,C0327,Fashion,Backpack,East,Retail Store,2,49.48,0.1,89.06,22.37
+ORD-01163,2025-04-30,C0011,Fashion,Backpack,East,Online,1,47.75,0.15,40.59,16.02
+ORD-01164,2025-04-30,C0185,Beauty,Hair Dryer,South,Retail Store,1,64.72,0.0,64.72,21.2
+ORD-01165,2025-05-01,C0133,Sports,Dumbbell Set,West,Online,1,89.26,0.05,84.8,29.36
+ORD-01166,2025-05-01,C0173,Sports,Yoga Mat,Central,Retail Store,2,29.71,0.0,59.42,16.73
+ORD-01167,2025-05-01,C0006,Beauty,Skincare Kit,West,Online,2,54.89,0.15,93.31,36.6
+ORD-01168,2025-05-02,C0017,Sports,Dumbbell Set,South,Marketplace,5,83.47,0.0,417.35,141.49
+ORD-01169,2025-05-02,C0004,Fashion,Backpack,East,Online,1,47.79,0.0,47.79,12.42
+ORD-01170,2025-05-02,C0135,Fashion,Backpack,West,Marketplace,1,50.56,0.05,48.03,18.42
+ORD-01171,2025-05-03,C0342,Fashion,Denim Jacket,North,Online,5,79.69,0.0,398.45,144.29
+ORD-01172,2025-05-03,C0164,Beauty,Skincare Kit,East,Online,2,53.35,0.1,96.03,26.14
+ORD-01173,2025-05-03,C0183,Electronics,Wireless Earbuds,West,Retail Store,2,57.98,0.0,115.96,44.47
+ORD-01174,2025-05-04,C0340,Fashion,Running Shoes,East,Online,1,87.98,0.05,83.58,31.25
+ORD-01175,2025-05-05,C0167,Home & Kitchen,Cookware Set,West,Online,1,117.58,0.15,99.94,38.89
+ORD-01176,2025-05-05,C0002,Sports,Yoga Mat,Central,Marketplace,3,31.28,0.05,89.15,25.68
+ORD-01177,2025-05-05,C0267,Electronics,Wireless Earbuds,North,Retail Store,2,60.95,0.0,121.9,32.17
+ORD-01178,2025-05-05,C0053,Fashion,Backpack,,Retail Store,2,47.9,0.0,95.8,31.02
+ORD-01179,2025-05-05,C0001,Electronics,Bluetooth Speaker,West,Marketplace,1,77.38,0.0,77.38,25.17
+ORD-01180,2025-05-05,C0097,Sports,Yoga Mat,Central,Online,1,28.68,0.0,28.68,10.67
+ORD-01181,2025-05-07,C0309,Sports,Yoga Mat,East,Online,1,26.85,0.05,25.51,11.42
+ORD-01182,2025-05-07,C0029,Home & Kitchen,Air Fryer,Central,Marketplace,2,99.44,0.0,198.88,82.58
+ORD-01183,2025-05-07,C0092,Sports,Yoga Mat,South,Online,1,30.44,0.0,30.44,12.8
+ORD-01184,2025-05-08,C0015,Fashion,Running Shoes,East,Online,1,91.29,0.0,91.29,38.96
+ORD-01185,2025-05-08,C0003,Sports,Dumbbell Set,Central,Online,1,79.95,0.15,67.96,21.69
+ORD-01186,2025-05-08,C0005,Beauty,Skincare Kit,East,Online,4,55.97,0.0,223.88,94.64
+ORD-01187,2025-05-08,C0191,Electronics,Wireless Earbuds,South,Online,1,61.07,0.0,61.07,26.44
+ORD-01188,2025-05-09,C0265,Electronics,Bluetooth Speaker,East,Online,1,76.0,0.0,76.0,28.38
+ORD-01189,2025-05-09,C0011,Home & Kitchen,Cookware Set,West,Retail Store,2,121.34,0.0,242.68,97.12
+ORD-01190,2025-05-10,C0035,Electronics,Bluetooth Speaker,Central,Retail Store,3,80.4,0.15,205.02,86.28
+ORD-01191,2025-05-11,C0018,Electronics,Smart Watch,West,Marketplace,2,157.1,0.0,314.2,132.21
+ORD-01192,2025-05-12,C0001,Sports,Dumbbell Set,North,Online,3,79.11,0.05,225.46,89.9
+ORD-01193,2025-05-12,C0114,Sports,Yoga Mat,North,Online,1,27.58,0.05,26.2,8.98
+ORD-01194,2025-05-12,C0177,Home & Kitchen,Cookware Set,Central,Retail Store,4,118.73,0.1,427.43,127.54
+ORD-01195,2025-05-12,C0153,Electronics,Bluetooth Speaker,East,Online,4,73.24,0.05,278.31,77.77
+ORD-01196,2025-05-13,C0059,Electronics,Bluetooth Speaker,South,Online,1,77.93,0.1,70.14,21.02
+ORD-01197,2025-05-13,C0115,Sports,Yoga Mat,South,Retail Store,2,30.34,0.0,60.68,19.68
+ORD-01198,2025-05-13,C0006,Home & Kitchen,Coffee Maker,North,Retail Store,1,65.12,0.0,65.12,17.48
+ORD-01199,2025-05-13,C0012,Electronics,Wireless Earbuds,North,Online,1,58.62,0.1,52.76,18.26
+ORD-01200,2025-05-13,C0306,Home & Kitchen,Cookware Set,West,Retail Store,1,128.33,0.05,121.91,39.42
+ORD-01201,2025-05-14,C0208,Home & Kitchen,Cookware Set,West,Retail Store,1,119.11,0.05,113.15,41.6
+ORD-01202,2025-05-14,C0300,Fashion,Backpack,East,Marketplace,5,48.99,0.0,244.95,94.19
+ORD-01203,2025-05-15,C0297,Home & Kitchen,Coffee Maker,North,Online,1,69.65,0.0,69.65,26.72
+ORD-01204,2025-05-16,C0154,Sports,Yoga Mat,West,Retail Store,2,27.54,0.0,55.08,23.15
+ORD-01205,2025-05-16,C0304,Fashion,Backpack,Central,Retail Store,1,46.23,0.0,46.23,13.44
+ORD-01206,2025-05-17,C0068,Sports,Dumbbell Set,Central,Online,1,86.38,0.0,86.38,37.91
+ORD-01207,2025-05-17,C0001,Home & Kitchen,Coffee Maker,South,Retail Store,1,67.85,0.0,67.85,21.38
+ORD-01208,2025-05-17,C0003,Fashion,Backpack,West,Retail Store,1,47.35,0.05,44.98,12.46
+ORD-01209,2025-05-17,C0007,Home & Kitchen,Coffee Maker,South,Online,2,63.83,0.1,114.89,40.27
+ORD-01210,2025-05-18,C0006,Beauty,Skincare Kit,Central,Online,5,56.99,0.05,270.7,118.01
+ORD-01211,2025-05-18,C0050,Beauty,Skincare Kit,Central,Online,1,49.96,0.05,47.46,17.29
+ORD-01212,2025-05-19,C0178,Home & Kitchen,Coffee Maker,South,Retail Store,5,71.76,0.0,358.8,136.83
+ORD-01213,2025-05-20,C0224,Sports,Dumbbell Set,East,Online,2,82.41,0.0,164.82,41.68
+ORD-01214,2025-05-20,C0129,Sports,Yoga Mat,South,Retail Store,2,29.46,0.05,55.97,17.45
+ORD-01215,2025-05-20,C0011,Sports,Yoga Mat,West,Online,1,27.83,0.1,25.05,7.66
+ORD-01216,2025-05-20,C0201,Electronics,Bluetooth Speaker,South,Retail Store,1,74.64,0.1,67.18,23.3
+ORD-01217,2025-05-20,C0051,Beauty,Skincare Kit,West,Retail Store,3,54.29,0.05,154.73,47.67
+ORD-01218,2025-05-20,C0001,Electronics,Smart Watch,Central,Retail Store,2,153.66,0.1,276.59,84.49
+ORD-01219,2025-05-20,C0033,Electronics,Smart Watch,Central,Retail Store,1,141.74,0.1,127.57,55.71
+ORD-01220,2025-05-21,C0045,Sports,Dumbbell Set,North,Online,3,83.14,0.1,224.48,91.02
+ORD-01221,2025-05-22,C0032,Electronics,Smart Watch,North,Online,1,147.68,0.1,132.91,59.46
+ORD-01222,2025-05-22,C0235,Sports,Yoga Mat,Central,Retail Store,2,27.68,0.0,55.36,19.27
+ORD-01223,2025-05-23,C0207,Home & Kitchen,Cookware Set,North,Online,1,120.24,0.0,120.24,33.05
+ORD-01224,2025-05-23,C0175,Home & Kitchen,Air Fryer,East,Retail Store,4,93.39,0.0,373.56,122.56
+ORD-01225,2025-05-24,C0010,Electronics,Wireless Earbuds,Central,Retail Store,1,59.09,0.05,56.14,19.65
+ORD-01226,2025-05-24,C0233,Fashion,Backpack,East,Marketplace,1,45.97,0.1,41.37,10.96
+ORD-01227,2025-05-24,C0167,Beauty,Skincare Kit,North,Online,2,53.88,0.0,107.76,44.78
+ORD-01228,2025-05-25,C0018,Fashion,Running Shoes,Central,Retail Store,1,86.32,0.0,86.32,37.56
+ORD-01229,2025-05-26,C0154,Beauty,Hair Dryer,West,Online,4,63.51,0.1,228.64,60.94
+ORD-01230,2025-05-26,C0089,Home & Kitchen,Coffee Maker,South,Marketplace,2,68.27,0.0,136.54,36.79
+ORD-01231,2025-05-26,C0075,Fashion,Denim Jacket,West,Retail Store,1,78.83,0.1,70.95,22.24
+ORD-01232,2025-05-26,C0008,Home & Kitchen,Air Fryer,West,Retail Store,1,98.84,0.0,98.84,39.62
+ORD-01233,2025-05-26,C0101,Fashion,Denim Jacket,East,Retail Store,4,77.77,0.0,311.08,79.65
+ORD-01234,2025-05-26,C0006,Electronics,Smart Watch,Central,Online,2,142.46,0.0,284.92,84.6
+ORD-01235,2025-05-26,C0014,Fashion,Running Shoes,West,Retail Store,3,86.89,0.0,260.67,82.17
+ORD-01236,2025-05-27,C0010,Fashion,Denim Jacket,South,Marketplace,1,68.97,0.0,68.97,27.96
+ORD-01237,2025-05-27,C0320,Fashion,Denim Jacket,Central,Online,4,73.06,0.0,292.24,101.52
+ORD-01238,2025-05-28,C0034,Home & Kitchen,Cookware Set,Central,Marketplace,1,122.21,0.0,122.21,34.89
+ORD-01239,2025-05-28,C0051,Fashion,Backpack,North,Marketplace,2,51.65,0.0,103.3,28.71
+ORD-01240,2025-05-28,C0043,Fashion,Running Shoes,South,Marketplace,1,89.94,0.1,80.95,27.34
+ORD-01241,2025-05-29,C0285,Home & Kitchen,Air Fryer,West,Marketplace,1,101.22,0.0,101.22,34.97
+ORD-01242,2025-05-29,C0118,Electronics,Bluetooth Speaker,Central,Online,4,74.92,0.0,299.68,93.04
+ORD-01243,2025-05-31,C0298,Fashion,Backpack,West,Retail Store,5,45.37,0.0,226.85,78.12
+ORD-01244,2025-05-31,C0038,Sports,Dumbbell Set,,Online,1,87.92,0.15,74.73,27.39
+ORD-01245,2025-05-31,C0008,Beauty,Skincare Kit,South,Retail Store,4,51.12,0.1,184.03,79.67
+ORD-01246,2025-05-31,C0115,Fashion,Backpack,North,Online,1,45.79,0.2,36.63,15.56
+ORD-01247,2025-06-01,C0048,Sports,Yoga Mat,Central,Marketplace,1,31.03,0.15,26.38,7.86
+ORD-01248,2025-06-01,C0230,Sports,Yoga Mat,East,Online,1,31.15,0.0,31.15,13.86
+ORD-01249,2025-06-03,C0274,Fashion,Running Shoes,East,Online,1,90.66,0.05,86.13,37.86
+ORD-01250,2025-06-03,C0085,Electronics,Smart Watch,Central,Online,1,146.11,0.0,146.11,39.31
+ORD-01251,2025-06-04,C0331,Fashion,Backpack,North,Retail Store,1,51.61,0.15,43.87,13.56
+ORD-01252,2025-06-04,C0114,Fashion,Backpack,South,Online,1,46.69,0.0,46.69,20.97
+ORD-01253,2025-06-04,C0031,Home & Kitchen,Air Fryer,Central,Online,2,97.88,0.0,195.76,75.87
+ORD-01254,2025-06-04,C0091,Sports,Yoga Mat,South,Online,3,28.34,0.15,72.27,21.49
+ORD-01255,2025-06-05,C0002,Sports,Yoga Mat,Central,Online,2,30.91,0.1,55.64,20.39
+ORD-01256,2025-06-05,C0231,Home & Kitchen,Coffee Maker,Central,Marketplace,1,73.63,0.2,58.9,20.98
+ORD-01257,2025-06-05,C0007,Fashion,Running Shoes,North,Online,2,91.15,0.0,182.3,65.31
+ORD-01258,2025-06-05,C0040,Electronics,Bluetooth Speaker,East,Online,1,74.08,0.0,74.08,30.34
+ORD-01259,2025-06-06,C0119,Electronics,Bluetooth Speaker,West,Online,2,78.77,0.0,157.54,48.16
+ORD-01260,2025-06-06,C0002,Home & Kitchen,Air Fryer,East,Online,2,94.97,0.0,189.94,81.56
+ORD-01261,2025-06-06,C0005,Home & Kitchen,Coffee Maker,South,Online,1,73.25,0.0,73.25,25.53
+ORD-01262,2025-06-06,C0176,Home & Kitchen,Air Fryer,North,Online,1,93.27,0.0,93.27,38.8
+ORD-01263,2025-06-06,C0004,Electronics,Smart Watch,North,Online,3,138.37,0.1,373.6,164.64
+ORD-01264,2025-06-06,C0087,Home & Kitchen,Cookware Set,North,Online,4,122.89,0.0,491.56,207.12
+ORD-01265,2025-06-07,C0047,Fashion,Backpack,South,Online,2,48.63,0.05,92.4,25.51
+ORD-01266,2025-06-08,C0023,Home & Kitchen,Coffee Maker,South,Retail Store,5,72.74,0.15,309.14,128.22
+ORD-01267,2025-06-08,C0017,Fashion,Running Shoes,Central,Online,4,82.94,0.05,315.17,124.28
+ORD-01268,2025-06-08,C0209,Home & Kitchen,Air Fryer,East,Retail Store,1,103.77,0.0,103.77,43.83
+ORD-01269,2025-06-08,C0319,Beauty,Skincare Kit,North,Retail Store,2,50.0,0.0,100.0,30.29
+ORD-01270,2025-06-08,C0011,Fashion,Backpack,North,Marketplace,1,45.3,0.0,45.3,16.35
+ORD-01271,2025-06-09,C0324,Sports,Dumbbell Set,North,Online,1,83.48,0.1,75.13,19.63
+ORD-01272,2025-06-09,C0131,Electronics,Wireless Earbuds,South,Retail Store,1,56.37,0.0,56.37,17.88
+ORD-01273,2025-06-09,C0151,Sports,Yoga Mat,West,Marketplace,5,29.43,0.0,147.15,50.58
+ORD-01274,2025-06-09,C0182,Home & Kitchen,Coffee Maker,North,Marketplace,2,63.77,0.2,102.03,32.51
+ORD-01275,2025-06-09,C0180,Electronics,Wireless Earbuds,,Marketplace,1,54.61,0.05,51.88,22.93
+ORD-01276,2025-06-10,C0240,Fashion,Backpack,East,Online,1,50.78,0.1,45.7,11.88
+ORD-01277,2025-06-10,C0089,Electronics,Bluetooth Speaker,North,Marketplace,1,75.34,0.0,75.34,19.49
+ORD-01278,2025-06-10,C0107,Electronics,Bluetooth Speaker,North,Marketplace,2,80.98,0.2,129.57,51.15
+ORD-01279,2025-06-11,C0043,Sports,Dumbbell Set,South,Online,4,87.36,0.0,349.44,113.34
+ORD-01280,2025-06-11,C0007,Electronics,Bluetooth Speaker,North,Online,1,73.43,0.0,73.43,30.08
+ORD-01281,2025-06-12,C0161,Fashion,Denim Jacket,West,Marketplace,1,77.19,0.15,65.61,22.34
+ORD-01282,2025-06-12,C0002,Electronics,Bluetooth Speaker,Central,Online,2,76.07,0.15,129.32,38.26
+ORD-01283,2025-06-12,C0032,Electronics,Smart Watch,West,Retail Store,1,146.37,0.0,146.37,38.35
+ORD-01284,2025-06-13,C0006,Electronics,Wireless Earbuds,West,Online,1,55.1,0.0,55.1,21.06
+ORD-01285,2025-06-13,C0017,Electronics,Wireless Earbuds,West,Retail Store,1,62.2,0.0,62.2,19.36
+ORD-01286,2025-06-14,C0149,Fashion,Running Shoes,Central,Online,1,89.86,0.1,80.87,24.8
+ORD-01287,2025-06-15,C0145,Home & Kitchen,Cookware Set,North,Retail Store,1,119.09,0.1,107.18,43.49
+ORD-01288,2025-06-15,C0069,Electronics,Wireless Earbuds,Central,Retail Store,4,63.42,0.0,253.68,82.24
+ORD-01289,2025-06-16,C0006,Home & Kitchen,Coffee Maker,East,Marketplace,1,67.17,0.0,67.17,21.42
+ORD-01290,2025-06-16,C0073,Home & Kitchen,Air Fryer,East,Online,1,105.19,0.05,99.93,29.7
+ORD-01291,2025-06-17,C0050,Fashion,Denim Jacket,West,Online,2,76.6,0.1,137.88,34.47
+ORD-01292,2025-06-17,C0187,Sports,Dumbbell Set,East,Online,4,89.76,0.0,359.04,158.68
+ORD-01293,2025-06-17,C0124,Fashion,Backpack,South,Online,1,52.2,0.05,49.59,20.31
+ORD-01294,2025-06-17,C0092,Sports,Yoga Mat,North,Marketplace,1,31.28,0.2,25.02,10.53
+ORD-01295,2025-06-19,C0090,Electronics,Bluetooth Speaker,North,Online,2,74.34,0.0,148.68,62.31
+ORD-01296,2025-06-19,C0328,Electronics,Bluetooth Speaker,North,Online,1,82.74,0.05,78.6,28.23
+ORD-01297,2025-06-19,C0206,Beauty,Skincare Kit,South,Marketplace,2,56.63,0.05,107.6,29.51
+ORD-01298,2025-06-19,C0094,Home & Kitchen,Coffee Maker,West,Online,1,70.59,0.05,67.06,24.16
+ORD-01299,2025-06-19,C0087,Sports,Yoga Mat,South,Online,1,27.97,0.15,23.77,7.52
+ORD-01300,2025-06-19,C0001,Fashion,Running Shoes,East,Retail Store,1,95.62,0.05,90.84,34.04
+ORD-01301,2025-06-19,C0313,Electronics,Bluetooth Speaker,North,Online,2,75.26,0.05,142.99,55.2
+ORD-01302,2025-06-19,C0042,Beauty,Hair Dryer,East,Marketplace,1,64.0,0.0,64.0,18.12
+ORD-01303,2025-06-20,C0028,Fashion,Denim Jacket,Central,Retail Store,1,74.25,0.1,66.82,21.31
+ORD-01304,2025-06-20,C0350,Beauty,Hair Dryer,South,Online,1,60.54,0.0,60.54,22.99
+ORD-01305,2025-06-20,C0187,Home & Kitchen,Cookware Set,East,Retail Store,2,123.24,0.0,246.48,65.85
+ORD-01306,2025-06-20,C0002,Electronics,Smart Watch,Central,Marketplace,1,139.2,0.0,139.2,48.76
+ORD-01307,2025-06-21,C0003,Fashion,Backpack,West,Online,2,50.51,0.05,95.97,39.57
+ORD-01308,2025-06-22,C0001,Electronics,Smart Watch,South,Retail Store,2,157.31,0.2,251.7,88.94
+ORD-01309,2025-06-22,C0133,Fashion,Backpack,North,Online,1,47.82,0.1,43.04,13.56
+ORD-01310,2025-06-22,C0004,Home & Kitchen,Cookware Set,Central,Retail Store,5,122.99,0.1,553.45,208.42
+ORD-01311,2025-06-23,C0307,Beauty,Hair Dryer,,Retail Store,3,60.49,0.0,181.47,51.04
+ORD-01312,2025-06-23,C0309,Sports,Yoga Mat,North,Online,1,30.61,0.05,29.08,9.99
+ORD-01313,2025-06-24,C0111,Home & Kitchen,Cookware Set,East,Online,1,127.61,0.2,102.09,36.39
+ORD-01314,2025-06-24,C0140,Sports,Yoga Mat,Central,Online,1,27.39,0.0,27.39,7.62
+ORD-01315,2025-06-24,C0036,Electronics,Smart Watch,Central,Retail Store,1,153.57,0.1,138.21,49.4
+ORD-01316,2025-06-25,C0004,Electronics,Smart Watch,North,Retail Store,1,149.14,0.05,141.68,52.01
+ORD-01317,2025-06-25,C0196,Sports,Dumbbell Set,East,Online,4,84.42,0.0,337.68,144.95
+ORD-01318,2025-06-26,C0007,Fashion,Denim Jacket,Central,Online,3,76.44,0.05,217.85,82.24
+ORD-01319,2025-06-26,C0005,Home & Kitchen,Cookware Set,West,Marketplace,1,118.79,0.0,118.79,44.02
+ORD-01320,2025-06-26,C0040,Electronics,Bluetooth Speaker,East,Online,1,80.27,0.0,80.27,33.22
+ORD-01321,2025-06-27,C0001,Home & Kitchen,Air Fryer,South,Online,1,94.74,,94.74,31.49
+ORD-01322,2025-06-27,C0073,Fashion,Backpack,West,Online,1,48.05,0.0,48.05,20.24
+ORD-01323,2025-06-27,C0181,Beauty,Hair Dryer,East,Retail Store,1,67.74,0.0,67.74,27.45
+ORD-01324,2025-06-27,C0229,Sports,Yoga Mat,East,Online,4,27.19,0.15,92.45,31.23
+ORD-01325,2025-06-28,C0135,Home & Kitchen,Cookware Set,Central,Marketplace,3,120.86,,362.58,143.66
+ORD-01326,2025-06-28,C0255,Home & Kitchen,Cookware Set,,Retail Store,1,112.99,0.1,101.69,32.75
+ORD-01327,2025-06-29,C0065,Electronics,Bluetooth Speaker,West,Online,2,83.38,0.05,158.42,49.41
+ORD-01328,2025-06-30,C0256,Electronics,Smart Watch,North,Retail Store,2,150.88,0.0,301.76,117.61
+ORD-01329,2025-06-30,C0097,Home & Kitchen,Cookware Set,West,Online,3,117.15,0.0,351.45,152.01
+ORD-01330,2025-06-30,C0022,Fashion,Denim Jacket,East,Online,1,71.04,0.15,60.38,21.26
+ORD-01331,2025-07-01,C0314,Electronics,Smart Watch,Central,Retail Store,1,147.49,0.05,140.12,60.45
+ORD-01332,2025-07-01,C0032,Home & Kitchen,Cookware Set,South,Online,2,127.71,0.15,217.11,75.33
+ORD-01333,2025-07-02,C0001,Fashion,Backpack,Central,Marketplace,1,49.07,0.0,49.07,14.95
+ORD-01334,2025-07-02,C0026,Beauty,Hair Dryer,East,Retail Store,2,63.69,0.1,114.64,37.37
+ORD-01335,2025-07-03,C0054,Sports,Dumbbell Set,South,Online,1,87.31,0.1,78.58,28.32
+ORD-01336,2025-07-03,C0050,Home & Kitchen,Coffee Maker,North,Marketplace,2,67.66,0.2,108.26,28.24
+ORD-01337,2025-07-03,C0103,Home & Kitchen,Cookware Set,North,Retail Store,3,117.62,0.0,352.86,151.61
+ORD-01338,2025-07-03,C0276,Sports,Yoga Mat,South,Online,1,28.24,0.2,22.59,6.19
+ORD-01339,2025-07-03,C0036,Beauty,Skincare Kit,East,Retail Store,1,50.98,0.0,50.98,14.78
+ORD-01340,2025-07-04,C0102,Home & Kitchen,Air Fryer,Central,Marketplace,2,102.39,0.1,184.3,67.46
+ORD-01341,2025-07-05,C0047,Fashion,Backpack,Central,Online,1,51.92,0.05,49.32,20.69
+ORD-01342,2025-07-05,C0241,Electronics,Bluetooth Speaker,West,Online,2,84.13,0.05,159.85,66.95
+ORD-01343,2025-07-05,C0013,Home & Kitchen,Cookware Set,East,Online,2,126.25,0.0,252.5,67.07
+ORD-01344,2025-07-05,C0007,Home & Kitchen,Air Fryer,,Online,1,98.24,0.1,88.42,35.66
+ORD-01345,2025-07-05,C0096,Sports,Dumbbell Set,South,Online,3,81.1,0.0,243.3,66.95
+ORD-01346,2025-07-06,C0164,Electronics,Wireless Earbuds,South,Retail Store,1,60.3,0.0,60.3,21.07
+ORD-01347,2025-07-07,C0226,Sports,Yoga Mat,East,Marketplace,2,31.11,0.05,59.11,21.14
+ORD-01348,2025-07-07,C0129,Home & Kitchen,Air Fryer,Central,Retail Store,1,102.6,0.1,92.34,30.11
+ORD-01349,2025-07-07,C0215,Electronics,Wireless Earbuds,North,Online,1,58.95,0.0,58.95,23.99
+ORD-01350,2025-07-07,C0061,Fashion,Backpack,North,Online,1,50.48,0.05,47.96,17.47
+ORD-01351,2025-07-07,C0002,Fashion,Backpack,North,Online,4,51.14,0.0,204.56,53.66
+ORD-01352,2025-07-07,C0008,Electronics,Smart Watch,South,Online,3,159.0,0.05,453.15,182.32
+ORD-01353,2025-07-08,C0002,Electronics,Wireless Earbuds,North,Retail Store,3,61.48,0.05,175.22,46.55
+ORD-01354,2025-07-09,C0044,Electronics,Smart Watch,North,Online,1,147.41,0.1,132.67,33.32
+ORD-01355,2025-07-09,C0093,Home & Kitchen,Cookware Set,North,Marketplace,1,114.69,0.1,103.22,45.38
+ORD-01356,2025-07-10,C0051,Electronics,Smart Watch,South,Online,2,149.0,0.05,283.1,97.31
+ORD-01357,2025-07-11,C0117,Beauty,Skincare Kit,,Retail Store,2,52.52,0.0,105.04,43.66
+ORD-01358,2025-07-11,C0088,Electronics,Smart Watch,North,Marketplace,1,159.56,0.05,151.58,49.36
+ORD-01359,2025-07-11,C0167,Beauty,Hair Dryer,South,Retail Store,3,64.08,0.0,192.24,48.46
+ORD-01360,2025-07-11,C0162,Sports,Yoga Mat,Central,Marketplace,1,28.87,0.0,28.87,7.81
+ORD-01361,2025-07-11,C0042,Beauty,Skincare Kit,North,Marketplace,1,52.69,0.1,47.42,12.57
+ORD-01362,2025-07-12,C0048,Sports,Dumbbell Set,Central,Retail Store,4,85.87,0.0,343.48,139.91
+ORD-01363,2025-07-13,C0127,Sports,Dumbbell Set,East,Online,1,84.27,0.0,84.27,28.78
+ORD-01364,2025-07-13,C0131,Electronics,Wireless Earbuds,West,Online,1,55.5,0.2,44.4,17.89
+ORD-01365,2025-07-13,C0041,Home & Kitchen,Coffee Maker,South,Marketplace,2,73.08,0.0,146.16,39.48
+ORD-01366,2025-07-13,C0045,Beauty,Skincare Kit,South,Online,5,52.78,0.0,263.9,108.67
+ORD-01367,2025-07-13,C0175,Home & Kitchen,Coffee Maker,South,Marketplace,1,68.26,0.0,68.26,28.62
+ORD-01368,2025-07-14,C0153,Beauty,Skincare Kit,,Online,2,51.46,0.0,102.92,46.06
+ORD-01369,2025-07-15,C0010,Beauty,Hair Dryer,South,Retail Store,1,64.55,0.1,58.1,24.03
+ORD-01370,2025-07-16,C0075,Sports,Dumbbell Set,Central,Online,1,86.72,0.1,78.05,32.16
+ORD-01371,2025-07-16,C0282,Home & Kitchen,Coffee Maker,North,Marketplace,1,73.21,0.05,69.55,30.22
+ORD-01372,2025-07-18,C0002,Home & Kitchen,Coffee Maker,East,Online,1,64.05,0.0,64.05,17.71
+ORD-01373,2025-07-18,C0260,Electronics,Wireless Earbuds,West,Online,1,63.47,0.05,60.3,17.73
+ORD-01374,2025-07-18,C0013,Home & Kitchen,Air Fryer,North,Marketplace,1,102.23,0.0,102.23,40.8
+ORD-01375,2025-07-19,C0097,Home & Kitchen,Air Fryer,North,Online,2,95.58,0.05,181.6,53.27
+ORD-01376,2025-07-19,C0070,Home & Kitchen,Cookware Set,East,Online,2,113.37,0.05,215.4,78.74
+ORD-01377,2025-07-20,C0001,Home & Kitchen,Cookware Set,South,Marketplace,2,115.12,0.0,230.24,67.9
+ORD-01378,2025-07-21,C0296,Sports,Yoga Mat,Central,Marketplace,3,30.74,0.1,83.0,31.99
+ORD-01379,2025-07-22,C0079,Beauty,Hair Dryer,North,Online,1,61.86,0.1,55.67,18.76
+ORD-01380,2025-07-22,C0320,Beauty,Skincare Kit,North,Retail Store,1,53.68,0.0,53.68,20.06
+ORD-01381,2025-07-23,C0035,Electronics,Wireless Earbuds,South,Online,1,60.94,0.05,57.89,23.88
+ORD-01382,2025-07-23,C0266,Fashion,Running Shoes,South,Online,2,94.3,0.05,179.17,59.64
+ORD-01383,2025-07-23,C0300,Beauty,Skincare Kit,North,Retail Store,1,55.37,0.0,55.37,16.6
+ORD-01384,2025-07-23,C0116,Home & Kitchen,Air Fryer,West,Online,1,103.01,0.0,103.01,30.84
+ORD-01385,2025-07-24,C0019,Home & Kitchen,Cookware Set,South,Online,1,112.78,0.05,107.14,40.58
+ORD-01386,2025-07-24,C0171,Beauty,Skincare Kit,East,Online,1,57.26,0.15,48.67,16.85
+ORD-01387,2025-07-25,C0113,Beauty,Hair Dryer,South,Marketplace,5,61.7,0.05,293.08,87.12
+ORD-01388,2025-07-26,C0314,Sports,Yoga Mat,North,Retail Store,2,27.28,0.05,51.83,22.76
+ORD-01389,2025-07-26,C0075,Home & Kitchen,Cookware Set,North,Online,1,128.07,0.05,121.67,53.0
+ORD-01390,2025-07-26,C0031,Home & Kitchen,Cookware Set,North,Marketplace,2,113.32,,226.64,84.93
+ORD-01391,2025-07-27,C0010,Home & Kitchen,Coffee Maker,Central,Marketplace,2,64.99,0.0,129.98,52.68
+ORD-01392,2025-07-27,C0177,Fashion,Backpack,,Online,1,49.99,0.0,49.99,18.75
+ORD-01393,2025-07-28,C0333,Home & Kitchen,Cookware Set,,Marketplace,1,115.55,0.15,98.22,42.36
+ORD-01394,2025-07-29,C0002,Home & Kitchen,Cookware Set,East,Online,2,112.02,0.1,201.64,66.86
+ORD-01395,2025-07-29,C0197,Electronics,Bluetooth Speaker,North,Online,1,80.28,0.15,68.24,21.54
+ORD-01396,2025-07-30,C0303,Fashion,Running Shoes,West,Online,1,92.69,0.0,92.69,27.03
+ORD-01397,2025-07-30,C0004,Home & Kitchen,Air Fryer,,Online,1,103.64,,98.46,31.5
+ORD-01398,2025-07-30,C0007,Fashion,Running Shoes,West,Retail Store,2,84.09,0.05,159.77,59.23
+ORD-01399,2025-07-30,C0174,Sports,Yoga Mat,North,Retail Store,5,29.26,0.0,146.3,38.48
+ORD-01400,2025-07-30,C0153,Beauty,Hair Dryer,North,Marketplace,2,67.21,0.0,134.42,40.96
+ORD-01401,2025-07-31,C0004,Fashion,Running Shoes,West,Online,1,84.17,0.1,75.75,26.09
+ORD-01402,2025-07-31,C0248,Sports,Dumbbell Set,South,Online,1,80.07,0.05,76.07,31.08
+ORD-01403,2025-07-31,C0103,Sports,Dumbbell Set,North,Online,2,77.31,0.05,146.89,47.03
+ORD-01404,2025-07-31,C0291,Home & Kitchen,Cookware Set,East,Online,3,119.47,0.0,358.41,118.87
+ORD-01405,2025-08-01,C0273,Beauty,Skincare Kit,,Marketplace,4,51.36,0.05,195.17,61.15
+ORD-01406,2025-08-01,C0236,Home & Kitchen,Coffee Maker,Central,Retail Store,3,71.48,0.0,214.44,63.0
+ORD-01407,2025-08-03,C0100,Sports,Yoga Mat,Central,Retail Store,1,31.14,0.0,31.14,8.31
+ORD-01408,2025-08-04,C0028,Home & Kitchen,Coffee Maker,East,Retail Store,2,65.78,0.05,124.98,32.52
+ORD-01409,2025-08-04,C0097,Home & Kitchen,Air Fryer,North,Online,3,101.36,0.0,304.08,98.51
+ORD-01410,2025-08-04,C0006,Electronics,Smart Watch,West,Online,2,142.13,0.2,227.41,58.4
+ORD-01411,2025-08-05,C0158,Beauty,Hair Dryer,South,Online,2,59.06,0.0,118.12,31.62
+ORD-01412,2025-08-05,C0010,Home & Kitchen,Air Fryer,Central,Marketplace,1,103.1,0.0,103.1,46.34
+ORD-01413,2025-08-06,C0099,Beauty,Hair Dryer,West,Online,2,63.32,0.0,126.64,40.84
+ORD-01414,2025-08-06,C0003,Electronics,Smart Watch,South,Online,1,159.65,0.1,143.68,59.53
+ORD-01415,2025-08-07,C0037,Fashion,Running Shoes,Central,Retail Store,1,89.49,0.0,89.49,34.99
+ORD-01416,2025-08-07,C0024,Home & Kitchen,Cookware Set,East,Online,3,112.48,0.0,337.44,131.77
+ORD-01417,2025-08-07,C0141,Home & Kitchen,Cookware Set,South,Retail Store,4,118.04,0.0,472.16,166.85
+ORD-01418,2025-08-08,C0222,Electronics,Bluetooth Speaker,North,Online,3,75.24,0.0,225.72,101.08
+ORD-01419,2025-08-09,C0003,Electronics,Wireless Earbuds,West,Retail Store,1,62.57,0.05,59.44,23.94
+ORD-01420,2025-08-09,C0257,Home & Kitchen,Coffee Maker,South,Online,1,71.11,0.0,71.11,31.59
+ORD-01421,2025-08-10,C0263,Fashion,Running Shoes,North,Marketplace,1,86.74,0.0,86.74,27.75
+ORD-01422,2025-08-10,C0047,Beauty,Hair Dryer,North,Retail Store,3,64.28,0.1,173.56,47.23
+ORD-01423,2025-08-10,C0158,Fashion,Running Shoes,West,Online,2,91.41,0.0,182.82,45.79
+ORD-01424,2025-08-11,C0064,Home & Kitchen,Air Fryer,Central,Retail Store,5,103.48,0.05,491.53,177.09
+ORD-01425,2025-08-11,C0012,Home & Kitchen,Air Fryer,South,Retail Store,1,92.35,0.0,92.35,36.75
+ORD-01426,2025-08-12,C0105,Fashion,Denim Jacket,South,Retail Store,2,68.35,0.05,129.86,36.28
+ORD-01427,2025-08-13,C0005,Home & Kitchen,Cookware Set,West,Marketplace,2,111.66,0.0,223.32,95.44
+ORD-01428,2025-08-13,C0273,Sports,Yoga Mat,North,Marketplace,1,28.51,0.0,28.51,7.27
+ORD-01429,2025-08-13,C0301,Home & Kitchen,Cookware Set,North,Online,5,118.37,0.0,591.85,181.72
+ORD-01430,2025-08-14,C0241,Fashion,Denim Jacket,West,Online,2,69.7,0.2,111.52,38.94
+ORD-01431,2025-08-14,C0118,Electronics,Wireless Earbuds,East,Online,1,58.16,0.0,58.16,25.05
+ORD-01432,2025-08-15,C0116,Electronics,Bluetooth Speaker,North,Retail Store,1,78.26,0.15,66.52,29.69
+ORD-01433,2025-08-15,C0340,Sports,Yoga Mat,South,Marketplace,3,27.19,0.15,69.33,23.65
+ORD-01434,2025-08-15,C0027,Home & Kitchen,Coffee Maker,North,Retail Store,2,73.6,0.0,147.2,54.06
+ORD-01435,2025-08-15,C0004,Home & Kitchen,Cookware Set,West,Online,2,120.89,0.0,241.78,68.05
+ORD-01436,2025-08-16,C0118,Fashion,Denim Jacket,West,Marketplace,2,72.68,0.0,145.36,46.74
+ORD-01437,2025-08-16,C0044,Electronics,Wireless Earbuds,West,Retail Store,1,59.07,0.2,47.26,17.18
+ORD-01438,2025-08-16,C0043,Fashion,Running Shoes,North,Online,2,86.35,0.05,164.06,66.41
+ORD-01439,2025-08-16,C0001,Home & Kitchen,Coffee Maker,Central,Marketplace,4,72.91,0.05,277.06,98.06
+ORD-01440,2025-08-16,C0131,Electronics,Smart Watch,South,Online,1,150.79,0.0,150.79,62.94
+ORD-01441,2025-08-17,C0030,Home & Kitchen,Cookware Set,Central,Retail Store,2,118.9,0.1,214.02,67.76
+ORD-01442,2025-08-17,C0017,Home & Kitchen,Cookware Set,Central,Online,1,126.82,0.0,126.82,41.71
+ORD-01443,2025-08-17,C0002,Electronics,Bluetooth Speaker,East,Marketplace,1,83.27,0.0,83.27,23.98
+ORD-01444,2025-08-18,C0053,Fashion,Denim Jacket,West,Online,1,77.7,0.0,77.7,27.98
+ORD-01445,2025-08-18,C0274,Beauty,Skincare Kit,West,Online,3,51.63,0.0,154.89,61.07
+ORD-01446,2025-08-19,C0046,Home & Kitchen,Air Fryer,West,Retail Store,1,93.51,0.15,79.48,22.47
+ORD-01447,2025-08-19,C0168,Sports,Dumbbell Set,North,Marketplace,1,86.55,0.1,77.9,24.29
+ORD-01448,2025-08-19,C0206,Fashion,Denim Jacket,North,Online,2,73.63,0.0,147.26,45.45
+ORD-01449,2025-08-19,C0044,Beauty,Hair Dryer,Central,Online,1,65.88,0.0,65.88,22.69
+ORD-01450,2025-08-19,C0241,Electronics,Wireless Earbuds,West,Marketplace,2,61.46,0.1,110.63,30.4
+ORD-01451,2025-08-21,C0174,Beauty,Skincare Kit,West,Retail Store,4,52.23,0.05,198.47,80.27
+ORD-01452,2025-08-21,C0116,Home & Kitchen,Coffee Maker,South,Online,55,66.62,0.0,3664.1,1354.48
+ORD-01453,2025-08-21,C0001,Beauty,Skincare Kit,East,Online,1,53.92,0.0,53.92,15.68
+ORD-01454,2025-08-21,C0002,Beauty,Hair Dryer,South,Online,5,61.68,0.05,292.98,124.05
+ORD-01455,2025-08-22,C0344,Home & Kitchen,Air Fryer,East,Retail Store,1,101.65,0.2,81.32,23.45
+ORD-01456,2025-08-22,C0219,Home & Kitchen,Air Fryer,West,Retail Store,1,102.91,0.05,97.76,37.1
+ORD-01457,2025-08-22,C0310,Electronics,Wireless Earbuds,West,Retail Store,4,58.74,0.0,234.96,99.83
+ORD-01458,2025-08-22,C0288,Fashion,Denim Jacket,South,Online,3,76.65,0.1,206.96,89.86
+ORD-01459,2025-08-23,C0001,Beauty,Hair Dryer,Central,Marketplace,2,64.11,0.0,128.22,36.08
+ORD-01460,2025-08-23,C0224,Home & Kitchen,Cookware Set,,Online,2,123.05,0.15,209.18,61.56
+ORD-01461,2025-08-23,C0078,Electronics,Bluetooth Speaker,Central,Marketplace,4,75.52,0.0,302.08,118.53
+ORD-01462,2025-08-23,C0223,Home & Kitchen,Coffee Maker,West,Online,2,71.64,0.0,143.28,61.14
+ORD-01463,2025-08-23,C0001,Home & Kitchen,Cookware Set,East,Online,2,123.1,0.0,246.2,98.62
+ORD-01464,2025-08-24,C0035,Sports,Yoga Mat,South,Online,3,27.92,0.0,83.76,34.12
+ORD-01465,2025-08-24,C0203,Electronics,Smart Watch,South,Online,2,150.33,0.0,300.66,91.22
+ORD-01466,2025-08-24,C0225,Home & Kitchen,Coffee Maker,South,Online,1,72.92,0.05,69.27,28.19
+ORD-01467,2025-08-24,C0141,Fashion,Backpack,Central,Retail Store,1,47.04,0.1,42.34,17.22
+ORD-01468,2025-08-25,C0038,Home & Kitchen,Air Fryer,North,Marketplace,1,102.74,0.1,92.47,41.01
+ORD-01469,2025-08-25,C0040,Sports,Yoga Mat,West,Retail Store,1,31.11,0.0,31.11,10.29
+ORD-01470,2025-08-26,C0328,Sports,Yoga Mat,Central,Retail Store,1,30.7,0.0,30.7,9.58
+ORD-01471,2025-08-26,C0075,Home & Kitchen,Coffee Maker,,Online,1,67.91,0.0,67.91,21.68
+ORD-01472,2025-08-26,C0077,Beauty,Skincare Kit,West,Marketplace,3,54.93,0.0,164.79,55.42
+ORD-01473,2025-08-26,C0114,Beauty,Skincare Kit,East,Online,1,58.25,0.0,58.25,14.96
+ORD-01474,2025-08-26,C0066,Fashion,Backpack,East,Online,1,49.54,0.15,42.11,14.97
+ORD-01475,2025-08-26,C0114,Electronics,Bluetooth Speaker,West,Online,1,74.13,0.2,59.3,16.48
+ORD-01476,2025-08-26,C0072,Electronics,Wireless Earbuds,Central,Online,1,54.71,0.0,54.71,17.55
+ORD-01477,2025-08-27,C0243,Home & Kitchen,Coffee Maker,West,Retail Store,2,72.21,0.1,129.98,56.3
+ORD-01478,2025-08-27,C0292,Electronics,Smart Watch,Central,Online,1,147.18,0.05,139.82,40.27
+ORD-01479,2025-08-28,C0306,Home & Kitchen,Air Fryer,East,Online,1,94.99,0.0,94.99,31.64
+ORD-01480,2025-08-28,C0118,Fashion,Backpack,West,Marketplace,3,47.81,0.05,136.26,43.51
+ORD-01481,2025-08-28,C0075,Fashion,Denim Jacket,Central,Online,1,77.05,0.0,77.05,31.9
+ORD-01482,2025-08-28,C0180,Electronics,Bluetooth Speaker,South,Retail Store,1,78.56,0.0,78.56,28.48
+ORD-01483,2025-08-29,C0250,Electronics,Wireless Earbuds,Central,Online,3,62.48,0.2,149.95,41.07
+ORD-01484,2025-08-29,C0118,Electronics,Bluetooth Speaker,West,Marketplace,2,81.97,0.05,155.74,63.37
+ORD-01485,2025-08-29,C0178,Home & Kitchen,Cookware Set,East,Retail Store,2,128.03,0.0,256.06,115.22
+ORD-01486,2025-08-30,C0202,Beauty,Hair Dryer,West,Online,3,67.98,0.0,203.94,81.27
+ORD-01487,2025-08-30,C0166,Home & Kitchen,Coffee Maker,North,Marketplace,4,66.29,0.2,212.13,74.77
+ORD-01488,2025-08-30,C0200,Home & Kitchen,Air Fryer,West,Online,1,101.52,0.0,101.52,29.01
+ORD-01489,2025-08-31,C0020,Fashion,Denim Jacket,East,Online,2,68.32,0.15,116.14,37.32
+ORD-01490,2025-09-01,C0094,Electronics,Wireless Earbuds,Central,Retail Store,2,63.64,0.15,108.19,28.8
+ORD-01491,2025-09-01,C0128,Electronics,Bluetooth Speaker,West,Retail Store,1,75.98,0.0,75.98,27.27
+ORD-01492,2025-09-01,C0001,Electronics,Wireless Earbuds,East,Online,4,60.56,0.05,230.13,85.57
+ORD-01493,2025-09-01,C0260,Fashion,Running Shoes,East,Online,1,93.97,0.05,89.27,36.04
+ORD-01494,2025-09-02,C0137,Home & Kitchen,Cookware Set,East,Online,3,112.54,0.1,303.86,123.48
+ORD-01495,2025-09-02,C0009,Fashion,Denim Jacket,Central,Retail Store,2,78.12,0.0,156.24,47.31
+ORD-01496,2025-09-02,C0238,Fashion,Backpack,West,Marketplace,1,45.18,0.0,45.18,19.6
+ORD-01497,2025-09-02,C0186,Home & Kitchen,Cookware Set,North,Online,1,117.9,0.0,117.9,47.33
+ORD-01498,2025-09-03,C0207,Sports,Yoga Mat,East,Marketplace,4,28.87,0.05,109.71,29.93
+ORD-01499,2025-09-03,C0061,Sports,Yoga Mat,South,Online,2,28.42,0.1,51.16,17.12
+ORD-01500,2025-09-03,C0259,Electronics,Smart Watch,North,Retail Store,1,151.06,0.1,135.95,59.91
+ORD-01501,2025-09-03,C0067,Sports,Yoga Mat,Central,Marketplace,1,30.92,0.05,29.37,9.08
+ORD-01502,2025-09-04,C0121,Electronics,Bluetooth Speaker,Central,Retail Store,2,76.81,0.0,153.62,53.56
+ORD-01503,2025-09-04,C0001,Home & Kitchen,Air Fryer,Central,Online,1,100.26,0.0,100.26,27.98
+ORD-01504,2025-09-04,C0152,Fashion,Running Shoes,South,Online,2,94.38,0.1,169.88,53.26
+ORD-01505,2025-09-04,C0186,Electronics,Wireless Earbuds,East,Online,2,61.58,0.05,117.0,52.55
+ORD-01506,2025-09-04,C0120,Home & Kitchen,Coffee Maker,West,Retail Store,1,63.93,0.1,57.54,23.53
+ORD-01507,2025-09-05,C0093,Electronics,Bluetooth Speaker,North,Marketplace,2,84.6,0.0,169.2,67.41
+ORD-01508,2025-09-06,C0234,Fashion,Running Shoes,North,Online,1,82.54,0.0,82.54,25.55
+ORD-01509,2025-09-06,C0169,Beauty,Hair Dryer,East,Online,4,64.91,0.15,220.69,76.83
+ORD-01510,2025-09-06,C0033,Sports,Dumbbell Set,West,Online,3,85.01,0.0,255.03,76.64
+ORD-01511,2025-09-06,C0323,Electronics,Bluetooth Speaker,East,Retail Store,1,82.62,0.0,82.62,28.7
+ORD-01512,2025-09-08,C0181,Fashion,Denim Jacket,South,Retail Store,1,69.84,0.05,66.35,25.51
+ORD-01513,2025-09-08,C0342,Fashion,Running Shoes,East,Online,1,84.43,,80.21,34.43
+ORD-01514,2025-09-09,C0331,Home & Kitchen,Cookware Set,Central,Retail Store,5,123.8,0.2,495.2,202.77
+ORD-01515,2025-09-09,C0298,Fashion,Backpack,South,Online,1,46.25,0.15,39.31,14.54
+ORD-01516,2025-09-10,C0205,Sports,Dumbbell Set,,Retail Store,2,83.59,0.1,150.46,51.11
+ORD-01517,2025-09-10,C0137,Home & Kitchen,Cookware Set,,Online,4,123.41,0.0,493.64,129.47
+ORD-01518,2025-09-10,C0015,Electronics,Wireless Earbuds,South,Online,1,60.43,0.0,60.43,24.3
+ORD-01519,2025-09-11,C0110,Sports,Yoga Mat,West,Retail Store,2,27.66,0.15,47.02,14.9
+ORD-01520,2025-09-11,C0210,Sports,Dumbbell Set,South,Retail Store,1,81.37,0.0,81.37,34.13
+ORD-01521,2025-09-11,C0102,Home & Kitchen,Coffee Maker,West,Online,2,74.18,0.2,118.69,36.47
+ORD-01522,2025-09-11,C0267,Fashion,Running Shoes,North,Retail Store,1,88.27,0.05,83.86,37.55
+ORD-01523,2025-09-12,C0007,Sports,Yoga Mat,West,Retail Store,5,26.89,0.0,134.45,42.86
+ORD-01524,2025-09-12,C0058,Fashion,Running Shoes,North,Online,1,85.01,0.05,80.76,33.71
+ORD-01525,2025-09-12,C0097,Fashion,Running Shoes,South,Marketplace,1,86.76,0.05,82.42,34.12
+ORD-01526,2025-09-12,C0072,Sports,Yoga Mat,Central,Marketplace,3,31.32,0.0,93.96,31.78
+ORD-01527,2025-09-12,C0007,Beauty,Hair Dryer,South,Online,3,61.98,0.0,185.94,69.71
+ORD-01528,2025-09-12,C0012,Fashion,Running Shoes,West,Marketplace,2,82.26,0.1,148.07,52.67
+ORD-01529,2025-09-12,C0250,Electronics,Bluetooth Speaker,South,Retail Store,2,79.16,0.0,158.32,61.46
+ORD-01530,2025-09-13,C0089,Home & Kitchen,Cookware Set,Central,Online,1,111.07,0.0,111.07,28.8
+ORD-01531,2025-09-14,C0003,Fashion,Backpack,Central,Retail Store,2,47.23,0.05,89.74,35.17
+ORD-01532,2025-09-14,C0001,Home & Kitchen,Air Fryer,,Online,1,106.8,0.1,96.12,32.83
+ORD-01533,2025-09-14,C0086,Fashion,Running Shoes,South,Retail Store,1,91.91,0.05,87.31,24.37
+ORD-01534,2025-09-14,C0014,Fashion,Backpack,South,Marketplace,4,45.48,0.2,145.54,46.16
+ORD-01535,2025-09-14,C0180,Electronics,Smart Watch,West,Online,2,147.78,0.15,251.23,96.84
+ORD-01536,2025-09-15,C0226,Fashion,Denim Jacket,Central,Retail Store,1,70.11,0.0,70.11,23.8
+ORD-01537,2025-09-15,C0023,Beauty,Skincare Kit,East,Online,1,50.74,0.0,50.74,21.99
+ORD-01538,2025-09-15,C0130,Electronics,Bluetooth Speaker,West,Retail Store,4,80.1,0.1,288.36,98.29
+ORD-01539,2025-09-15,C0012,Fashion,Denim Jacket,Central,Marketplace,1,74.07,0.0,74.07,26.94
+ORD-01540,2025-09-15,C0038,Beauty,Skincare Kit,West,Online,1,56.1,0.1,50.49,15.07
+ORD-01541,2025-09-16,C0280,Electronics,Wireless Earbuds,South,Retail Store,1,62.7,0.05,59.56,16.7
+ORD-01542,2025-09-16,C0111,Fashion,Backpack,South,Online,1,47.01,0.0,47.01,19.28
+ORD-01543,2025-09-16,C0278,Home & Kitchen,Air Fryer,East,Retail Store,1,105.7,0.05,100.42,43.55
+ORD-01544,2025-09-16,C0023,Home & Kitchen,Cookware Set,East,Retail Store,5,119.34,0.05,566.86,210.81
+ORD-01545,2025-09-16,C0044,Fashion,Backpack,Central,Retail Store,1,47.11,0.15,40.04,13.74
+ORD-01546,2025-09-16,C0085,Electronics,Wireless Earbuds,South,Online,1,62.26,0.0,62.26,23.33
+ORD-01547,2025-09-17,C0088,Electronics,Wireless Earbuds,North,Retail Store,2,54.62,0.15,92.85,30.11
+ORD-01548,2025-09-17,C0349,Home & Kitchen,Cookware Set,South,Retail Store,2,120.13,0.0,240.26,83.82
+ORD-01549,2025-09-17,C0008,Sports,Dumbbell Set,East,Retail Store,2,86.98,0.1,156.56,41.12
+ORD-01550,2025-09-17,C0258,Electronics,Wireless Earbuds,South,Retail Store,2,56.92,0.15,96.76,35.62
+ORD-01551,2025-09-18,C0265,Beauty,Hair Dryer,South,Marketplace,2,67.72,0.0,135.44,58.71
+ORD-01552,2025-09-18,C0114,Electronics,Wireless Earbuds,South,Online,2,56.55,0.0,113.1,44.07
+ORD-01553,2025-09-18,C0048,Fashion,Running Shoes,Central,Online,2,93.84,0.1,168.91,55.54
+ORD-01554,2025-09-18,C0101,Home & Kitchen,Cookware Set,East,Marketplace,2,110.98,0.1,199.76,79.66
+ORD-01555,2025-09-18,C0036,Fashion,Running Shoes,West,Online,2,84.16,0.0,168.32,66.69
+ORD-01556,2025-09-19,C0228,Electronics,Smart Watch,East,Marketplace,1,146.16,0.05,138.85,53.05
+ORD-01557,2025-09-19,C0094,Beauty,Skincare Kit,North,Retail Store,2,57.06,0.1,102.71,30.89
+ORD-01558,2025-09-19,C0302,Home & Kitchen,Air Fryer,South,Marketplace,2,93.37,0.0,186.74,48.92
+ORD-01559,2025-09-20,C0142,Beauty,Hair Dryer,Central,Retail Store,1,67.84,0.05,64.45,24.49
+ORD-01560,2025-09-20,C0100,Fashion,Backpack,East,Marketplace,3,46.88,0.0,140.64,57.79
+ORD-01561,2025-09-21,C0183,Fashion,Denim Jacket,West,Retail Store,1,73.44,0.0,73.44,26.87
+ORD-01562,2025-09-21,C0096,Home & Kitchen,Coffee Maker,West,Retail Store,1,67.37,0.1,60.63,23.02
+ORD-01563,2025-09-21,C0289,Fashion,Backpack,East,Online,3,46.01,0.0,138.03,34.78
+ORD-01564,2025-09-21,C0016,Sports,Dumbbell Set,East,Online,1,89.97,0.15,76.47,27.32
+ORD-01565,2025-09-21,C0333,Sports,Dumbbell Set,South,Online,1,83.17,0.05,79.01,24.82
+ORD-01566,2025-09-21,C0235,Sports,Yoga Mat,South,Marketplace,1,29.88,0.05,28.39,7.59
+ORD-01567,2025-09-23,C0263,Electronics,Bluetooth Speaker,North,Online,3,79.95,0.0,239.85,77.76
+ORD-01568,2025-09-24,C0089,Fashion,Denim Jacket,South,Retail Store,1,74.02,0.0,74.02,29.62
+ORD-01569,2025-09-24,C0249,Home & Kitchen,Cookware Set,West,Retail Store,2,121.22,0.1,218.2,71.68
+ORD-01570,2025-09-25,C0039,Sports,Dumbbell Set,Central,Online,2,89.35,0.05,169.76,62.75
+ORD-01571,2025-09-25,C0208,Sports,Dumbbell Set,East,Marketplace,2,86.68,0.1,156.02,57.03
+ORD-01572,2025-09-25,C0011,Sports,Yoga Mat,West,Online,4,29.15,0.0,116.6,29.63
+ORD-01573,2025-09-26,C0039,Electronics,Bluetooth Speaker,Central,Retail Store,3,80.84,0.0,242.52,95.62
+ORD-01574,2025-09-26,C0077,Home & Kitchen,Coffee Maker,West,Online,1,70.17,0.0,70.17,25.0
+ORD-01575,2025-09-26,C0043,Beauty,Skincare Kit,South,Online,4,53.42,0.1,192.31,80.39
+ORD-01576,2025-09-26,C0059,Beauty,Skincare Kit,South,Online,1,55.08,0.0,55.08,22.82
+ORD-01577,2025-09-27,C0240,Home & Kitchen,Coffee Maker,West,Retail Store,1,68.38,0.05,64.96,21.39
+ORD-01578,2025-09-27,C0029,Electronics,Smart Watch,South,Online,1,155.14,0.0,155.14,46.51
+ORD-01579,2025-09-27,C0200,Electronics,Smart Watch,South,Marketplace,2,160.18,0.0,320.36,103.38
+ORD-01580,2025-09-27,C0004,Fashion,Backpack,East,Retail Store,1,52.61,0.05,49.98,19.2
+ORD-01581,2025-09-27,C0210,Home & Kitchen,Cookware Set,West,Online,2,125.11,0.05,237.71,104.14
+ORD-01582,2025-09-28,C0224,Fashion,Running Shoes,South,Online,1,90.45,0.2,72.36,25.76
+ORD-01583,2025-09-28,C0063,Beauty,Hair Dryer,North,Online,1,66.55,0.0,66.55,23.24
+ORD-01584,2025-09-28,C0188,Electronics,Wireless Earbuds,West,Retail Store,1,55.96,0.05,53.16,15.73
+ORD-01585,2025-09-29,C0296,Beauty,Skincare Kit,South,Retail Store,3,53.82,0.0,161.46,51.98
+ORD-01586,2025-09-29,C0229,Home & Kitchen,Air Fryer,West,Online,1,95.16,0.1,85.64,23.62
+ORD-01587,2025-09-29,C0060,Sports,Dumbbell Set,North,Retail Store,1,77.33,0.05,73.46,21.55
+ORD-01588,2025-09-30,C0089,Sports,Dumbbell Set,South,Online,1,90.27,0.0,90.27,34.02
+ORD-01589,2025-09-30,C0218,Fashion,Running Shoes,,Retail Store,1,94.18,0.1,84.76,27.42
+ORD-01590,2025-09-30,C0036,Home & Kitchen,Coffee Maker,,Online,2,69.15,0.0,138.3,41.57
+ORD-01591,2025-09-30,C0231,Home & Kitchen,Air Fryer,,Online,1,95.11,0.0,95.11,24.6
+ORD-01592,2025-09-30,C0044,Electronics,Bluetooth Speaker,West,Online,1,81.44,0.0,81.44,29.77
+ORD-01593,2025-09-30,C0232,Sports,Dumbbell Set,West,Retail Store,3,83.12,0.0,249.36,79.88
+ORD-01594,2025-10-01,C0005,Electronics,Bluetooth Speaker,South,Retail Store,1,82.83,0.15,70.41,26.16
+ORD-01595,2025-10-01,C0002,Home & Kitchen,Cookware Set,North,Online,1,128.51,0.1,115.66,34.98
+ORD-01596,2025-10-01,C0349,Fashion,Running Shoes,North,Online,2,86.85,0.1,156.33,41.83
+ORD-01597,2025-10-01,C0268,Fashion,Backpack,East,Retail Store,2,47.0,0.15,79.9,21.27
+ORD-01598,2025-10-02,C0276,Beauty,Hair Dryer,West,Online,2,61.62,0.1,110.92,46.43
+ORD-01599,2025-10-02,C0318,Fashion,Denim Jacket,East,Retail Store,1,69.19,0.0,69.19,28.31
+ORD-01600,2025-10-02,C0074,Beauty,Skincare Kit,East,Online,1,53.08,0.0,53.08,15.87
+ORD-01601,2025-10-03,C0035,Fashion,Denim Jacket,North,Online,1,68.29,0.0,68.29,22.11
+ORD-01602,2025-10-04,C0009,Home & Kitchen,Cookware Set,South,Retail Store,1,111.66,0.15,94.91,25.53
+ORD-01603,2025-10-04,C0095,Electronics,Bluetooth Speaker,North,Online,1,76.11,0.15,64.69,25.05
+ORD-01604,2025-10-05,C0022,Electronics,Bluetooth Speaker,East,Retail Store,5,74.7,0.1,336.15,94.26
+ORD-01605,2025-10-05,C0308,Home & Kitchen,Cookware Set,South,Online,2,123.42,0.0,246.84,77.32
+ORD-01606,2025-10-06,C0001,Electronics,Wireless Earbuds,North,Online,1,55.28,0.0,55.28,22.72
+ORD-01607,2025-10-06,C0011,Home & Kitchen,Coffee Maker,West,Retail Store,1,73.04,0.15,62.08,26.37
+ORD-01608,2025-10-07,C0027,Fashion,Running Shoes,South,Online,2,85.03,0.0,170.06,52.63
+ORD-01609,2025-10-07,C0019,Fashion,Running Shoes,Central,Retail Store,1,83.43,0.05,79.26,33.16
+ORD-01610,2025-10-07,C0023,Beauty,Hair Dryer,East,Retail Store,1,58.98,0.0,58.98,17.17
+ORD-01611,2025-10-07,C0157,Sports,Dumbbell Set,North,Marketplace,1,86.89,0.0,86.89,29.42
+ORD-01612,2025-10-08,C0044,Beauty,Skincare Kit,West,Online,2,51.9,0.05,98.61,34.97
+ORD-01613,2025-10-09,C0139,Electronics,Smart Watch,West,Online,2,149.23,0.2,238.77,94.29
+ORD-01614,2025-10-09,C0280,Home & Kitchen,Cookware Set,Central,Online,1,111.61,0.1,100.45,25.44
+ORD-01615,2025-10-09,C0134,Beauty,Skincare Kit,West,Marketplace,1,58.19,0.0,58.19,17.78
+ORD-01616,2025-10-09,C0175,Fashion,Denim Jacket,South,Online,2,69.56,0.0,139.12,40.96
+ORD-01617,2025-10-10,C0053,Home & Kitchen,Cookware Set,,Online,2,117.32,0.15,199.44,59.09
+ORD-01618,2025-10-10,C0013,Home & Kitchen,Cookware Set,West,Retail Store,2,125.7,0.05,238.83,79.58
+ORD-01619,2025-10-12,C0042,Home & Kitchen,Cookware Set,East,Online,1,114.14,0.0,114.14,29.91
+ORD-01620,2025-10-12,C0327,Fashion,Denim Jacket,West,Retail Store,2,71.24,0.05,135.36,45.11
+ORD-01621,2025-10-13,C0142,Electronics,Bluetooth Speaker,Central,Online,4,82.9,0.0,331.6,114.73
+ORD-01622,2025-10-13,C0033,Fashion,Running Shoes,West,Retail Store,2,85.77,0.0,171.54,67.8
+ORD-01623,2025-10-13,C0078,Electronics,Bluetooth Speaker,East,Retail Store,1,72.72,0.15,61.81,24.33
+ORD-01624,2025-10-14,C0248,Fashion,Backpack,East,Online,2,48.43,0.05,92.02,27.85
+ORD-01625,2025-10-14,C0163,Sports,Yoga Mat,Central,Retail Store,1,26.74,0.0,26.74,10.24
+ORD-01626,2025-10-14,C0117,Fashion,Running Shoes,Central,Retail Store,1,94.84,0.0,94.84,28.86
+ORD-01627,2025-10-15,C0277,Home & Kitchen,Cookware Set,South,Online,1,121.7,0.2,97.36,25.26
+ORD-01628,2025-10-15,C0165,Sports,Dumbbell Set,North,Marketplace,4,85.12,0.05,323.46,117.14
+ORD-01629,2025-10-15,C0151,Fashion,Backpack,Central,Retail Store,1,46.66,0.05,44.33,19.09
+ORD-01630,2025-10-15,C0017,Home & Kitchen,Cookware Set,South,Marketplace,3,122.81,0.0,368.43,116.68
+ORD-01631,2025-10-16,C0007,Electronics,Wireless Earbuds,Central,Retail Store,1,60.67,0.2,48.54,21.75
+ORD-01632,2025-10-16,C0327,Electronics,Wireless Earbuds,North,Online,1,54.85,,46.62,13.64
+ORD-01633,2025-10-16,C0132,Electronics,Bluetooth Speaker,Central,Online,1,83.81,0.05,79.62,27.46
+ORD-01634,2025-10-17,C0067,Home & Kitchen,Air Fryer,West,Online,2,100.26,0.0,200.52,70.59
+ORD-01635,2025-10-17,C0128,Beauty,Skincare Kit,South,Online,1,56.53,0.05,53.7,18.05
+ORD-01636,2025-10-17,C0003,Fashion,Running Shoes,North,Online,1,85.62,0.1,77.06,26.72
+ORD-01637,2025-10-17,C0241,Sports,Dumbbell Set,Central,Online,1,78.92,0.1,71.03,27.36
+ORD-01638,2025-10-18,C0021,Fashion,Denim Jacket,North,Online,1,76.4,0.2,61.12,24.06
+ORD-01639,2025-10-18,C0231,Sports,Yoga Mat,North,Marketplace,1,30.36,0.05,28.84,10.58
+ORD-01640,2025-10-18,C0107,Fashion,Denim Jacket,West,Online,1,72.65,0.0,72.65,19.69
+ORD-01641,2025-10-19,C0033,Home & Kitchen,Coffee Maker,West,Retail Store,1,63.74,0.0,63.74,26.96
+ORD-01642,2025-10-19,C0002,Beauty,Skincare Kit,North,Retail Store,5,56.75,0.1,255.38,98.33
+ORD-01643,2025-10-19,C0237,Home & Kitchen,Cookware Set,South,Retail Store,1,113.4,0.0,113.4,46.67
+ORD-01644,2025-10-19,C0015,Home & Kitchen,Air Fryer,West,Online,1,96.45,0.0,96.45,35.16
+ORD-01645,2025-10-19,C0003,Fashion,Running Shoes,West,Retail Store,1,90.83,0.1,81.75,34.6
+ORD-01646,2025-10-20,C0205,Fashion,Backpack,South,Retail Store,1,45.86,0.0,45.86,13.66
+ORD-01647,2025-10-21,C0049,Home & Kitchen,Coffee Maker,East,Marketplace,2,64.27,0.1,115.69,49.67
+ORD-01648,2025-10-21,C0060,Beauty,Skincare Kit,North,Online,1,49.9,0.0,49.9,15.82
+ORD-01649,2025-10-21,C0027,Sports,Dumbbell Set,North,Online,1,89.6,,89.6,35.52
+ORD-01650,2025-10-21,C0262,Home & Kitchen,Cookware Set,Central,Retail Store,2,115.41,0.0,230.82,82.07
+ORD-01651,2025-10-21,C0037,Home & Kitchen,Air Fryer,South,Online,1,101.54,0.05,96.46,39.55
+ORD-01652,2025-10-22,C0020,Home & Kitchen,Cookware Set,Central,Retail Store,4,128.32,,461.95,140.41
+ORD-01653,2025-10-22,C0040,Beauty,Hair Dryer,North,Retail Store,5,65.74,0.0,328.7,85.58
+ORD-01654,2025-10-22,C0019,Electronics,Bluetooth Speaker,Central,Retail Store,1,79.32,0.0,79.32,32.18
+ORD-01655,2025-10-23,C0042,Sports,Dumbbell Set,East,Marketplace,1,84.28,0.0,84.28,21.86
+ORD-01656,2025-10-23,C0005,Home & Kitchen,Cookware Set,Central,Retail Store,1,116.66,0.1,104.99,40.42
+ORD-01657,2025-10-24,C0013,Beauty,Hair Dryer,,Marketplace,1,65.02,0.2,52.02,17.61
+ORD-01658,2025-10-24,C0068,Beauty,Hair Dryer,South,Retail Store,1,68.7,0.1,61.83,19.15
+ORD-01659,2025-10-24,C0274,Beauty,Hair Dryer,West,Online,2,66.95,0.0,133.9,54.92
+ORD-01660,2025-10-24,C0003,Sports,Yoga Mat,South,Retail Store,1,28.65,0.05,27.22,9.83
+ORD-01661,2025-10-24,C0021,Electronics,Bluetooth Speaker,West,Retail Store,1,76.88,0.0,76.88,33.55
+ORD-01662,2025-10-24,C0291,Fashion,Denim Jacket,Central,Marketplace,1,78.54,0.0,78.54,24.39
+ORD-01663,2025-10-25,C0280,Electronics,Smart Watch,Central,Online,5,140.32,0.0,701.6,257.26
+ORD-01664,2025-10-25,C0168,Home & Kitchen,Air Fryer,West,Online,4,104.54,0.0,418.16,113.6
+ORD-01665,2025-10-25,C0026,Electronics,Wireless Earbuds,South,Marketplace,1,56.69,0.0,56.69,22.4
+ORD-01666,2025-10-27,C0069,Fashion,Backpack,North,Online,2,50.69,0.1,91.24,24.2
+ORD-01667,2025-10-27,C0021,Fashion,Denim Jacket,East,Retail Store,1,77.63,0.0,77.63,32.74
+ORD-01668,2025-10-27,C0009,Beauty,Skincare Kit,North,Retail Store,2,53.8,0.1,96.84,31.82
+ORD-01669,2025-10-27,C0057,Electronics,Bluetooth Speaker,East,Online,2,75.11,0.15,127.69,49.6
+ORD-01670,2025-10-28,C0123,Home & Kitchen,Coffee Maker,Central,Online,3,72.81,0.05,207.51,85.84
+ORD-01671,2025-10-28,C0052,Fashion,Backpack,North,Marketplace,1,47.96,0.0,47.96,20.68
+ORD-01672,2025-10-28,C0137,Beauty,Hair Dryer,Central,Online,1,62.16,0.1,55.94,17.84
+ORD-01673,2025-10-29,C0037,Sports,Yoga Mat,East,Retail Store,5,29.05,0.0,145.25,58.59
+ORD-01674,2025-10-30,C0048,Electronics,Wireless Earbuds,North,Retail Store,1,58.39,0.0,58.39,19.59
+ORD-01675,2025-10-30,C0224,Home & Kitchen,Cookware Set,West,Retail Store,1,122.49,0.0,122.49,31.13
+ORD-01676,2025-10-30,C0273,Electronics,Wireless Earbuds,North,Online,2,55.58,0.1,100.04,38.7
+ORD-01677,2025-10-30,C0043,Beauty,Hair Dryer,West,Online,2,63.34,0.1,114.01,50.51
+ORD-01678,2025-10-30,C0121,Electronics,Smart Watch,East,Marketplace,2,158.34,0.1,285.01,120.11
+ORD-01679,2025-10-31,C0033,Beauty,Hair Dryer,West,Online,2,59.25,0.05,112.57,47.97
+ORD-01680,2025-10-31,C0003,Electronics,Bluetooth Speaker,South,Online,2,78.46,0.05,149.07,53.27
+ORD-01681,2025-11-01,C0196,Electronics,Wireless Earbuds,North,Marketplace,1,60.52,0.1,54.47,16.4
+ORD-01682,2025-11-01,C0014,Sports,Yoga Mat,South,Online,2,30.8,0.15,52.36,20.46
+ORD-01683,2025-11-01,C0070,Home & Kitchen,Cookware Set,West,Online,2,120.79,0.0,241.58,101.66
+ORD-01684,2025-11-01,C0090,Home & Kitchen,Cookware Set,Central,Marketplace,3,125.18,0.2,300.43,96.69
+ORD-01685,2025-11-01,C0016,Fashion,Backpack,South,Online,1,46.83,0.15,39.81,15.52
+ORD-01686,2025-11-01,C0006,Home & Kitchen,Air Fryer,South,Online,1,96.67,0.05,91.84,30.76
+ORD-01687,2025-11-01,C0049,Fashion,Backpack,Central,Online,2,52.47,0.0,104.94,27.62
+ORD-01688,2025-11-01,C0319,Home & Kitchen,Cookware Set,South,Retail Store,1,126.35,0.0,126.35,49.5
+ORD-01689,2025-11-01,C0139,Home & Kitchen,Air Fryer,South,Marketplace,1,99.92,0.1,89.93,31.25
+ORD-01690,2025-11-01,C0058,Home & Kitchen,Cookware Set,Central,Retail Store,3,118.53,0.0,355.59,102.64
+ORD-01691,2025-11-02,C0002,Electronics,Wireless Earbuds,East,Marketplace,1,58.54,0.0,58.54,18.24
+ORD-01692,2025-11-02,C0133,Home & Kitchen,Air Fryer,East,Online,1,92.01,0.05,87.41,26.2
+ORD-01693,2025-11-02,C0006,Fashion,Denim Jacket,East,Retail Store,1,78.65,0.15,66.85,19.75
+ORD-01694,2025-11-02,C0110,Electronics,Smart Watch,West,Online,1,156.58,0.1,140.92,48.2
+ORD-01695,2025-11-02,C0203,Electronics,Smart Watch,South,Marketplace,2,147.96,0.1,266.33,91.29
+ORD-01696,2025-11-02,C0070,Fashion,Backpack,West,Marketplace,1,47.27,0.0,47.27,14.48
+ORD-01697,2025-11-02,C0037,Home & Kitchen,Cookware Set,South,Online,1,116.01,0.0,116.01,36.02
+ORD-01698,2025-11-02,C0002,Electronics,Smart Watch,East,Marketplace,1,140.02,0.05,133.02,42.03
+ORD-01699,2025-11-02,C0001,Beauty,Skincare Kit,North,Retail Store,1,55.92,0.0,55.92,20.89
+ORD-01700,2025-11-02,C0072,Beauty,Hair Dryer,North,Online,1,64.58,0.05,61.35,17.44
+ORD-01701,2025-11-03,C0276,Electronics,Wireless Earbuds,East,Retail Store,1,56.49,0.2,45.19,18.2
+ORD-01702,2025-11-03,C0026,Electronics,Bluetooth Speaker,,Marketplace,1,80.55,0.05,76.52,32.05
+ORD-01703,2025-11-03,C0122,Home & Kitchen,Coffee Maker,Central,Online,1,74.29,0.05,70.58,26.89
+ORD-01704,2025-11-03,C0170,Beauty,Skincare Kit,Central,Online,1,50.74,0.05,48.2,19.24
+ORD-01705,2025-11-03,C0003,Electronics,Wireless Earbuds,South,Marketplace,1,58.61,0.1,52.75,16.74
+ORD-01706,2025-11-03,C0012,Beauty,Hair Dryer,South,Online,1,63.94,0.0,63.94,25.82
+ORD-01707,2025-11-04,C0045,Home & Kitchen,Coffee Maker,East,Online,1,65.32,0.0,65.32,20.82
+ORD-01708,2025-11-04,C0163,Electronics,Smart Watch,South,Retail Store,1,149.75,0.0,149.75,52.02
+ORD-01709,2025-11-04,C0074,Sports,Yoga Mat,Central,Retail Store,1,29.49,0.05,28.02,11.75
+ORD-01710,2025-11-04,C0194,Electronics,Smart Watch,North,Online,1,140.83,0.0,140.83,56.1
+ORD-01711,2025-11-04,C0267,Electronics,Smart Watch,East,Online,2,140.77,0.05,267.46,92.45
+ORD-01712,2025-11-04,C0207,Sports,Dumbbell Set,North,Marketplace,1,88.79,0.1,79.91,24.24
+ORD-01713,2025-11-05,C0345,Fashion,Running Shoes,Central,Online,2,86.31,0.0,172.62,63.93
+ORD-01714,2025-11-05,C0205,Fashion,Running Shoes,North,Retail Store,2,90.86,0.05,172.63,69.64
+ORD-01715,2025-11-05,C0258,Fashion,Backpack,East,Marketplace,1,49.99,0.0,49.99,19.55
+ORD-01716,2025-11-05,C0247,Fashion,Backpack,Central,Online,1,51.66,0.0,51.66,22.26
+ORD-01717,2025-11-05,C0192,Fashion,Denim Jacket,East,Marketplace,1,76.84,0.0,76.84,34.19
+ORD-01718,2025-11-05,C0230,Electronics,Wireless Earbuds,North,Retail Store,1,62.22,0.0,62.22,15.89
+ORD-01719,2025-11-05,C0308,Fashion,Denim Jacket,North,Marketplace,1,75.48,0.2,60.38,26.01
+ORD-01720,2025-11-06,C0086,Home & Kitchen,Air Fryer,West,Online,1,98.2,0.2,78.56,33.39
+ORD-01721,2025-11-06,C0149,Beauty,Hair Dryer,North,Online,3,62.91,0.1,169.86,46.85
+ORD-01722,2025-11-06,C0100,Fashion,Running Shoes,South,Retail Store,1,87.28,,82.92,26.31
+ORD-01723,2025-11-06,C0257,Electronics,Smart Watch,West,Marketplace,2,147.05,0.1,264.69,96.03
+ORD-01724,2025-11-07,C0072,Sports,Yoga Mat,South,Marketplace,2,27.28,0.15,46.38,14.85
+ORD-01725,2025-11-07,C0240,Home & Kitchen,Air Fryer,Central,Online,1,97.8,0.05,92.91,24.44
+ORD-01726,2025-11-07,C0228,Home & Kitchen,Air Fryer,West,Retail Store,4,97.25,0.0,389.0,167.32
+ORD-01727,2025-11-08,C0325,Sports,Dumbbell Set,North,Online,5,77.74,0.1,349.83,140.37
+ORD-01728,2025-11-08,C0027,Beauty,Hair Dryer,Central,Retail Store,1,61.7,0.2,49.36,13.72
+ORD-01729,2025-11-08,C0182,Sports,Yoga Mat,Central,Marketplace,1,30.17,0.0,30.17,8.87
+ORD-01730,2025-11-08,C0206,Fashion,Backpack,South,Retail Store,1,49.61,0.0,49.61,12.46
+ORD-01731,2025-11-08,C0309,Sports,Yoga Mat,South,Online,1,30.42,0.0,30.42,11.78
+ORD-01732,2025-11-08,C0291,Electronics,Smart Watch,South,Marketplace,1,150.02,0.0,150.02,39.16
+ORD-01733,2025-11-08,C0122,Fashion,Denim Jacket,East,Online,1,78.19,0.1,70.37,26.83
+ORD-01734,2025-11-08,C0124,Home & Kitchen,Air Fryer,East,Online,1,103.69,0.0,103.69,31.83
+ORD-01735,2025-11-08,C0014,Home & Kitchen,Cookware Set,Central,Retail Store,2,111.35,0.15,189.3,51.76
+ORD-01736,2025-11-10,C0334,Home & Kitchen,Air Fryer,West,Retail Store,1,106.56,0.1,95.9,39.88
+ORD-01737,2025-11-10,C0028,Electronics,Bluetooth Speaker,Central,Retail Store,1,72.87,0.0,72.87,29.79
+ORD-01738,2025-11-11,C0190,Home & Kitchen,Cookware Set,South,Retail Store,1,120.84,0.1,108.76,36.3
+ORD-01739,2025-11-11,C0226,Sports,Yoga Mat,East,Online,2,30.36,0.1,54.65,15.37
+ORD-01740,2025-11-11,C0075,Fashion,Backpack,North,Online,2,47.68,0.05,90.59,39.34
+ORD-01741,2025-11-11,C0021,Home & Kitchen,Coffee Maker,South,Retail Store,1,70.09,0.0,70.09,19.61
+ORD-01742,2025-11-11,C0017,Home & Kitchen,Cookware Set,East,Retail Store,2,116.37,0.1,209.47,79.89
+ORD-01743,2025-11-11,C0260,Fashion,Running Shoes,North,Retail Store,1,82.74,0.0,82.74,30.51
+ORD-01744,2025-11-11,C0098,Home & Kitchen,Air Fryer,Central,Online,2,91.21,0.0,182.42,69.69
+ORD-01745,2025-11-11,C0006,Fashion,Running Shoes,South,Online,2,83.23,0.0,166.46,44.56
+ORD-01746,2025-11-11,C0186,Beauty,Skincare Kit,North,Retail Store,40,50.53,0.0,2021.2,856.67
+ORD-01747,2025-11-12,C0027,Home & Kitchen,Air Fryer,West,Online,2,100.76,0.05,191.44,64.16
+ORD-01748,2025-11-12,C0272,Fashion,Denim Jacket,North,Retail Store,3,74.31,0.0,222.93,93.71
+ORD-01749,2025-11-12,C0040,Beauty,Skincare Kit,South,Online,2,53.62,0.05,101.88,26.92
+ORD-01750,2025-11-13,C0019,Fashion,Running Shoes,North,Online,1,91.73,0.0,91.73,26.64
+ORD-01751,2025-11-13,C0005,Home & Kitchen,Air Fryer,West,Online,2,91.35,0.1,164.43,66.3
+ORD-01752,2025-11-13,C0099,Fashion,Denim Jacket,Central,Online,1,71.29,0.0,71.29,27.83
+ORD-01753,2025-11-13,C0078,Beauty,Hair Dryer,North,Retail Store,2,66.84,0.15,113.63,42.46
+ORD-01754,2025-11-13,C0203,Electronics,Bluetooth Speaker,East,Online,3,84.18,0.15,214.66,79.19
+ORD-01755,2025-11-14,C0083,Fashion,Denim Jacket,East,Online,1,73.27,0.0,73.27,20.99
+ORD-01756,2025-11-14,C0048,Fashion,Backpack,West,Marketplace,1,45.72,0.05,43.43,14.64
+ORD-01757,2025-11-14,C0030,Home & Kitchen,Coffee Maker,South,Online,1,72.3,0.0,72.3,26.35
+ORD-01758,2025-11-15,C0033,Home & Kitchen,Cookware Set,East,Retail Store,1,126.33,0.1,113.7,34.8
+ORD-01759,2025-11-15,C0304,Sports,Yoga Mat,East,Online,1,28.6,0.05,27.17,9.74
+ORD-01760,2025-11-15,C0014,Home & Kitchen,Coffee Maker,North,Online,1,66.17,0.0,66.17,28.08
+ORD-01761,2025-11-15,C0343,Fashion,Denim Jacket,East,Online,2,68.6,0.0,137.2,58.79
+ORD-01762,2025-11-16,C0044,Electronics,Smart Watch,East,Marketplace,1,151.17,0.0,151.17,58.17
+ORD-01763,2025-11-16,C0005,Sports,Dumbbell Set,Central,Online,1,89.51,0.1,80.56,26.54
+ORD-01764,2025-11-16,C0027,Fashion,Denim Jacket,East,Retail Store,2,76.11,0.1,137.0,57.96
+ORD-01765,2025-11-16,C0003,Beauty,Skincare Kit,Central,Marketplace,1,52.42,0.0,52.42,17.82
+ORD-01766,2025-11-17,C0223,Fashion,Denim Jacket,South,Online,1,75.69,0.0,75.69,29.98
+ORD-01767,2025-11-17,C0099,Home & Kitchen,Coffee Maker,West,Retail Store,2,72.67,0.0,145.34,45.19
+ORD-01768,2025-11-17,C0046,Home & Kitchen,Coffee Maker,Central,Online,5,68.73,0.05,326.47,145.07
+ORD-01769,2025-11-17,C0160,Beauty,Skincare Kit,North,Online,2,56.76,0.0,113.52,40.44
+ORD-01770,2025-11-17,C0146,Sports,Yoga Mat,East,Marketplace,1,28.5,0.0,28.5,12.53
+ORD-01771,2025-11-17,C0311,Electronics,Smart Watch,Central,Online,1,145.39,0.15,123.58,47.44
+ORD-01772,2025-11-17,C0325,Beauty,Hair Dryer,East,Marketplace,5,64.85,0.0,324.25,144.9
+ORD-01773,2025-11-18,C0168,Beauty,Hair Dryer,Central,Retail Store,2,63.64,0.1,114.55,40.8
+ORD-01774,2025-11-18,C0239,Electronics,Smart Watch,East,Online,2,160.37,0.0,320.74,95.13
+ORD-01775,2025-11-18,C0225,Electronics,Smart Watch,Central,Online,2,149.39,0.0,298.78,128.46
+ORD-01776,2025-11-18,C0092,Beauty,Skincare Kit,West,Retail Store,1,53.01,0.05,50.36,15.26
+ORD-01777,2025-11-19,C0180,Beauty,Hair Dryer,East,Online,1,62.92,0.0,62.92,20.96
+ORD-01778,2025-11-19,C0005,Home & Kitchen,Cookware Set,South,Online,2,119.91,0.0,239.82,83.72
+ORD-01779,2025-11-19,C0206,Fashion,Backpack,North,Online,3,47.86,0.2,114.86,37.92
+ORD-01780,2025-11-19,C0325,Sports,Dumbbell Set,South,Online,1,87.0,0.15,73.95,28.31
+ORD-01781,2025-11-19,C0005,Home & Kitchen,Coffee Maker,West,Marketplace,2,67.68,0.1,121.82,37.51
+ORD-01782,2025-11-19,C0249,Electronics,Bluetooth Speaker,East,Online,1,77.54,0.0,77.54,22.8
+ORD-01783,2025-11-20,C0307,Sports,Dumbbell Set,South,Online,4,85.57,0.0,342.28,100.75
+ORD-01784,2025-11-20,C0023,Home & Kitchen,Air Fryer,East,Retail Store,1,92.04,0.0,92.04,36.46
+ORD-01785,2025-11-20,C0103,Fashion,Running Shoes,South,Retail Store,2,91.21,0.15,155.06,49.5
+ORD-01786,2025-11-20,C0304,Home & Kitchen,Cookware Set,Central,Marketplace,1,119.09,0.1,107.18,45.06
+ORD-01787,2025-11-20,C0324,Fashion,Running Shoes,South,Marketplace,2,88.33,0.05,167.83,58.89
+ORD-01788,2025-11-20,C0009,Home & Kitchen,Air Fryer,East,Online,2,102.47,0.2,163.95,73.69
+ORD-01789,2025-11-20,C0049,Fashion,Backpack,East,Online,1,51.02,0.0,51.02,20.98
+ORD-01790,2025-11-21,C0177,Fashion,Backpack,West,Retail Store,3,51.71,0.05,147.37,47.7
+ORD-01791,2025-11-21,C0022,Electronics,Bluetooth Speaker,South,Online,3,77.42,0.0,232.26,63.9
+ORD-01792,2025-11-22,C0043,Fashion,Running Shoes,North,Retail Store,3,86.54,0.0,259.62,114.28
+ORD-01793,2025-11-23,C0001,Electronics,Wireless Earbuds,West,Online,1,61.02,0.15,51.87,17.55
+ORD-01794,2025-11-23,C0012,Electronics,Bluetooth Speaker,East,Marketplace,2,80.03,0.15,136.05,43.9
+ORD-01795,2025-11-23,C0118,Sports,Dumbbell Set,West,Retail Store,2,85.77,0.0,171.54,45.2
+ORD-01796,2025-11-23,C0156,Fashion,Running Shoes,East,Retail Store,2,89.79,0.0,179.58,57.28
+ORD-01797,2025-11-23,C0154,Fashion,Backpack,East,Online,1,51.14,0.05,48.58,20.86
+ORD-01798,2025-11-23,C0217,Sports,Yoga Mat,Central,Marketplace,2,27.56,0.0,55.12,23.19
+ORD-01799,2025-11-23,C0067,Beauty,Skincare Kit,North,Retail Store,1,54.48,0.05,51.76,16.71
+ORD-01800,2025-11-23,C0032,Beauty,Hair Dryer,North,Marketplace,1,60.5,0.05,57.47,23.38
+ORD-01801,2025-11-24,C0001,Beauty,Skincare Kit,Central,Marketplace,1,53.2,,53.2,14.06
+ORD-01802,2025-11-24,C0020,Fashion,Running Shoes,Central,Online,1,91.34,0.0,91.34,24.28
+ORD-01803,2025-11-24,C0040,Fashion,Backpack,East,Online,1,48.95,0.0,48.95,12.74
+ORD-01804,2025-11-24,C0015,Home & Kitchen,Air Fryer,East,Online,1,97.09,0.15,82.53,32.3
+ORD-01805,2025-11-24,C0001,Sports,Yoga Mat,East,Retail Store,2,30.79,0.0,61.58,18.88
+ORD-01806,2025-11-25,C0013,Electronics,Bluetooth Speaker,Central,Retail Store,1,82.45,0.05,78.33,24.86
+ORD-01807,2025-11-25,C0162,Sports,Yoga Mat,,Online,1,29.12,0.0,29.12,12.9
+ORD-01808,2025-11-25,C0145,Sports,Yoga Mat,West,Marketplace,2,31.09,0.1,55.96,22.21
+ORD-01809,2025-11-25,C0309,Electronics,Smart Watch,South,Online,4,147.2,0.0,588.8,240.61
+ORD-01810,2025-11-25,C0228,Beauty,Skincare Kit,South,Retail Store,3,56.49,0.0,169.47,63.69
+ORD-01811,2025-11-25,C0120,Sports,Dumbbell Set,West,Online,3,79.54,0.1,214.76,55.71
+ORD-01812,2025-11-26,C0010,Fashion,Denim Jacket,South,Online,5,71.46,0.1,321.57,90.32
+ORD-01813,2025-11-26,C0118,Home & Kitchen,Coffee Maker,North,Online,2,67.21,0.0,134.42,52.6
+ORD-01814,2025-11-27,C0003,Sports,Yoga Mat,North,Retail Store,5,27.17,0.0,135.85,46.73
+ORD-01815,2025-11-27,C0072,Fashion,Running Shoes,Central,Retail Store,4,89.03,0.2,284.9,117.25
+ORD-01816,2025-11-27,C0060,Electronics,Smart Watch,South,Online,1,141.66,0.0,141.66,55.89
+ORD-01817,2025-11-27,C0071,Home & Kitchen,Air Fryer,North,Retail Store,3,101.13,0.0,303.39,132.58
+ORD-01818,2025-11-27,C0033,Fashion,Backpack,Central,Retail Store,2,46.57,0.0,93.14,29.94
+ORD-01819,2025-11-28,C0171,Home & Kitchen,Cookware Set,,Online,2,111.83,0.0,223.66,71.26
+ORD-01820,2025-11-28,C0252,Electronics,Bluetooth Speaker,East,Retail Store,3,84.93,0.05,242.05,68.33
+ORD-01821,2025-11-28,C0212,Beauty,Hair Dryer,West,Online,1,65.62,0.05,62.34,17.19
+ORD-01822,2025-11-28,C0145,Electronics,Smart Watch,West,Marketplace,1,159.4,0.05,151.43,63.3
+ORD-01823,2025-11-28,C0108,Electronics,Bluetooth Speaker,North,Retail Store,2,78.87,0.05,149.85,45.16
+ORD-01824,2025-11-29,C0002,Fashion,Running Shoes,South,Online,2,82.36,0.0,164.72,69.69
+ORD-01825,2025-11-29,C0189,Electronics,Wireless Earbuds,East,Retail Store,3,59.7,0.1,161.19,60.49
+ORD-01826,2025-11-29,C0111,Home & Kitchen,Cookware Set,East,Online,3,120.11,0.0,360.33,125.0
+ORD-01827,2025-11-29,C0031,Sports,Yoga Mat,South,Marketplace,2,26.75,0.0,53.5,23.55
+ORD-01828,2025-11-29,C0044,Sports,Dumbbell Set,,Retail Store,4,88.86,0.05,337.67,141.36
+ORD-01829,2025-11-29,C0308,Sports,Yoga Mat,Central,Online,1,29.56,0.0,29.56,11.7
+ORD-01830,2025-11-30,C0143,Home & Kitchen,Coffee Maker,West,Retail Store,4,71.7,0.0,286.8,121.74
+ORD-01831,2025-11-30,C0086,Electronics,Wireless Earbuds,West,Online,1,58.94,0.0,58.94,15.51
+ORD-01832,2025-11-30,C0142,Beauty,Hair Dryer,East,Marketplace,2,65.21,0.1,117.38,46.05
+ORD-01833,2025-11-30,C0067,Home & Kitchen,Coffee Maker,East,Marketplace,1,66.32,0.0,66.32,23.2
+ORD-01834,2025-11-30,C0084,Beauty,Skincare Kit,East,Retail Store,2,58.09,0.1,104.56,26.21
+ORD-01835,2025-11-30,C0035,Electronics,Smart Watch,East,Retail Store,1,146.63,0.1,131.97,44.43
+ORD-01836,2025-12-01,C0075,Fashion,Backpack,West,Retail Store,1,46.35,0.05,44.03,16.19
+ORD-01837,2025-12-01,C0171,Fashion,Denim Jacket,Central,Online,2,68.74,0.0,137.48,36.3
+ORD-01838,2025-12-01,C0002,Sports,Yoga Mat,West,Online,2,29.63,0.1,53.33,21.63
+ORD-01839,2025-12-01,C0226,Electronics,Smart Watch,West,Marketplace,1,160.52,0.0,160.52,66.47
+ORD-01840,2025-12-01,C0034,Home & Kitchen,Cookware Set,North,Online,2,126.54,0.15,215.12,73.77
+ORD-01841,2025-12-02,C0169,Sports,Dumbbell Set,East,Online,1,86.72,0.1,78.05,28.45
+ORD-01842,2025-12-02,C0151,Home & Kitchen,Cookware Set,Central,Online,1,128.34,0.0,128.34,37.3
+ORD-01843,2025-12-02,C0156,Fashion,Backpack,South,Marketplace,1,50.75,0.1,45.68,20.17
+ORD-01844,2025-12-02,C0136,Electronics,Bluetooth Speaker,East,Marketplace,2,76.97,0.05,146.24,47.74
+ORD-01845,2025-12-02,C0323,Beauty,Skincare Kit,South,Online,2,54.87,0.0,109.74,33.79
+ORD-01846,2025-12-02,C0098,Home & Kitchen,Air Fryer,North,Online,2,92.34,0.0,184.68,47.21
+ORD-01847,2025-12-02,C0193,Fashion,Denim Jacket,West,Marketplace,3,70.7,0.05,201.5,84.8
+ORD-01848,2025-12-02,C0180,Sports,Yoga Mat,South,Online,2,28.62,0.1,51.52,20.65
+ORD-01849,2025-12-03,C0025,Fashion,Backpack,East,Marketplace,2,46.66,0.15,79.32,20.9
+ORD-01850,2025-12-03,C0034,Fashion,Running Shoes,East,Marketplace,5,95.46,0.0,477.3,154.59
+ORD-01851,2025-12-03,C0070,Electronics,Bluetooth Speaker,Central,Retail Store,1,85.26,0.05,81.0,35.83
+ORD-01852,2025-12-03,C0033,Home & Kitchen,Coffee Maker,Central,Online,1,67.58,0.05,64.2,27.9
+ORD-01853,2025-12-03,C0054,Sports,Yoga Mat,East,Retail Store,1,29.97,0.05,28.47,8.34
+ORD-01854,2025-12-03,C0060,Electronics,Bluetooth Speaker,North,Marketplace,2,77.83,0.0,155.66,52.38
+ORD-01855,2025-12-03,C0134,Fashion,Backpack,East,Online,1,46.17,0.0,46.17,15.56
+ORD-01856,2025-12-04,C0022,Fashion,Running Shoes,Central,Marketplace,1,86.68,0.1,78.01,21.38
+ORD-01857,2025-12-04,C0231,Home & Kitchen,Coffee Maker,East,Online,3,66.06,0.0,198.18,79.62
+ORD-01858,2025-12-04,C0074,Beauty,Skincare Kit,East,Marketplace,4,52.51,0.0,210.04,87.78
+ORD-01859,2025-12-04,C0181,Home & Kitchen,Coffee Maker,West,Retail Store,1,65.85,0.05,62.56,20.47
+ORD-01860,2025-12-05,C0005,Home & Kitchen,Air Fryer,East,Online,1,92.86,0.0,92.86,25.4
+ORD-01861,2025-12-05,C0084,Fashion,Running Shoes,East,Online,1,84.98,,84.98,33.73
+ORD-01862,2025-12-05,C0002,Beauty,Skincare Kit,East,Online,1,57.51,0.0,57.51,18.04
+ORD-01863,2025-12-05,C0166,Sports,Yoga Mat,Central,Online,3,27.08,0.05,77.18,32.38
+ORD-01864,2025-12-06,C0048,Fashion,Backpack,East,Marketplace,2,47.63,0.2,76.21,31.67
+ORD-01865,2025-12-06,C0317,Fashion,Backpack,South,Online,1,49.22,0.0,49.22,13.27
+ORD-01866,2025-12-06,C0043,Beauty,Hair Dryer,East,Marketplace,1,62.51,0.0,62.51,26.65
+ORD-01867,2025-12-06,C0118,Home & Kitchen,Air Fryer,West,Online,1,99.28,0.1,89.35,39.77
+ORD-01868,2025-12-06,C0029,Home & Kitchen,Air Fryer,Central,Retail Store,1,91.77,0.0,91.77,27.07
+ORD-01869,2025-12-06,C0141,Fashion,Running Shoes,Central,Marketplace,1,91.12,0.2,72.9,27.52
+ORD-01870,2025-12-06,C0083,Fashion,Backpack,West,Retail Store,2,49.5,0.05,94.05,34.86
+ORD-01871,2025-12-06,C0055,Fashion,Backpack,West,Marketplace,1,50.42,0.0,50.42,14.62
+ORD-01872,2025-12-06,C0019,Electronics,Smart Watch,East,Marketplace,3,150.6,0.0,451.8,187.05
+ORD-01873,2025-12-06,C0007,Beauty,Hair Dryer,,Retail Store,1,63.36,0.0,63.36,20.27
+ORD-01874,2025-12-06,C0008,Home & Kitchen,Coffee Maker,East,Retail Store,2,67.35,0.1,121.23,46.95
+ORD-01875,2025-12-07,C0350,Sports,Yoga Mat,West,Online,1,27.73,0.0,27.73,11.9
+ORD-01876,2025-12-07,C0066,Beauty,Skincare Kit,East,Online,1,54.0,0.15,45.9,14.34
+ORD-01877,2025-12-07,C0001,Sports,Dumbbell Set,South,Online,3,77.63,0.1,209.6,80.96
+ORD-01878,2025-12-08,C0320,Fashion,Backpack,North,Marketplace,2,47.65,0.15,81.0,22.41
+ORD-01879,2025-12-08,C0001,Fashion,Running Shoes,North,Retail Store,1,91.53,0.15,77.8,20.71
+ORD-01880,2025-12-08,C0068,Electronics,Bluetooth Speaker,East,Retail Store,1,74.05,0.0,74.05,20.75
+ORD-01881,2025-12-08,C0186,Home & Kitchen,Cookware Set,West,Marketplace,2,110.68,0.05,210.29,81.07
+ORD-01882,2025-12-09,C0295,Sports,Yoga Mat,West,Online,4,29.71,0.1,106.96,43.07
+ORD-01883,2025-12-09,C0184,Home & Kitchen,Coffee Maker,Central,Marketplace,2,67.87,0.0,135.74,36.85
+ORD-01884,2025-12-09,C0082,Electronics,Wireless Earbuds,West,Online,1,61.85,0.0,61.85,22.23
+ORD-01885,2025-12-10,C0333,Home & Kitchen,Air Fryer,North,Online,1,105.93,0.0,105.93,32.67
+ORD-01886,2025-12-10,C0002,Fashion,Denim Jacket,Central,Retail Store,1,79.41,0.0,79.41,22.6
+ORD-01887,2025-12-10,C0342,Fashion,Backpack,Central,Online,1,48.42,0.15,41.16,16.24
+ORD-01888,2025-12-10,C0256,Sports,Dumbbell Set,Central,Retail Store,2,80.83,0.0,161.66,68.9
+ORD-01889,2025-12-10,C0304,Sports,Dumbbell Set,East,Retail Store,2,85.46,0.05,162.37,52.78
+ORD-01890,2025-12-11,C0028,Fashion,Running Shoes,South,Marketplace,1,90.83,0.2,72.66,24.12
+ORD-01891,2025-12-11,C0011,Fashion,Denim Jacket,Central,Online,2,75.45,0.0,150.9,59.75
+ORD-01892,2025-12-11,C0160,Beauty,Hair Dryer,North,Online,2,62.18,0.1,111.92,37.28
+ORD-01893,2025-12-11,C0100,Electronics,Wireless Earbuds,West,Online,2,54.88,0.0,109.76,32.04
+ORD-01894,2025-12-11,C0103,Fashion,Denim Jacket,Central,Online,1,70.57,0.0,70.57,26.82
+ORD-01895,2025-12-11,C0302,Fashion,Running Shoes,Central,Online,1,84.08,0.0,84.08,33.76
+ORD-01896,2025-12-12,C0141,Beauty,Hair Dryer,East,Online,1,60.15,0.0,60.15,18.35
+ORD-01897,2025-12-12,C0040,Beauty,Hair Dryer,Central,Marketplace,1,68.37,0.0,68.37,20.02
+ORD-01898,2025-12-12,C0063,Fashion,Backpack,Central,Marketplace,1,45.19,0.0,45.19,11.71
+ORD-01899,2025-12-13,C0010,Fashion,Backpack,Central,Marketplace,1,49.8,0.0,49.8,20.94
+ORD-01900,2025-12-13,C0018,Fashion,Backpack,South,Online,1,52.51,0.0,52.51,14.29
+ORD-01901,2025-12-13,C0011,Fashion,Denim Jacket,West,Retail Store,1,72.34,0.05,68.72,20.41
+ORD-01902,2025-12-13,C0234,Electronics,Bluetooth Speaker,Central,Online,4,79.34,0.0,317.36,98.26
+ORD-01903,2025-12-13,C0180,Home & Kitchen,Air Fryer,South,Online,2,102.1,0.1,183.78,71.19
+ORD-01904,2025-12-13,C0106,Beauty,Skincare Kit,South,Online,1,52.42,0.15,44.56,19.85
+ORD-01905,2025-12-14,C0056,Fashion,Backpack,South,Marketplace,4,48.82,0.1,175.75,61.25
+ORD-01906,2025-12-14,C0163,Home & Kitchen,Air Fryer,South,Retail Store,1,104.02,0.05,98.82,38.82
+ORD-01907,2025-12-14,C0236,Sports,Yoga Mat,,Online,1,30.14,0.05,28.63,11.22
+ORD-01908,2025-12-14,C0275,Sports,Dumbbell Set,Central,Retail Store,3,88.15,0.05,251.23,66.47
+ORD-01909,2025-12-15,C0112,Fashion,Backpack,North,Marketplace,1,52.82,0.15,44.9,18.83
+ORD-01910,2025-12-15,C0240,Electronics,Bluetooth Speaker,South,Online,1,77.36,0.2,61.89,16.29
+ORD-01911,2025-12-15,C0099,Sports,Dumbbell Set,Central,Marketplace,1,87.32,0.0,87.32,30.5
+ORD-01912,2025-12-15,C0086,Home & Kitchen,Air Fryer,East,Online,1,100.63,0.05,95.6,26.99
+ORD-01913,2025-12-15,C0266,Home & Kitchen,Cookware Set,South,Online,2,122.17,0.1,219.91,86.49
+ORD-01914,2025-12-15,C0059,Sports,Yoga Mat,West,Marketplace,1,30.11,0.0,30.11,9.73
+ORD-01915,2025-12-15,C0062,Fashion,Running Shoes,Central,Online,1,92.56,0.05,87.93,29.78
+ORD-01916,2025-12-16,C0039,Home & Kitchen,Air Fryer,South,Retail Store,1,105.11,0.05,99.85,26.48
+ORD-01917,2025-12-16,C0101,Electronics,Smart Watch,East,Online,1,145.41,0.1,130.87,54.2
+ORD-01918,2025-12-16,C0111,Home & Kitchen,Coffee Maker,West,Retail Store,1,70.69,0.0,70.69,28.92
+ORD-01919,2025-12-16,C0159,Fashion,Backpack,,Retail Store,3,47.28,0.0,141.84,36.91
+ORD-01920,2025-12-16,C0072,Beauty,Skincare Kit,East,Marketplace,2,54.82,0.0,109.64,47.19
+ORD-01921,2025-12-16,C0022,Electronics,Bluetooth Speaker,Central,Marketplace,1,82.17,0.05,78.06,25.22
+ORD-01922,2025-12-17,C0267,Electronics,Bluetooth Speaker,West,Retail Store,2,82.68,0.15,140.56,61.55
+ORD-01923,2025-12-17,C0048,Beauty,Skincare Kit,East,Online,1,53.31,0.15,45.31,19.69
+ORD-01924,2025-12-17,C0301,Electronics,Bluetooth Speaker,East,Online,1,79.11,0.0,79.11,26.15
+ORD-01925,2025-12-17,C0020,Electronics,Wireless Earbuds,West,Retail Store,1,57.43,0.0,57.43,19.51
+ORD-01926,2025-12-18,C0117,Fashion,Running Shoes,North,Online,1,84.29,0.1,75.86,25.44
+ORD-01927,2025-12-18,C0108,Fashion,Denim Jacket,South,Online,2,71.16,0.1,128.09,45.51
+ORD-01928,2025-12-19,C0245,Home & Kitchen,Air Fryer,South,Marketplace,5,105.53,0.05,501.27,151.15
+ORD-01929,2025-12-19,C0010,Electronics,Bluetooth Speaker,Central,Online,1,76.59,0.0,76.59,19.27
+ORD-01930,2025-12-19,C0292,Home & Kitchen,Air Fryer,Central,Online,1,106.52,0.0,106.52,42.06
+ORD-01931,2025-12-19,C0106,Home & Kitchen,Coffee Maker,Central,Marketplace,2,66.15,0.1,119.07,45.88
+ORD-01932,2025-12-20,C0127,Electronics,Wireless Earbuds,North,Retail Store,1,61.11,0.05,58.05,22.37
+ORD-01933,2025-12-20,C0098,Electronics,Wireless Earbuds,South,Retail Store,1,59.7,0.0,59.7,17.75
+ORD-01934,2025-12-20,C0002,Home & Kitchen,Coffee Maker,South,Online,5,71.17,,302.47,115.06
+ORD-01935,2025-12-20,C0094,Electronics,Wireless Earbuds,North,Online,3,60.36,0.05,172.03,54.13
+ORD-01936,2025-12-20,C0030,Home & Kitchen,Coffee Maker,South,Retail Store,4,71.28,0.15,242.35,87.45
+ORD-01937,2025-12-20,C0048,Fashion,Denim Jacket,East,Online,1,78.8,0.0,78.8,25.88
+ORD-01938,2025-12-20,C0154,Electronics,Wireless Earbuds,Central,Retail Store,1,59.6,0.0,59.6,16.94
+ORD-01939,2025-12-21,C0094,Fashion,Backpack,North,Online,1,45.61,0.15,38.77,13.46
+ORD-01940,2025-12-21,C0006,Fashion,Backpack,Central,Online,4,47.2,0.2,151.04,53.61
+ORD-01941,2025-12-22,C0004,Fashion,Denim Jacket,Central,Online,1,76.47,0.2,61.18,24.26
+ORD-01942,2025-12-22,C0017,Fashion,Backpack,North,Online,1,48.95,0.1,44.06,15.28
+ORD-01943,2025-12-22,C0017,Beauty,Hair Dryer,South,Online,1,64.5,0.0,64.5,25.64
+ORD-01944,2025-12-22,C0136,Electronics,Wireless Earbuds,East,Retail Store,2,59.91,0.0,119.82,33.7
+ORD-01945,2025-12-22,C0015,Electronics,Bluetooth Speaker,Central,Retail Store,2,77.52,0.0,155.04,57.71
+ORD-01946,2025-12-22,C0275,Home & Kitchen,Coffee Maker,West,Online,2,72.02,0.15,122.43,51.93
+ORD-01947,2025-12-22,C0020,Fashion,Backpack,Central,Retail Store,1,50.75,0.0,50.75,20.4
+ORD-01948,2025-12-23,C0006,Sports,Yoga Mat,South,Online,2,29.99,0.1,53.98,18.52
+ORD-01949,2025-12-23,C0272,Sports,Yoga Mat,Central,Online,1,30.0,0.15,25.5,6.8
+ORD-01950,2025-12-23,C0037,Fashion,Denim Jacket,Central,Marketplace,1,78.62,0.2,62.9,24.52
+ORD-01951,2025-12-23,C0070,Home & Kitchen,Cookware Set,East,Retail Store,1,120.82,0.15,102.7,40.78
+ORD-01952,2025-12-23,C0323,Home & Kitchen,Cookware Set,North,Retail Store,1,127.89,0.05,121.5,44.8
+ORD-01953,2025-12-24,C0314,Electronics,Wireless Earbuds,South,Online,1,55.41,0.0,55.41,14.21
+ORD-01954,2025-12-24,C0185,Fashion,Running Shoes,North,Online,5,90.88,0.2,363.52,102.13
+ORD-01955,2025-12-24,C0004,Fashion,Running Shoes,Central,Retail Store,1,92.09,0.0,92.09,38.68
+ORD-01956,2025-12-24,C0130,Electronics,Bluetooth Speaker,South,Retail Store,1,78.71,0.0,78.71,25.76
+ORD-01957,2025-12-24,C0343,Beauty,Skincare Kit,West,Retail Store,2,52.17,0.2,83.47,24.34
+ORD-01958,2025-12-24,C0316,Beauty,Hair Dryer,South,Marketplace,2,64.51,0.05,122.57,36.33
+ORD-01959,2025-12-24,C0007,Home & Kitchen,Air Fryer,Central,Online,1,96.86,0.05,92.02,32.41
+ORD-01960,2025-12-25,C0062,Sports,Yoga Mat,West,Marketplace,2,30.9,0.0,61.8,18.76
+ORD-01961,2025-12-25,C0041,Electronics,Smart Watch,,Retail Store,1,145.59,0.05,138.31,46.1
+ORD-01962,2025-12-25,C0009,Sports,Yoga Mat,East,Online,1,27.5,0.15,23.38,9.58
+ORD-01963,2025-12-25,C0175,Beauty,Skincare Kit,North,Online,2,54.66,0.05,103.85,45.57
+ORD-01964,2025-12-25,C0032,Electronics,Bluetooth Speaker,North,Retail Store,2,77.69,0.0,155.38,58.44
+ORD-01965,2025-12-25,C0048,Fashion,Backpack,Central,Online,1,45.83,0.05,43.54,19.05
+ORD-01966,2025-12-25,C0006,Home & Kitchen,Coffee Maker,Central,Retail Store,1,69.72,0.15,59.26,21.99
+ORD-01967,2025-12-26,C0094,Beauty,Hair Dryer,Central,Retail Store,1,64.39,0.15,54.73,15.56
+ORD-01968,2025-12-26,C0013,Electronics,Bluetooth Speaker,West,Online,1,74.87,0.0,74.87,21.05
+ORD-01969,2025-12-26,C0072,Home & Kitchen,Air Fryer,South,Retail Store,4,100.55,0.05,382.09,169.34
+ORD-01970,2025-12-26,C0011,Home & Kitchen,Air Fryer,,Retail Store,1,100.07,0.0,100.07,43.64
+ORD-01971,2025-12-26,C0320,Electronics,Bluetooth Speaker,West,Online,3,82.46,0.0,247.38,78.18
+ORD-01972,2025-12-26,C0011,Home & Kitchen,Coffee Maker,South,Marketplace,1,67.47,0.0,67.47,23.61
+ORD-01973,2025-12-27,C0102,Fashion,Denim Jacket,North,Online,3,71.03,0.05,202.44,85.05
+ORD-01974,2025-12-27,C0018,Fashion,Backpack,North,Marketplace,1,52.54,0.05,49.91,14.42
+ORD-01975,2025-12-27,C0004,Fashion,Denim Jacket,East,Online,1,74.72,0.0,74.72,30.39
+ORD-01976,2025-12-28,C0019,Electronics,Bluetooth Speaker,Central,Online,1,73.02,0.0,73.02,31.72
+ORD-01977,2025-12-28,C0003,Electronics,Bluetooth Speaker,South,Retail Store,1,83.05,0.0,83.05,24.92
+ORD-01978,2025-12-28,C0010,Sports,Yoga Mat,Central,Online,4,27.59,0.0,110.36,36.24
+ORD-01979,2025-12-28,C0092,Home & Kitchen,Air Fryer,South,Online,2,103.53,0.1,186.35,69.16
+ORD-01980,2025-12-28,C0155,Electronics,Smart Watch,West,Online,2,153.89,0.0,307.78,95.86
+ORD-01981,2025-12-28,C0005,Home & Kitchen,Cookware Set,South,Retail Store,1,127.93,0.0,127.93,34.25
+ORD-01982,2025-12-28,C0075,Electronics,Wireless Earbuds,West,Retail Store,2,63.4,0.2,101.44,44.95
+ORD-01983,2025-12-29,C0125,Home & Kitchen,Coffee Maker,South,Online,2,66.51,0.0,133.02,43.16
+ORD-01984,2025-12-29,C0024,Sports,Yoga Mat,,Online,3,30.24,0.15,77.11,31.33
+ORD-01985,2025-12-29,C0055,Home & Kitchen,Air Fryer,East,Online,2,96.1,0.05,182.59,64.85
+ORD-01986,2025-12-29,C0004,Beauty,Skincare Kit,North,Marketplace,2,55.12,0.1,99.22,36.24
+ORD-01987,2025-12-29,C0022,Fashion,Running Shoes,South,Online,1,90.39,0.05,85.87,31.94
+ORD-01988,2025-12-29,C0083,Home & Kitchen,Coffee Maker,South,Retail Store,5,64.08,0.0,320.4,131.98
+ORD-01989,2025-12-29,C0344,Fashion,Backpack,East,Online,1,45.12,0.1,40.61,11.76
+ORD-01990,2025-12-29,C0348,Fashion,Denim Jacket,South,Retail Store,1,68.76,0.1,61.88,23.15
+ORD-01991,2025-12-30,C0337,Home & Kitchen,Coffee Maker,East,Marketplace,3,64.89,0.0,194.67,53.06
+ORD-01992,2025-12-30,C0070,Electronics,Bluetooth Speaker,Central,Online,1,75.94,0.1,68.35,25.91
+ORD-01993,2025-12-30,C0005,Sports,Yoga Mat,West,Retail Store,1,30.89,0.05,29.35,8.28
+ORD-01994,2025-12-31,C0043,Electronics,Bluetooth Speaker,South,Online,1,79.24,0.15,67.35,22.97
+ORD-01995,2025-12-31,C0025,Sports,Dumbbell Set,West,Retail Store,1,87.99,0.1,79.19,29.53
+ORD-01996,2025-12-31,C0001,Fashion,Running Shoes,Central,Online,4,93.82,0.0,375.28,116.03
+ORD-01997,2025-12-31,C0006,Sports,Dumbbell Set,South,Online,3,87.16,,222.26,65.05
+ORD-01998,2025-12-31,C0079,Home & Kitchen,Coffee Maker,South,Online,1,67.8,0.2,54.24,19.17
+ORD-01999,2025-12-31,C0047,Fashion,Denim Jacket,North,Online,5,78.31,0.1,352.4,128.6
+ORD-02000,2025-12-31,C0016,Fashion,Denim Jacket,Central,Marketplace,2,76.87,0.0,153.74,51.43
+ORD-01861,2025-12-05,C0084,Fashion,Running Shoes,East,Online,1,84.98,,84.98,33.73
+ORD-00354,2024-06-30,C0112,Fashion,Denim Jacket,North,Online,2,75.79,0.0,151.58,64.96
+ORD-01334,2025-07-02,C0026,Beauty,Hair Dryer,East,Retail Store,2,63.69,0.1,114.64,37.37
+ORD-00906,2025-01-21,C0154,Fashion,Backpack,Central,Online,1,51.99,0.05,49.39,13.82
+ORD-01290,2025-06-16,C0073,Home & Kitchen,Air Fryer,East,Online,1,105.19,0.05,99.93,29.7
+ORD-01274,2025-06-09,C0182,Home & Kitchen,Coffee Maker,North,Marketplace,2,63.77,0.2,102.03,32.51
+ORD-00939,2025-02-01,C0026,Sports,Yoga Mat,East,Retail Store,1,29.72,0.0,29.72,12.27
+ORD-01732,2025-11-08,C0291,Electronics,Smart Watch,South,Marketplace,1,150.02,0.0,150.02,39.16
+ORD-00066,2024-02-12,C0305,Fashion,Backpack,Central,Retail Store,3,49.1,0.0,147.3,62.83
+ORD-01324,2025-06-27,C0229,Sports,Yoga Mat,East,Online,4,27.19,0.15,92.45,31.23
+ORD-00057,2024-02-08,C0336,Fashion,Denim Jacket,North,Retail Store,3,74.58,,223.74,90.38
+ORD-01293,2025-06-17,C0124,Fashion,Backpack,South,Online,1,52.2,0.05,49.59,20.31
+ORD-01119,2025-04-13,C0031,Home & Kitchen,Coffee Maker,West,Online,1,73.01,0.0,73.01,18.29
+ORD-00585,2024-10-12,C0001,Electronics,Bluetooth Speaker,South,Marketplace,2,81.74,0.1,147.13,53.77
+ORD-00375,2024-07-09,C0053,Sports,Yoga Mat,North,Retail Store,1,29.7,0.0,29.7,9.51

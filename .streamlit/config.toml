@@ -1,0 +1,9 @@
+[theme]
+primaryColor = "#3B5BDB"
+
+[server]
+maxUploadSize = 50
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
