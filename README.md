@@ -6,7 +6,8 @@ An interactive, end-to-end data analytics platform built with Python and Streaml
 
 > **Honest by design.** The "AI Data Assistant" is a **rule-based engine, not a language model**. It understands a fixed set of question types and runs real pandas calculations. Business insights come from transparent rules. The code is structured so a language-model engine (for example Claude) can be added later without rewriting the app, but **no LLM is connected in this version** and no API key is needed.
 
-*Add screenshots to `docs/screenshots/` and link them here before publishing.*
+<img width="1917" height="906" alt="image" src="https://github.com/user-attachments/assets/ed49fc7b-1c60-4e75-a598-edf4f9205370" />
+
 
 ## Features
 
