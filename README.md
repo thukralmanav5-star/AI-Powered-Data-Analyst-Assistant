@@ -1,6 +1,8 @@
 # AI-Powered Data Analyst Assistant
 
-A Streamlit web app for exploring a dataset end to end: upload a CSV or Excel file, profile and clean it, run statistics, build interactive charts, query it with safe SQL, get rule-based business insights, ask questions in plain language and export reports.
+An interactive, end-to-end data analytics platform built with Python and Streamlit. Upload CSV or Excel datasets, perform data cleaning, exploratory data analysis, statistical analysis, interactive visualizations and safe SQL queries. Generate business insights, ask questions in natural language and export analytical reports—all through one application.
+
+**Development:** Built with assistance from Anthropic Claude, using Python, Streamlit, Pandas and SQLite. The project focuses on modular architecture, transparent analytical logic and practical business intelligence workflows.
 
 > **Honest by design.** The "AI Data Assistant" is a **rule-based engine, not a language model**. It understands a fixed set of question types and runs real pandas calculations. Business insights come from transparent rules. The code is structured so a language-model engine (for example Claude) can be added later without rewriting the app, but **no LLM is connected in this version** and no API key is needed.
 
