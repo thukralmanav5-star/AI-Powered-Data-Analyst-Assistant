@@ -1,5 +1,9 @@
 # AI-Powered Data Analyst Assistant
 
+[🚀 Live Demo](https://manav-ai-data-analyst.streamlit.app/)
+
+[💻 GitHub Repository](https://github.com/thukralmanav5-star/AI-Powered-Data-Analyst-Assistant)
+
 An interactive, end-to-end data analytics platform built with Python and Streamlit. Upload CSV or Excel datasets, perform data cleaning, exploratory data analysis, statistical analysis, interactive visualizations and safe SQL queries. Generate business insights, ask questions in natural language and export analytical reports—all through one application.
 
 **Development:** Built with assistance from Anthropic Claude, using Python, Streamlit, Pandas and SQLite. The project focuses on modular architecture, transparent analytical logic and practical business intelligence workflows.
